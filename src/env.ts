@@ -20,6 +20,16 @@ export const env = createEnv({
     SMTP_PASSWORD: z.string().min(1).optional(),
     /** Where enquiries go; the studio's address (siteConfig.email) when unset. */
     CONTACT_TO: z.email().optional(),
+    // The admin dashboard (/admin, src/lib/admin/). The first admin: signing in with these creates
+    // that account while there are no admins yet; after that, admins are added in the dashboard.
+    ADMIN_EMAIL: z.email().optional(),
+    ADMIN_PASSWORD: z.string().min(8).optional(),
+    /** Signs the admins' login cookie; at least 32 characters. Without it, a random one is made
+     *  each time the server starts (everyone is signed out on a restart). */
+    ADMIN_SESSION_SECRET: z.string().min(32).optional(),
+    /** Where the dashboard keeps its data (admins, form links, leads); data/ in the app's folder
+     *  when unset. */
+    DATA_DIR: z.string().min(1).optional(),
   },
   client: {},
   experimental__runtimeEnv: {},
