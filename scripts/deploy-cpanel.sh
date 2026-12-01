@@ -63,6 +63,13 @@ echo "→ Switching the live site to the new build"
 # Copied beside live/ first, then swapped in, so live/ is never half-written.
 rm -rf live-next live-old
 cp -a .next/standalone live-next
+# Saved data (the admin dashboard's admins, form links, and leads; the contact forms' backup log)
+# lives in the application root's data/, not in live/, which each deploy replaces: live/data is a
+# link to it. An existing live/data folder (from before this link) is moved there once.
+mkdir -p data
+if [ -d live/data ] && [ ! -L live/data ]; then cp -an live/data/. data/; fi
+rm -rf live-next/data
+ln -s "$root/data" live-next/data
 if [ -d live ]; then mv live live-old; fi
 mv live-next live
 rm -rf live-old
