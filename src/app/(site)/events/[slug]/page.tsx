@@ -280,7 +280,7 @@ export default async function EventPage(props: PageProps<"/events/[slug]">) {
                       <p className="mt-2 text-[15px] leading-relaxed text-primary/70">{ticket.description}</p>
                       {/* At the bottom of the card, below the tear line, whatever the text's length. */}
                       <p className="mt-auto pt-10 font-mono text-[11px] tracking-[0.14em] text-primary/45 uppercase">
-                        {ticket.entry ? `With 1 dog · +${formatPrice(ticket.price, event.currency)} per extra dog` : ticket.exhibitor ? "Per dog" : "Per person"}
+                        {ticket.includes ?? (ticket.entry ? `With 1 dog · +${formatPrice(ticket.price, event.currency)} per extra dog` : ticket.exhibitor ? "Per dog" : "Per person")}
                       </p>
                     </li>
                   ))}

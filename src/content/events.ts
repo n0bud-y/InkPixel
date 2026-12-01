@@ -23,7 +23,7 @@ import { siteConfig } from "@/lib/site";
 // Booking (BookingDialog; 28 Nov 2026, project head): one ticket per booking, no forms. The buyer
 // picks a ticket, pays its price by Raast (QR code or Raast ID), and sends the transaction
 // reference and/or the payment screenshot to the studio on WhatsApp; the studio checks the payment
-// and sends the ticket there. More dogs or people are settled in the chat.
+// and sends the ticket there.
 
 export type EventTicket = {
   /** Shown on the page and in the form, e.g. "Visitor". Unique within the event. */
@@ -34,6 +34,8 @@ export type EventTicket = {
   /** Paid once per booking on top of `price × quantity`, e.g. the exhibitor's own entry. */
   entry: number | null;
   description: string;
+  /** Optional short package summary, e.g. "1 person + 2 pets". */
+  includes?: string;
   /** Exhibitor tickets are per dog (with the exhibitor's entry). */
   exhibitor: boolean;
 };
@@ -142,7 +144,7 @@ export const events: SiteEvent[] = [
     ],
     highlights: ["All breeds", "International standards", "CACIB show", "Judge from Ukraine", "DHA Karachi"],
     audience: [
-      { title: "Exhibitors", text: "Show your dogs in front of an international judge: your entry, plus a fee for each dog." },
+      { title: "Exhibitors", text: "Show two of your dogs in front of an international judge with the Rs 3,000 entry package." },
       { title: "Breeders", text: "Meet fellow breeders and see dogs from every breed judged to international standards." },
       { title: "Visitors & families", text: "Dog lovers of all ages are welcome to watch the show." },
     ],
@@ -158,16 +160,15 @@ export const events: SiteEvent[] = [
       profileUrl: "https://www.facebook.com/yaroshuk.vladislava",
     },
     currency: "PKR",
-    // Prices from the project head (28 Nov 2026): visitors Rs 3,000 each; exhibitors always pay
-    // the Rs 3,000 entry, plus Rs 1,500 for each dog (one dog: Rs 4,500; two: Rs 6,000).
+    // One Rs 3,000 package includes entry for one person and two pets.
     tickets: [
-      { name: "Visitor", price: 3000, entry: null, description: "Entry to watch the show, for one person.", exhibitor: false },
       {
-        name: "Exhibitor",
-        price: 1500,
-        entry: 3000,
-        description: "Your entry (Rs 3,000) plus Rs 1,500 for each dog you show.",
-        exhibitor: true,
+        name: "Visitor",
+        price: 3000,
+        entry: null,
+        description: "Entry for one person and two pets.",
+        includes: "1 person + 2 pets",
+        exhibitor: false,
       },
     ],
     bookingOpen: true,
@@ -196,7 +197,7 @@ export const events: SiteEvent[] = [
       {
         question: "How much does it cost to show my dogs?",
         answer:
-          "Exhibitors pay the Rs 3,000 entry once, plus Rs 1,500 for each dog: one dog is Rs 4,500, two dogs Rs 6,000, three dogs Rs 7,500. Book one exhibitor ticket (Rs 4,500 with one dog), then tell us on WhatsApp about any more dogs and pay Rs 1,500 for each. Visitors pay Rs 3,000 per person.",
+          "The entry package is Rs 3,000 and includes one person and two pets.",
       },
       {
         question: "Who do I contact for questions?",

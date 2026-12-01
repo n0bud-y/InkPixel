@@ -24,7 +24,7 @@ const scrollArea = "scrollbar-brand min-h-0 flex-1 overflow-y-auto overscroll-co
 // The booking popup on an event's page (28 Nov 2026, project head: no forms, pay first; payment
 // proof goes on WhatsApp only, never through the site). A native modal <dialog>: focus stays
 // inside, Esc and a click outside close it. One booking is one ticket:
-// 1. pick the ticket (the price for one; more dogs or people are settled on WhatsApp);
+// 1. pick the ticket;
 // 2. pay the amount by Raast: scan the QR code with a banking app (or send to the Raast ID);
 // 3. "Send payment proof on WhatsApp" opens WhatsApp to the studio with the ticket and amount
 //    typed in; the buyer sends the screenshot or transaction reference there, and the studio
@@ -134,14 +134,13 @@ export function BookingDialog({
                 </span>
                 <span className="mt-1 text-[13px] leading-snug text-primary/65">{option.description}</span>
                 <span className="mt-2 font-mono text-[10px] tracking-[0.14em] text-primary/45 uppercase">
-                  {option.entry ? "Entry + 1 dog" : option.exhibitor ? "1 dog" : "1 person"}
+                  {option.includes ?? (option.entry ? "Entry + 1 dog" : option.exhibitor ? "1 dog" : "1 person")}
                 </span>
               </label>
             ))}
           </div>
           <p className="mt-3 rounded-xl bg-white/70 px-4 py-3 text-[13px] leading-relaxed text-primary/70 ring-1 ring-primary/10">
-            More dogs (+{price(event.tickets.find((option) => option.exhibitor)?.price ?? null) ?? "fee"} each) or more people? Tell us on WhatsApp after
-            paying and pay the extra there.
+            This package includes 1 person and 2 pets.
           </p>
         </fieldset>
 
@@ -207,7 +206,7 @@ export function BookingDialog({
         </section>
 
         {/* 3. Payment proof, on WhatsApp only. */}
-        <section aria-labelledby="proof-title">
+        <section aria-labelledby="proof-title" className="pb-2 sm:pb-0">
           <h3 id="proof-title" className="flex items-center gap-2 font-display text-[1.1rem] font-semibold">
             <Step n={3} /> Send your payment proof
           </h3>
@@ -219,10 +218,10 @@ export function BookingDialog({
             href={whatsappUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className={`mt-4 flex h-14 w-full items-center justify-center gap-3 rounded-full bg-[#25d366] text-[16px] font-semibold text-white shadow-[0_14px_30px_-12px_rgb(37_211_102_/_0.8)] ${sheen}`}
+            className={`mt-4 flex min-h-14 w-full min-w-0 items-center justify-center gap-2 px-3 py-3 text-center rounded-full bg-[#25d366] text-[13px] leading-tight font-semibold text-white shadow-[0_14px_30px_-12px_rgb(37_211_102_/_0.8)] sm:h-14 sm:gap-3 sm:px-4 sm:py-0 sm:text-[16px] ${sheen}`}
           >
-            <WhatsAppIcon />
-            Send payment proof on WhatsApp<span className="sr-only"> (opens in a new tab)</span>
+            <WhatsAppIcon className="size-5 shrink-0 sm:size-6" />
+            <span className="min-w-0 sm:whitespace-nowrap">Send payment proof on WhatsApp<span className="sr-only"> (opens in a new tab)</span></span>
           </a>
         </section>
       </div>

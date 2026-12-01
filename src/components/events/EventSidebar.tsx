@@ -150,7 +150,7 @@ export function EventSidebar({
                   <span>
                     <span className="font-medium">{option.name}</span>
                     <span className="block text-[13px] text-primary/55">
-                      {option.entry ? `With 1 dog · +${formatPrice(option.price, event.currency)} per extra dog` : option.exhibitor ? "Per dog" : "Per person"}
+                      {option.includes ?? (option.entry ? `With 1 dog · +${formatPrice(option.price, event.currency)} per extra dog` : option.exhibitor ? "Per dog" : "Per person")}
                     </span>
                   </span>
                   <span className="shrink-0 text-right whitespace-nowrap">
