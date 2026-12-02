@@ -13,8 +13,8 @@
 // (2 Dec 2026), used verbatim at the project head's request (their FAQs are not used yet).
 // Web Development, CMS Development, Backend & API, E-Commerce, and Front End Development: the
 // same sections from their PDFs (2 Dec 2026), with obvious typos fixed (e.g. "improvised" →
-// "improved") at the project head's request; FAQs not used. Website Maintenance waits for a
-// corrected PDF (its process is a copy of Backend's).
+// "improved") at the project head's request; FAQs not used. Website Maintenance: the PDF's SEO,
+// hero, intro, and why-choose text; its process (a copy of Backend's) rewritten for maintenance.
 // Social Media Marketing, Paid Advertising, Email & WhatsApp, SEO, Content Marketing, and
 // Analytics & Growth Strategy: the same sections from their PDFs (2 Dec 2026), obvious typos
 // fixed; Content Marketing's process, copied from Paid Advertising in the PDF, uses content
@@ -1124,18 +1124,31 @@ export const serviceCopy: Record<string, ServiceCopy> = {
     },
   },
   "website-maintenance": {
+    seo: {
+      title: "Website Maintenance Services | Ink Pixel Studios",
+      description:
+        "Keep your website secure, updated, and running smoothly with website maintenance services from us. Get reliable support and updates.",
+    },
+    hero: {
+      title: "Website Maintenance Services to Keep Your Website Running Smoothly",
+      subheading: "Reliable Website Maintenance Services for Your Business",
+      descriptionTitle: "Regular Website Updates and Improvements",
+      text: "At Ink Pixel Studios, we offer our customers one of the best website maintenance services to keep your website working smoothly. No more chasing your audience away because your website keeps crashing under extra load! Ink Pixel Studios is right here to provide you with a solution to this problem!",
+    },
     intro: {
-      title: "Maintenance & Support",
+      title: "Contemporary Website Maintenance Services",
       text: [
-        "Our website maintenance and support services at Ink Pixel Studios ensure your website remains secure, reliable, and functioning smoothly, keeping your business online. We will take care of your website's normal software updates, bug fixes, security monitoring, performance optimization and troubleshooting to help ensure that it continues to meet your business requirements. Our Website Support Services are devoted to reducing disruptions, optimizing functionality and ensuring a smooth user experience.",
+        "Our website maintenance services at Ink Pixel Studios ensure your website remains secure, reliable, and functioning smoothly, keeping your business online. Our experts take care of your website's normal software updates, bug fixes, security monitoring, performance optimization and troubleshooting to help ensure that it continues to meet your business requirements. Our website maintenance services are devoted to reducing disruptions, optimizing functionality and ensuring a smooth user experience.",
       ],
     },
+    // The PDF has no steps here; these are the page's own (content document, 23 Oct 2026).
     whyChooseUs: {
-      text: "We are proactive and ensure that potential issues are identified and addressed in a personalized manner before it impacts your users. We're unique in focusing on reliability over the long term, clear communication, and support that is specific to your website's requirements. From maintenance to technical support or performance enhancements, we ensure that your website continues to be a valuable asset that supports your growing business, and that your digital investment is properly safeguarded.",
+      title: "Why Choose Ink Pixel Studios for Website Maintenance Services?",
+      text: "In order to offer your customers a functional website, it is necessary to keep your website maintained at all times. By availing our website maintenance services, we assure you that your website remains secure and runs smoothly 24/7. We keep your website updated and free from technical issues so that you don't have to manage everything yourself. Whether you are in search of regular maintenance for your website or you need occasional improvements, our website maintenance services are all you need to keep your website functional.",
       steps: [
         {
           title: "Website Assessment",
-          text: "Checking the condition, function, performance and maintenance of your website.",
+          text: "We check the condition, function, performance and maintenance needs of your website.",
         },
         {
           title: "Maintenance Planning",
@@ -1152,6 +1165,37 @@ export const serviceCopy: Record<string, ServiceCopy> = {
         {
           title: "Ongoing Support",
           text: "We provide technical support and maintenance agreed upon with you to help your website to keep running, safe and updated.",
+        },
+      ],
+    },
+    // The PDF's process is Backend & API's, word for word; its six-step structure is kept and each
+    // step rewritten for website maintenance (project head, 2 Dec 2026).
+    workflow: {
+      title: "Our Systematic Website Maintenance Workflow",
+      steps: [
+        {
+          title: "Understanding Your Website",
+          text: "Our first and foremost step is to find out how your website is built, how it is performing and what you need it to do before we make any changes. We get to know your business objectives, the features your visitors rely on and any problems you're already facing. This gives us a clear starting point for a maintenance plan that works for your business.",
+        },
+        {
+          title: "Planning",
+          text: "Once we understand your website, we decide what needs regular attention. We plan the schedule for updates, backups, security checks and performance reviews, and agree on support priorities so the most important issues are handled first.",
+        },
+        {
+          title: "Updates & Bug Fixes",
+          text: "This is where the hands-on maintenance happens. We update your website's software, themes, plugins and other components, fix bugs and broken features, and keep your content and forms working properly, with as little disruption to your visitors as possible.",
+        },
+        {
+          title: "Security & Backups",
+          text: "We monitor your website for security risks, apply security patches and keep regular backups, so your data is protected and your website can be restored quickly if something goes wrong.",
+        },
+        {
+          title: "Testing & Fixing Issues",
+          text: "After each round of maintenance, we test how everything works. We check page speed, forms, links, responsiveness and other important features across browsers and devices. When something is not working as it should, we make the needed changes.",
+        },
+        {
+          title: "Ongoing Support",
+          text: "Our work doesn't stop after an update. We keep monitoring your website, troubleshoot problems as they appear, and help with improvements and new features as your business grows, keeping your website secure, updated and running smoothly.",
         },
       ],
     },

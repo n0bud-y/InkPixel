@@ -20,7 +20,7 @@ This note lists the mistakes found in the content PDFs, where each one is, and w
 | Backend & API Development | Updated, **obvious mistakes fixed** |
 | E-commerce Development | Updated, **obvious mistakes fixed** |
 | Front End Development | Updated, **mistakes fixed and copied wording corrected** |
-| Website Maintenance & Support | **Not updated** – the PDF needs to be corrected first (see below) |
+| Website Maintenance & Support | Updated, **process rewritten** – the PDF's process was Backend's (see below) |
 | Social Media Marketing | Updated, **obvious mistakes fixed** |
 | Paid Advertising | Updated, **obvious mistakes fixed** |
 | Email & WhatsApp Marketing | Updated, **obvious mistakes fixed** |
@@ -48,7 +48,7 @@ This note lists the mistakes found in the content PDFs, where each one is, and w
 1. **Company name – decided: "Ink Pixel Studios".** The PDFs mix **"Ink Pixel Studio"** and **"Ink Pixel Studios"**, sometimes within one PDF. The project head chose **"Ink Pixel Studios"**, and the whole website now uses it, including the pages whose PDFs say "Studio". Please use "Ink Pixel Studios" in all future content.
 2. **FAQs.** Every PDF has four FAQs. They are **not on the website yet**: the service pages currently show one shared FAQ list. Should each page show its own FAQs? That needs a small development change.
 3. **Front End vs Backend keywords.** The Front End page targets **"Frontend and Backend Web Development"**, but there is also a separate Backend page that targets **"Backend Web Development Company"**. Two pages competing for "backend" keywords may hurt both. Please confirm this is intended.
-4. **Website Maintenance PDF.** It can't be used as it is (details below). Please send a corrected version.
+4. **Website Maintenance PDF.** Its process was a copy of Backend's, so we wrote a maintenance process for the website ourselves (details below). Please check it, or send a corrected version.
 5. **Duplicate file.** "Stationery Design.pdf" and "Stationery Design (1).pdf" are the same file.
 6. **"Best SEO company".** The SEO page calls us **"the best SEO company"** as a fact, in the intro and the meta title. This is a strong claim that we can't prove. Is the business happy to publish it?
 7. **Paid Advertising targets only Facebook.** The page also covers Google Ads and PPC, but the meta title, hero and headings target only **"Facebook Advertising Agency"**. Please confirm that Google Ads searches shouldn't be targeted here.
@@ -427,9 +427,21 @@ The process section in this PDF was **copied from the Custom Software page** and
 
 ---
 
-## Website Maintenance & Support – not used, needs a new version
+## Website Maintenance & Support – updated, process rewritten
 
-This page was **not updated** because the PDF has these problems:
+This page was **at first left unchanged** because the PDF has the problems listed below. It has **now been updated** as follows:
+
+| Section | What we did | Status |
+|---|---|---|
+| SEO, hero, intro, "Why choose" heading and text | Taken from the PDF | Fixed |
+| Hero | "…keeps crashing **because of** extra load! … a solution to this **query**!" → "…keeps crashing **under** extra load! … a solution to this **problem**!" | Fixed |
+| Intro | "Our website maintenance **Services**" → "…website maintenance **services**" | Fixed |
+| "Why choose" steps | The PDF has none, so the page keeps its existing five steps (Website Assessment, Maintenance Planning, Updates & Improvements, Testing & Monitoring, Ongoing Support) | Fixed |
+| Process | The PDF's process is Backend's. We kept its six-step shape and rewrote each step for maintenance: **Understanding Your Website, Planning, Updates & Bug Fixes, Security & Backups, Testing & Fixing Issues, Ongoing Support**, under the heading "Our Systematic Website **Maintenance** Workflow". **Please review this text: it was written by us, not the content writer.** | Fixed |
+| "Broaden…" heading and text | The PDF's version is about **backend** services, so the page keeps "Broaden Your Businesses with Our Different Services" and its existing text | Fixed |
+| "runs smoothly **24/7**" and "**one of the best**" | Kept as written. Please confirm both (see point 5 below). | Live |
+
+The problems in the PDF:
 
 1. **The process section is a copy of the Backend page.** It's titled "**Our Systematic Backend Development Workflow**" and describes developing a backend and API integrations, which has nothing to do with website maintenance. It also contains older mistakes that the Backend PDF has since fixed: "this is where **comes the real development**", "behind the **scene**", "we also **setup** the database".
 2. **No "Why choose" steps.** Every other PDF has five short steps under "Why Choose…". This one has none.
@@ -440,4 +452,4 @@ This page was **not updated** because the PDF has these problems:
    - "runs smoothly **24/7**" – do we actually offer 24/7 support?
    - "**one of the best** website maintenance services" – can we back that up?
 
-**Needed:** a website-maintenance process (6 steps), 5 "Why choose" steps, and a corrected "Broaden…" heading and text.
+**Still needed in the PDF:** 5 "Why choose" steps, a website-maintenance process to replace ours (or approval of ours), and a corrected "Broaden…" heading and text.
