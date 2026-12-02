@@ -53,7 +53,7 @@ export type ServiceCopy = {
 export const serviceCopy: Record<string, ServiceCopy> = {
   "brand-identity-logo-design": {
     seo: {
-      title: "Ink Pixel Studios | Logo Design Services Company",
+      title: "InkPixel Studios Logo Design Services Company In Pakistan",
       description:
         "Avail Ink Pixel Studios' creative logo design services, a company offering brand identity, website development, and tailored digital solutions.",
     },
@@ -439,7 +439,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
   },
   "social-media-branding": {
     seo: {
-      title: "Social Media Marketing and Advertising | Ink Pixel Studios",
+      title: "InkPixel Studios | Social Media Marketing And Advertising Agency Pakistan",
       description:
         "Build a stronger online presence with our social media marketing and advertising services. Connect with your audience through strategic campaigns.",
     },
@@ -636,7 +636,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
   },
   "web-development": {
     seo: {
-      title: "Website Development Company | Web Development Services",
+      title: "InkPixel Studios Pakistan No.1 Website Development Company",
       description:
         "Looking for a reliable website development company? We create responsive, user-friendly websites tailored to your business goals and customer needs.",
     },
@@ -733,7 +733,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
   },
   "cms-development": {
     seo: {
-      title: "CMS Development Company | Ink Pixel Studios",
+      title: "Custom CMS Development Services for Your Business | InkPixel Studios",
       description:
         "Looking for a CMS development company? We build custom CMS websites with easy content management, flexible features, and scalable solutions.",
     },
@@ -829,7 +829,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
   },
   "backend-api-development": {
     seo: {
-      title: "Backend Web Development Company | Ink Pixel Studios",
+      title: "InkPixel Studios Backend Web Development Company In Karachi",
       description:
         "Looking for a backend web development company? We create secure, scalable backend systems and API integrations for your business applications.",
     },
@@ -925,7 +925,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
   },
   "ecommerce-development": {
     seo: {
-      title: "Ecommerce Website Development in Pakistan | Ink Pixel Studios",
+      title: "Ecommerce Website Development In Pakistan | InkPixel Studios",
       description:
         "Looking for ecommerce website development in Pakistan? We create eCommerce websites with responsive designs and smooth shopping experiences.",
     },
@@ -1026,7 +1026,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
   },
   "frontend-development": {
     seo: {
-      title: "Frontend and Backend Web Development | Ink Pixel Studios",
+      title: "Frontend And Backend Web Development Agency In Karachi",
       description:
         "Explore frontend and backend web development with us. Build responsive, user-friendly websites with modern interfaces and functionality.",
     },
@@ -1125,7 +1125,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
   },
   "website-maintenance": {
     seo: {
-      title: "Website Maintenance Services | Ink Pixel Studios",
+      title: "InkPixel Studios Website Maintenance Services Agency In Karachi",
       description:
         "Keep your website secure, updated, and running smoothly with website maintenance services from us. Get reliable support and updates.",
     },
@@ -1224,7 +1224,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
   },
   "social-media-marketing": {
     seo: {
-      title: "Social Media Marketing Agency | Ink Pixel Studios",
+      title: "InkPixel Studios No.1 Social Media Marketing Agency In Pakistan",
       description:
         "Looking for a social media marketing agency? We help businesses grow online through creative content and audience-focused social media management.",
     },
@@ -1320,7 +1320,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
   },
   "paid-advertising": {
     seo: {
-      title: "Facebook Advertising Agency | Paid Ads - Ink Pixel Studios",
+      title: "Hire InkPixel Studios Facebook Advertising Agency in Pakistan",
       description:
         "Looking for a Facebook advertising agency? We create targeted Facebook and Instagram ads to attract leads and support business growth.",
     },
@@ -1512,7 +1512,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
   },
   seo: {
     seo: {
-      title: "Best SEO Company for Business Growth | Ink Pixel Studios",
+      title: "InkPixel Studios Best SEO Company in Karachi",
       description:
         "Looking for the best SEO company? We offer keyword research, on-page SEO, technical optimization, and strategies to improve your website's visibility.",
     },
@@ -1608,7 +1608,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
   },
   "content-marketing": {
     seo: {
-      title: "Content Marketing Agency & Services | Ink Pixel Studios",
+      title: "InkPixel Studios Pakistan No.1 Content Marketing Agency",
       description:
         "Looking for a content marketing agency? We offer content marketing services, including blog writing, website copy, SEO articles, and social media content.",
     },
@@ -1802,7 +1802,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
   },
   "custom-software-development": {
     seo: {
-      title: "Custom Software Development Agency | Ink Pixel Studios",
+      title: "InkPixel Studios Custom Software Development Agency In Karachi",
       description:
         "Looking for a custom software development agency? We create tailored solutions, business applications, and automated systems around your needs.",
     },
@@ -2214,7 +2214,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
   },
   "web-applications": {
     seo: {
-      title: "Web Application Development Services | Ink Pixel Studios",
+      title: "Hire Web Application Development Services Agency In Pakistan",
       description:
         "Looking for web application development services? Ink Pixel Studios builds custom web apps, interactive platforms, dashboards, and PWAs for businesses.",
     },
@@ -2505,7 +2505,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
   },
   "ios-app-development": {
     seo: {
-      title: "Best iOS Development Company | Ink Pixel Studios",
+      title: "InkPixel Studios Best iOS Development Company In Pakistan",
       description:
         "Looking for the best iOS development company? Ink Pixel Studios builds custom iPhone and iPad apps with intuitive designs and reliable performance.",
     },
