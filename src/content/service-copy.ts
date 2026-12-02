@@ -11,6 +11,10 @@
 // Brand Guidelines, Brand Launch, Stationery, Website & Digital Branding, and Social Media
 // Branding: SEO, hero, intro, "Why choose us", and process are from the per-page content PDFs
 // (2 Dec 2026), used verbatim at the project head's request (their FAQs are not used yet).
+// Web Development, CMS Development, Backend & API, E-Commerce, and Front End Development: the
+// same sections from their PDFs (2 Dec 2026), with obvious typos fixed (e.g. "improvised" →
+// "improved") at the project head's request; FAQs not used. Website Maintenance waits for a
+// corrected PDF (its process is a copy of Backend's).
 
 export type ServiceCopy = {
   seo?: { title: string; description: string };
@@ -622,25 +626,37 @@ export const serviceCopy: Record<string, ServiceCopy> = {
     },
   },
   "web-development": {
+    seo: {
+      title: "Website Development Company | Web Development Services",
+      description:
+        "Looking for a reliable website development company? We create responsive, user-friendly websites tailored to your business goals and customer needs.",
+    },
+    hero: {
+      title: "Ink Pixel Studio – A Website Development Company Building Digital Experiences",
+      subheading: "Website Development Services Designed Around Your Business",
+      descriptionTitle: "Custom Website Development",
+      text: "Ink Pixel Studio is a website development company focused on creating powerful, impactful and lasting digital experiences through smart technology, creative design and strategic thinking. Our focus is on helping businesses establish a strong online presence with websites that combine functionality, usability and modern design. Our approach supports business growth, improves user experiences and offers brands the foundation they need to scale and stand out in an increasingly competitive online world.",
+    },
     intro: {
-      title: "Web Development Services",
+      title: "Responsive Website Development Company",
       text: [
-        "At Ink Pixel Studios, we create impactful digital experiences with custom web development solutions that align with your business objectives. Whether you're looking for a responsive business website, a dynamic web application, or a feature-packed ecommerce platform, our custom web development solutions deliver both functionality and usability, coupled with a modern design that looks the part. We're concerned with making your site mobile friendly, optimizing your website for performance and making it easy to navigate so that your site will work well on your mobile device.",
+        "At Ink Pixel Studio, we create impactful digital experiences through improved web development solutions designed around your business objectives. As a website development company, we understand that every business has different requirements, which is why we develop websites that reflect your goals, serve your audience and support your day-to-day operations.",
       ],
     },
     whyChooseUs: {
-      text: "We listen to your audience, goals, and technical needs and create a solution for you. Our difference is that we don't use a 'one-size-fits-all' solution, something that's specific and thorough to the details, and we only build scalable websites. From launching new businesses to upgrading current websites, we build them with the ability to bolster your online presence and pave the way for long-term growth.",
+      title: "Why Choose Ink Pixel Studio as Your Website Development Company?",
+      text: "Choosing the right website development company means finding a team that understands your audience, business goals and technical requirements. At Ink Pixel Studio, we take the time to understand what your business needs before developing a solution. Rather than going with a one-size-fits-all approach, we focus on creating customized websites that address your specific requirements and provide room for future growth.",
       steps: [
         {
           title: "Discovery & Planning",
-          text: "We talk through your business objectives, your audience, what your website needs to be like, what you want it to do.",
+          text: "We get to know your business objectives, your audience, what your website needs to be like, what you want it to do.",
         },
         {
           title: "Structure & Design",
           text: "We design the website structure, navigation and visual components to ensure intuitive user experience.",
         },
         {
-          title: "Web Development",
+          title: "Website Development",
           text: "Your website is created with appropriate technologies, keeping the elements of responsive design, functionality and performance in mind.",
         },
         {
@@ -653,9 +669,39 @@ export const serviceCopy: Record<string, ServiceCopy> = {
         },
       ],
     },
+    workflow: {
+      title: "Our Comprehensive Web Development Workflow",
+      text: "As a website development company, we use a lean and agile approach that encourages clear communication, thoughtful planning and continuous collaboration throughout the development process.",
+      steps: [
+        {
+          title: "Project Analysis",
+          text: "Every successful website begins with understanding your business objectives and project requirements. We discuss your vision, target audience, industry, competitors, desired website features and technical expectations.",
+        },
+        {
+          title: "Research",
+          text: "Once we understand your requirements, we assess your industry, audience expectations, competitors and relevant technology options. As a website development company, we use this information to plan the website structure, select suitable technologies, define essential features and establish a development roadmap aligned with your goals.",
+        },
+        {
+          title: "Website Design & Development",
+          text: "Our team transforms the approved project plan into a functional digital experience. We focus on creating a user-friendly website structure, responsive layouts and essential features that support your business operations.",
+        },
+        {
+          title: "Testing",
+          text: "After development, we review the website's functionality and overall user experience. We test navigation, interactive elements, forms, responsiveness and other important features to identify areas that need improvement.",
+        },
+        {
+          title: "Quality Assurance",
+          text: "Before launch, we conduct a final quality review to check website functionality, consistency, usability and performance. We assess loading speed, mobile responsiveness, navigation and compatibility across commonly used browsers and devices.",
+        },
+        {
+          title: "Website Launch & Ongoing Support",
+          text: "Once the website has been reviewed and approved, we prepare it for launch and assist with making it accessible to your audience. We also provide support for relevant updates, maintenance and improvements as your business requirements evolve.",
+        },
+      ],
+    },
     more: {
-      title: "Broaden Your Businesses with Our Different Services",
-      text: "Learn about custom web development solutions that can enhance your website's visibility, user-friendliness, and ability to drive business growth. Ink Pixel Studios offers a blend of cutting-edge technology and a personalized touch, developing digital solutions with your objectives in mind.",
+      title: "Broaden Your Businesses With Our Different Services",
+      text: "Whether you need a responsive business website, a dynamic web application, or a feature-rich eCommerce platform, our website development company brings together practical functionality and user-friendly design.",
       items: [
         {
           title: "Websites",
@@ -663,7 +709,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
         },
         {
           title: "E-Commerce",
-          text: "We provide eCommerce website development solutions that enable businesses to create an online store that is easy to navigate, showcases products, and offers a smooth shopping experience.",
+          text: "We provide eCommerce website development solutions that enable businesses to create an online store that is easy to navigate, showcases products and offers a smooth shopping experience.",
         },
         {
           title: "Web Applications",
@@ -677,13 +723,25 @@ export const serviceCopy: Record<string, ServiceCopy> = {
     },
   },
   "cms-development": {
+    seo: {
+      title: "CMS Development Company | Ink Pixel Studio",
+      description:
+        "Looking for a CMS development company? We build custom CMS websites with easy content management, flexible features, and scalable solutions.",
+    },
+    hero: {
+      title: "CMS Development Company Building Custom Content Management Solutions",
+      subheading: "Custom CMS Development Services for Your Business",
+      descriptionTitle: "WordPress CMS Development",
+      text: "Are you in search of a CMS development company that can make managing your website content easier? At Ink Pixel Studio, we build customized content management systems that give businesses greater control over their websites, pages, blogs, and media.",
+    },
     intro: {
-      title: "CMS Development Services",
+      title: "CMS Solutions Designed Around Your Business Workflows",
       text: [
-        "Unlike generic CMS development solutions, Ink Pixel Studios offers customized services to make web management a breeze, providing businesses with more control over their digital content. Whether it's a custom WordPress site, or a flexible CMS website, we deliver solutions that allow easy updating of pages, publishing blogs, and handling media. Our custom CMS solutions are built around your workflows, using easy-to-use dashboards, responsive design, security and scalability.",
+        "Unlike generic CMS development solutions, Ink Pixel Studio offers customized services to make web management a breeze, providing businesses with more control over their digital content. Whether it's a custom WordPress site, or a flexible CMS website, we deliver solutions that allow easy updating of pages, publishing blogs, and handling media. Our custom CMS solutions are built around your workflows, using easy-to-use dashboards, responsive design, security and scalability.",
       ],
     },
     whyChooseUs: {
+      title: "Why Choose Ink Pixel Studio as Your CMS Development Company?",
       text: "Our emphasis is on developing practical, efficient, business-appropriate content management systems. The difference with us is personalization; we aren't going to force your business into a structure that doesn't suit your content and your future needs.",
       steps: [
         {
@@ -708,9 +766,38 @@ export const serviceCopy: Record<string, ServiceCopy> = {
         },
       ],
     },
+    workflow: {
+      title: "Our Simple and Frictionless CMS Development Process",
+      steps: [
+        {
+          title: "Understanding Your Content and Business Requirements",
+          text: "We begin by learning about your business, website goals, content requirements, and the people who will manage your website. We discuss the types of pages, posts, media, and features you need so we can understand how your CMS should support your daily operations.",
+        },
+        {
+          title: "Planning the CMS Structure and Platform",
+          text: "Based on your requirements, we identify a suitable content management platform and plan the website structure, content categories, user roles, and essential features. We also map out the workflows to make sure the system is easy to manage and can accommodate future changes.",
+        },
+        {
+          title: "Designing the CMS Interface and Experience",
+          text: "We create a clear, user-friendly interface for both website visitors and content administrators. From responsive website layouts to organized dashboards and simple editing controls, we focus on making the overall experience intuitive and accessible.",
+        },
+        {
+          title: "Developing and Customizing Your CMS",
+          text: "Our development team builds and configures the CMS according to the approved plan. We work on custom themes, content structures, plugins or integrations, user permissions, and other required functionality to create a system that fits your business rather than forcing you into a generic setup.",
+        },
+        {
+          title: "Testing and Optimizing the CMS",
+          text: "Before launch, we test the website and content management system across relevant browsers and devices. We review content publishing, editing workflows, functionality, loading performance, security, and responsiveness, making improvements wherever necessary.",
+        },
+        {
+          title: "Launching and Providing Ongoing Support",
+          text: "Once the CMS is ready, we deploy the website and help you understand how to manage its content and features. We can also assist with maintenance, updates, troubleshooting, and improvements to keep your content management system working smoothly as your business grows.",
+        },
+      ],
+    },
     more: {
       title: "Broaden Your Businesses with Our Different Services",
-      text: "Learn about custom web development solutions that can enhance your website's visibility, user-friendliness, and ability to drive business growth. Ink Pixel Studios offers a blend of cutting-edge technology and a personalized touch, developing digital solutions with your objectives in mind.",
+      text: "Learn about custom web development solutions that can enhance your website's visibility, user-friendliness, and ability to drive business growth. Ink Pixel Studio offers a blend of cutting-edge technology and a personalized touch, developing digital solutions with your objectives in mind.",
       items: [
         {
           title: "Websites",
@@ -732,14 +819,26 @@ export const serviceCopy: Record<string, ServiceCopy> = {
     },
   },
   "backend-api-development": {
+    seo: {
+      title: "Backend Web Development Company | Ink Pixel Studio",
+      description:
+        "Looking for a backend web development company? We create secure, scalable backend systems and API integrations for your business applications.",
+    },
+    hero: {
+      title: "Backend Web Development Company Building Reliable Digital Solutions",
+      subheading: "Custom Backend Development Services for Your Business",
+      descriptionTitle: "Server-Side Application Development",
+      text: "At Ink Pixel Studio, we aim to offer businesses modern, state-of-the-art technological solutions, because we are the backend web development company that ensures their businesses and business websites stay up-to-date. With our team of experts and your vision, let's create something that truly reflects your brand's identity!",
+    },
     intro: {
-      title: "Backend & API Development",
+      title: "Backend and API Solutions for Different Business Needs",
       text: [
-        "At Ink Pixel Studios we create the technology that empowers the seamless digital experience with reliable backend development and API development services. Whether it's database management, server-side programming, secure authentication, or third-party integration, our solutions ensure that your website or application runs smoothly and efficiently behind the scenes. We offer custom backend development services to facilitate business processes and API integration solutions to ensure seamless communication between platforms, applications and external services.",
+        "At Ink Pixel Studio, we develop the technology that empowers the seamless digital experience with reliable backend development and API development services. Whether it's database management, server-side programming, secure authentication, or third-party integration, our innovative backend development solutions always ensure that your website or your mobile application runs smoothly and efficiently. As a backend web development company, we facilitate business processes and API integration solutions to ensure seamless communication between platforms, applications and external services.",
       ],
     },
     whyChooseUs: {
-      text: "Our emphasis is on developing secure, efficient and scalable systems to meet your technical needs. We're different because we take a personal approach to development, function, and cater to solutions that can grow with your business as it changes. From new application development to optimizing existing systems, we provide the strong technical base that enables sustained digital growth.",
+      title: "Why Choose Ink Pixel Studio as Your Backend Web Development Company?",
+      text: "Our focus at Ink Pixel Studio is on developing secure, efficient and scalable systems to meet your technical needs. We take a personal approach to development and function, and cater to solutions that can grow with your business as it changes. From new application development to optimizing existing systems, we provide the strong technical base that enables sustained digital growth.",
       steps: [
         {
           title: "Requirements Analysis",
@@ -758,14 +857,43 @@ export const serviceCopy: Record<string, ServiceCopy> = {
           text: "We then test API responses, system performance, data handling & security to find and fix problems.",
         },
         {
-          title: "Deployment & Support",
-          text: "We deploy the agreed solution, test the system and offer agreed support & maintenance.",
+          title: "Finalization & Support",
+          text: "We finalize the agreed solution, review the system and offer ongoing support & maintenance throughout the process.",
+        },
+      ],
+    },
+    workflow: {
+      title: "Our Systematic Backend Development Workflow",
+      steps: [
+        {
+          title: "Understanding Your Project",
+          text: "Our first and foremost step is to find out what you want your website or app to do before we start coding. We get to know your business objectives, the features you're thinking of integrating, as well as what your users will require. This provides us with a clear starting point and we can plan a backend that will work for your business.",
+        },
+        {
+          title: "Planning",
+          text: "After we have a clearer understanding of the business objectives, we decide how everything should work behind the scenes. As a backend web development company, we have the experience and the experts required to understand the best technology, frameworks, database and server needs for your website or app.",
+        },
+        {
+          title: "Develop the Backend & Handle Data",
+          text: "This is the most important phase as this is where real development occurs. We create the backend capabilities that process the data, take care of requests, and ensure your website or application runs properly. We also set up the database to be structured and stored correctly. From user account management to form submission and supporting other website features, we ensure that backend development is done with your platform's operational needs in mind.",
+        },
+        {
+          title: "API Integration & Other Systems",
+          text: "Almost every website requires a way to communicate with other tools and services. API integrations are where you can get this help. We link the various components of your platform to enable them to communicate and collaborate. This can range from a payment system, user authentication, external applications, or other third-party tools. We want these connections to be efficient and seamless, but not overly complicated.",
+        },
+        {
+          title: "Testing & Fixing Issues",
+          text: "Before the backend goes live, we test how everything works. We validate database operations, API connections, user authentication, and features created for your project. When something is not working as it should, we make the needed changes. We also review performance and relevant security measures to help ensure that the system is capable of handling the intended workload.",
+        },
+        {
+          title: "Launching",
+          text: "After everything has been verified and approved, we take care of the backend deployment. We set up your required environment and ensure that the system is prepared to host your website or application. Our work doesn't have to stop at launch. You may need updates, new features or technical improvements as your business expands. We can support your backend with continuous maintenance to keep it working as you need.",
         },
       ],
     },
     more: {
-      title: "Broaden Your Businesses with Our Different Services",
-      text: "Learn about custom web development solutions that can enhance your website's visibility, user-friendliness, and ability to drive business growth. Ink Pixel Studios offers a blend of cutting-edge technology and a personalized touch, developing digital solutions with your objectives in mind.",
+      title: "Broaden Your Businesses with Our Backend Development Services",
+      text: "Learn more about our custom backend development services that can enhance your website's visibility, user-friendliness, and ability to drive business growth. Ink Pixel Studio offers a blend of cutting-edge technology and a personalized touch, developing digital solutions with your objectives in mind.",
       items: [
         {
           title: "Websites",
@@ -787,40 +915,86 @@ export const serviceCopy: Record<string, ServiceCopy> = {
     },
   },
   "ecommerce-development": {
+    seo: {
+      title: "Ecommerce Website Development in Pakistan | Ink Pixel Studio",
+      description:
+        "Looking for ecommerce website development in Pakistan? We create eCommerce websites with responsive designs and smooth shopping experiences.",
+    },
+    hero: {
+      title: "Ecommerce Website Development in Pakistan for Growing Businesses",
+      subheading: "Custom E-Commerce Development Services for Your Online Store",
+      descriptionTitle: "Custom Online Store Development",
+      text: "At Ink Pixel Studio, we help businesses establish and expand their digital presence through customized eCommerce solutions. Our approach to ecommerce website development in Pakistan combines smart technology, creative design and strategic planning to create online stores that are functional, user-friendly and built around business needs.",
+    },
     intro: {
-      title: "E-Commerce Development",
+      title: "E-Commerce Solutions for Different Business Models",
       text: [
-        "Create products and make them available online with our custom ecommerce website development services at Ink Pixel Studios. Whether it's designing bespoke eCommerce platforms or connecting secure payment processors, product catalogs, and inventory systems, we deliver smooth shopping journeys which make it easier for the buyers to buy. We specialize in creating responsive, easy-to-navigate and user-friendly e-commerce experiences that help achieve customer satisfaction and business growth.",
+        "At Ink Pixel Studio, we help you make your products accessible to your online customers. We create customized online stores with interactive features that help businesses display their products, manage digital sales and provide convenient add-to-cart and checkout experiences. Our approach to ecommerce website development in Pakistan focuses on building platforms that combine attractive storefronts with the functionality needed to support everyday eCommerce operations.",
+        "Whether you need a customized online store or features for secure payment processing, product catalogs, shopping carts and inventory management, we have every solution according to your business needs. We look at how customers browse products, explore categories, review product details and complete purchases to create a smooth and straightforward shopping journey.",
+        "We also focus on providing your online store with responsive layouts, intuitive navigation and consistent website performance across different devices. By combining practical functionality and thoughtful design, we create eCommerce platforms that make online shopping easier for customers while helping businesses improve their digital presence, support customer satisfaction and work toward long-term growth.",
       ],
     },
     whyChooseUs: {
-      text: "Our creative design combines with functional usability to create online stores that are in line with the goals of your business. Our uniqueness lies in the personal touch, understanding of the customer journey, and flexibility and scalability of our solutions as opposed to just a storefront. From starting an online business to updating your store, we can help you create a strong online presence that can help your brand grow.",
+      title: "Why Choose Ink Pixel Studio for Ecommerce Website Development in Pakistan?",
+      // Three paragraphs in the PDF; this section shows one, so they're joined behind "Read more".
+      text: "Creating an effective online store requires more than simply displaying products on a website. It involves understanding customer expectations, business objectives and the features needed to make online shopping convenient. At Ink Pixel Studio, we combine creative design with functional usability to develop eCommerce platforms that reflect your brand and support your business goals. Our approach to ecommerce website development in Pakistan is centered on customized solutions rather than generic storefronts. We take the time to understand your products, target audience and customer journey before planning the structure and functionality of your online store. From product presentation and category organization to shopping cart features and checkout processes, we consider the details that influence the overall shopping experience. We also focus on flexibility and scalability, allowing your online store to adapt as your product range, customer base and operational needs evolve. Whether you're launching a new online business or upgrading an existing eCommerce platform, we help you build a stronger digital presence with a solution designed to support your brand's ongoing development.",
+      readMore: true,
       steps: [
         {
           title: "Discovery & Planning",
-          text: "Our team understands what products you are looking for, your customers, your goals and your store needs.",
+          text: "We talk through your business objectives, your audience, what your website needs to be like, what you want it to do.",
         },
         {
-          title: "Product Categories, Layout, Navigation, Shopping Experience",
-          text: "We plan product categories, layout, navigation, and smooth shopping experience.",
+          title: "Structure & Design",
+          text: "We design the website structure, navigation and visual components to ensure intuitive user experience.",
         },
         {
-          title: "Development & Integration",
-          text: "We create your e-commerce platform and connect all essential elements like payment gateways, inventory systems and shipping options.",
+          title: "Ecommerce Development",
+          text: "Your eCommerce website is created with appropriate technologies, keeping the elements of responsive design, functionality and performance in mind.",
         },
         {
           title: "Testing & Optimization",
-          text: "Testing checkout functionality, mobile responsiveness, website speed and payment processes.",
+          text: "Testing of features, browser compatibility, mobile friendly, loading speed and usability of the website in order to identify issues.",
         },
         {
           title: "Launch & Support",
-          text: "We launch your approved online store and support agreed with you to ensure that your store performs to best of its ability.",
+          text: "We launch and support your approved website and help keep it running smoothly as agreed.",
+        },
+      ],
+    },
+    workflow: {
+      title: "Our Simple, Frictionless eCommerce Website Development Workflow",
+      text: "At Ink Pixel Studio, we follow a structured and collaborative development workflow to keep every project organized, efficient and aligned with your business objectives. Our approach to ecommerce website development in Pakistan combines lean and agile working practices with clear communication and continuous collaboration.",
+      steps: [
+        {
+          title: "Project Discovery & Requirement Analysis",
+          text: "Every successful website begins with understanding your business objectives and project requirements. We discuss your vision, target audience, industry, competitors, desired website features and technical expectations.",
+        },
+        {
+          title: "Research & Technical Planning",
+          text: "Once we understand your requirements, we assess your industry, audience expectations, competitors and relevant technology options. As a website development company, we use this information to plan the website structure, select suitable technologies, define essential features and establish a development roadmap aligned with your goals.",
+        },
+        {
+          title: "Website Design & Development",
+          text: "Our team transforms the approved project plan into a functional digital experience. We focus on creating a user-friendly website structure, responsive layouts and essential features that support your business operations.",
+        },
+        {
+          title: "Testing & Refinement",
+          text: "After development, we review the website's functionality and overall user experience. We test navigation, interactive elements, forms, responsiveness and other important features to identify areas that need improvement.",
+        },
+        {
+          title: "Quality Assurance & Performance Optimization",
+          text: "Before launch, we conduct a final quality review to check website functionality, consistency, usability and performance. We assess loading speed, mobile responsiveness, navigation and compatibility across commonly used browsers and devices.",
+        },
+        {
+          title: "Website Launch & Ongoing Support",
+          text: "Once the website has been reviewed and approved, we prepare it for launch and assist with making it accessible to your audience. We also provide support for relevant updates, maintenance and improvements as your business requirements evolve.",
         },
       ],
     },
     more: {
-      title: "Broaden Your Businesses with Our Different Services",
-      text: "Learn about custom web development solutions that can enhance your website's visibility, user-friendliness, and ability to drive business growth. Ink Pixel Studios offers a blend of cutting-edge technology and a personalized touch, developing digital solutions with your objectives in mind.",
+      title: "Broaden Your Business with Our Different Services",
+      text: "Our services complement our approach to ecommerce website development in Pakistan, helping businesses build a consistent and functional digital presence.",
       items: [
         {
           title: "Websites",
@@ -828,54 +1002,98 @@ export const serviceCopy: Record<string, ServiceCopy> = {
         },
         {
           title: "E-Commerce",
-          text: "We provide eCommerce website development solutions that enable businesses to create an online store that is easy to navigate, showcases products, and offers a smooth shopping experience.",
+          text: "We provide eCommerce website development solutions that enable businesses to create an online store that is easy to navigate, showcases products and offers a smooth shopping experience.",
         },
         {
-          title: "Frontend Development",
-          text: "We build engaging, responsive frontend interfaces using modern web technologies to ensure your website looks great and works smoothly across devices.",
+          title: "Web Applications",
+          text: "We build tailor-made Web Apps that streamline processes, make things accessible and resolve your business problems.",
         },
         {
-          title: "Backend & API Development",
-          text: "Our backend development and API integration services power your website behind the scenes, managing databases, business logic, user authentication, and communication between applications.",
+          title: "Content Management System",
+          text: "With our CMS development services, you can easily manage, update and organize the content on your website without having to be an expert in technical matters.",
         },
       ],
     },
   },
   "frontend-development": {
+    seo: {
+      title: "Frontend and Backend Web Development | Ink Pixel Studio",
+      description:
+        "Explore frontend and backend web development with us. Build responsive, user-friendly websites with modern interfaces and functionality.",
+    },
+    hero: {
+      title: "Frontend and Backend Web Development for Better Digital Experiences",
+      subheading: "Frontend Development Services That Bring Your Ideas to Life",
+      descriptionTitle: "Responsive Website Interfaces",
+      text: "At Ink Pixel Studio, we make your vision come alive with our exemplary frontend and backend development services. We develop your website using HTML, CSS, JavaScript and the latest and trending front-end frameworks to create responsive and easy-to-navigate websites, with exceptional website performance and compatibility across any device.",
+    },
     intro: {
-      title: "Front End Development",
+      title: "Connecting Frontend and Backend Web Development",
       text: [
-        "At Ink Pixel Studios, we make designs come alive with a custom frontend development service. We develop your website using fresh HTML, CSS, JavaScript and the latest front-end frameworks to create responsive and attractive interfaces, optimizing website performance and compatibility across devices. Whether it's interactive web pages or user interfaces that are dynamic, we always focus on usability, accessibility, and performance in our custom frontend development solutions.",
+        "Whether you want interactive web pages or dynamic user interfaces, we are always here to provide you with a solution that focuses on usability, accessibility, and performance in our custom frontend development solutions. We go the extra mile, especially when it comes to building interfaces that are personalized, detailed and completely aligned with your brand and business objectives. Avail our frontend and backend development services today and let's build something that makes an impact!",
       ],
     },
     whyChooseUs: {
-      text: "We prioritize user experience and ensure that our interfaces are not only aesthetically pleasing but also intuitive and easy to use. We're different because we go the extra mile, especially when it comes to building interfaces that are personalized, detailed and completely aligned with your brand and business objectives. From new website builds to enhancements to your existing application, we create smooth user experiences (UX) to ensure that your business gets a great impression online.",
+      title: "Why Choose Ink Pixel Studio for Frontend and Backend Web Development?",
+      text: "We prioritize user experience and ensure that our interfaces are not only aesthetically pleasing but also intuitive and easy to use. From creating new websites to enhancements to your existing application, we create smooth user experiences (UX) to ensure that your business gets a great impression online.",
       steps: [
         {
           title: "Requirement Analysis",
-          text: "We know your objectives, your target audience, your design requirements and your functional requirements.",
+          text: "We start by understanding your objectives, your target audience, your design requirements and your functional requirements.",
         },
         {
           title: "UI Planning",
-          text: "We design pages, user flows and interactive components to ensure a seamless user experience.",
+          text: "Then we move on to designing pages, user flows and interactive components to ensure a seamless user experience.",
         },
         {
-          title: "Frontend Coding",
+          title: "Frontend and Backend Development",
           text: "We convert approved designs into working interfaces using appropriate frontend technologies and responsive coding of the interface.",
         },
         {
           title: "Test & Optimization",
-          text: "We test responsiveness, browser compatibility, accessibility, and loading performance on a wide variety of devices.",
+          text: "We test responsiveness, browser compatibility, accessibility, and loading performance on different devices so that the end product is always a winner amongst the rest of your competition.",
         },
         {
-          title: "Deployment & Review",
-          text: "We deploy the agreed interface and test it for working and agree to support the improvement of the working interface.",
+          title: "Final Review",
+          text: "In the end, we review the end product and, if everything turns out perfect, we launch it!",
+        },
+      ],
+    },
+    // The PDF's process was written for an online store; its shop wording is changed to a
+    // website's here (project head, 2 Dec 2026).
+    workflow: {
+      title: "Our Comprehensive Frontend and Backend Development Workflow",
+      text: "At Ink Pixel Studio, we follow a structured and collaborative development workflow to keep every project organized, efficient, and aligned with your business objectives. Our frontend and backend development services combine lean and agile working practices with clear communication and continuous collaboration.",
+      steps: [
+        {
+          title: "Project Analysis",
+          text: "Every project starts with knowing your business model, products or services, target audience, goals, and objectives. We discuss your needs for your website, what features you would like to have, what you are expecting to see in your website's design, and what you need your website to do.",
+        },
+        {
+          title: "Planning",
+          text: "After going through the entire plan, we design the structure, functions and technical foundation of your website. Based on your objectives, we identify suitable technologies.",
+        },
+        {
+          title: "Frontend Design & Development",
+          text: "The visual and most interactive features of your website are built by our team to provide your visitors with an unforgettable user experience. Our team of developers specializes in creating responsive layouts, easy navigation and a user-friendly experience for your website.",
+        },
+        {
+          title: "Backend Development & Feature Integration",
+          text: "We create the foundation on which your website works. It involves building important systems such as content management, user accounts, forms, data processing and third-party integrations. Our frontend & backend development services combine the user experience with the technical function behind the scenes.",
+        },
+        {
+          title: "Testing Phase",
+          text: "This is one of the most important phases as we test the website before we launch it to ensure it is functional and easy-to-navigate. Key features like navigation, search, forms, user accounts, integrations and more are tested for possible problems that need to be addressed.",
+        },
+        {
+          title: "Website Launch & Ongoing Support",
+          text: "After the website has been tested and approved multiple times, we get it ready for your visitors. We also offer ongoing support that your website might need as your business grows.",
         },
       ],
     },
     more: {
       title: "Broaden Your Businesses with Our Different Services",
-      text: "Learn about custom web development solutions that can enhance your website's visibility, user-friendliness, and ability to drive business growth. Ink Pixel Studios offers a blend of cutting-edge technology and a personalized touch, developing digital solutions with your objectives in mind.",
+      text: "Learn about our custom frontend and backend web development services that can enhance your website's visibility, user-friendliness, and ability to drive business growth. Ink Pixel Studio offers a blend of cutting-edge technology and a personalized touch, developing digital solutions with your objectives in mind.",
       items: [
         {
           title: "Websites",

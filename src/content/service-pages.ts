@@ -91,17 +91,64 @@ const contact = "/contact";
 // "Why choose us?" (the document's title for every service page's steps), its last word accented.
 const whyChooseUsTitle = "Why choose *us?*";
 
+// The process steps of a page without its own (the design's), and their icons for those with.
+const defaultWorkflowSteps: IconItem[] = [
+  {
+    title: "Kick-Off with Project Idea",
+    text: "We align your vision with market reality through deep scope analysis and strategic expert consulting.",
+    icon: stepKickoff,
+  },
+  {
+    title: "Decide Tech Stack",
+    text: "Select high-performance, future-proof frameworks and tools optimized specifically for your unique project requirements and goals.",
+    icon: stepTechStack,
+  },
+  {
+    title: "Design",
+    text: "Our UI/UX specialists craft immersive, user-centric interfaces that blend aesthetic beauty with seamless, intuitive navigation.",
+    icon: stepDesign,
+  },
+  {
+    title: "Develop",
+    text: "Pro developers engineer robust backend systems and dynamic features using clean, scalable, and high-quality code.",
+    icon: stepDevelop,
+  },
+  {
+    title: "Test",
+    text: "We execute rigorous quality assurance and debugging cycles to ensure a flawless, high-performance user experience.",
+    icon: stepTest,
+  },
+  {
+    title: "Launch & Maintain",
+    text: "Deploy with confidence and evolve through continuous updates, security patches, and proactive performance monitoring support.",
+    icon: stepLaunch,
+  },
+];
+
+// A content PDF's process steps with the design's step icons, in order.
+const withStepIcons = (steps: { title: string; text: string }[]): IconItem[] =>
+  steps.map((step, index) => ({ ...step, icon: defaultWorkflowSteps[index % defaultWorkflowSteps.length].icon }));
+
+// The hero line of a page without its own (stand-in).
+const defaultHeroText =
+  "We build powerful digital experiences through smart technology, creative design, and strategic thinking—helping businesses grow, scale, and stand out in a digital-first world.";
+
+const webCopy = serviceCopy["web-development"];
+
 const webDevelopment: ServicePage = {
   slug: "web-development",
   name: "Web Development",
+  // SEO, hero, and process: the Web Development content PDF (service-copy.ts, 2 Dec 2026).
+  seo: webCopy.seo,
   caseStudyService: "development",
   // Stand-in.
   description:
     "Websites, online stores, web apps, and content-managed sites, designed, built, tested, and looked after by Ink Pixel Studios.",
   hero: {
-    // Stand-in: the design repeats the About page's title.
-    title: "Web Development Services Built to Grow Your Business",
-    text: "We build powerful digital experiences through smart technology, creative design, and strategic thinking—helping businesses grow, scale, and stand out in a digital-first world.",
+    title: webCopy.hero?.title ?? "Web Development Services Built to Grow Your Business",
+    text: webCopy.hero?.text ?? defaultHeroText,
+    subheading: webCopy.hero?.subheading,
+    descriptionTitle: webCopy.hero?.descriptionTitle,
     button: { label: "Explore Our Work", href: "/case-studies" },
   },
   // The design's form waits for the lead pipeline (P3-14); until then the card links to contact.
@@ -114,7 +161,7 @@ const webDevelopment: ServicePage = {
   // the list keeps the design's icons.
   intro: { ...serviceCopy["web-development"].intro, image: devices },
   offerings: {
-    title: whyChooseUsTitle,
+    title: webCopy.whyChooseUs.title ?? whyChooseUsTitle,
     text: serviceCopy["web-development"].whyChooseUs.text,
     button: { label: "Start with a Free Consultation", href: contact },
     items: serviceCopy["web-development"].whyChooseUs.steps,
@@ -166,41 +213,11 @@ const webDevelopment: ServicePage = {
     ],
   },
   workflow: {
-    title: "Our Simple, Frictionless Web Development Workflow",
-    // To check: may be copied from another agency's site (issue I6).
-    text: "We use lean, agile methodology for collaborative development and faster turnarounds. Join the ranks of the 100s of companies we helped with our optimized and result-driven web development process.",
-    steps: [
-      {
-        title: "Kick-Off with Project Idea",
-        text: "We align your vision with market reality through deep scope analysis and strategic expert consulting.",
-        icon: stepKickoff,
-      },
-      {
-        title: "Decide Tech Stack",
-        text: "Select high-performance, future-proof frameworks and tools optimized specifically for your unique project requirements and goals.",
-        icon: stepTechStack,
-      },
-      {
-        title: "Design",
-        text: "Our UI/UX specialists craft immersive, user-centric interfaces that blend aesthetic beauty with seamless, intuitive navigation.",
-        icon: stepDesign,
-      },
-      {
-        title: "Develop",
-        text: "Pro developers engineer robust backend systems and dynamic features using clean, scalable, and high-quality code.",
-        icon: stepDevelop,
-      },
-      {
-        title: "Test",
-        text: "We execute rigorous quality assurance and debugging cycles to ensure a flawless, high-performance user experience.",
-        icon: stepTest,
-      },
-      {
-        title: "Launch & Maintain",
-        text: "Deploy with confidence and evolve through continuous updates, security patches, and proactive performance monitoring support.",
-        icon: stepLaunch,
-      },
-    ],
+    title: webCopy.workflow?.title ?? "Our Simple, Frictionless Web Development Workflow",
+    text:
+      webCopy.workflow?.text ??
+      "We use lean, agile methodology for collaborative work and faster turnarounds, with you involved at every step.",
+    steps: webCopy.workflow ? withStepIcons(webCopy.workflow.steps) : defaultWorkflowSteps,
     button: { label: "Talk To Our Experts", href: contact },
   },
   // Site review (20 Nov 2026, project head): 100+ projects, as on the home page and About (was
@@ -247,10 +264,11 @@ function dummyServicePage(category: ServiceCategory, service: Service): ServiceP
     seo: copy?.seo,
     caseStudyService: category.slug,
     description: service.description,
+    // Web Development's button only: its subheading and description title are its own.
     hero: {
-      ...webDevelopment.hero,
+      button: webDevelopment.hero.button,
       title: copy?.hero?.title ?? `${name} Services Built to Grow Your Business`,
-      text: copy?.hero?.text ?? webDevelopment.hero.text,
+      text: copy?.hero?.text ?? defaultHeroText,
       ...(copy?.hero?.subheading && { subheading: copy.hero.subheading }),
       ...(copy?.hero?.descriptionTitle && { descriptionTitle: copy.hero.descriptionTitle }),
       ...(copy?.hero?.emphasizedText && { emphasizedText: copy.hero.emphasizedText }),
@@ -316,12 +334,8 @@ function dummyServicePage(category: ServiceCategory, service: Service): ServiceP
       text:
         copy?.workflow?.text ??
         "We use lean, agile methodology for collaborative work and faster turnarounds, with you involved at every step.",
-      ...(copy?.workflow && {
-        steps: copy.workflow.steps.map((step, index) => ({
-          ...step,
-          icon: webDevelopment.workflow.steps[index % webDevelopment.workflow.steps.length].icon,
-        })),
-      }),
+      // The page's own process, else the design's (not Web Development's, which is its own).
+      steps: copy?.workflow ? withStepIcons(copy.workflow.steps) : defaultWorkflowSteps,
     },
     stats: webDevelopment.stats,
   };
