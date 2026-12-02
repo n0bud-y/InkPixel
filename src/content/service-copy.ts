@@ -24,6 +24,8 @@
 // the studio named "Ink Pixel Studios" (project head); Web Applications' process, copied from
 // Custom Software in the PDF, uses web-application wording. FAQs not used.
 // The studio is "Ink Pixel Studios" on every page, whatever a PDF says (project head, 2 Dec 2026).
+// Brand Identity / Logo Design: intro and "Why choose" heading and text from its PDF (3 Dec 2026),
+// typos fixed; its meta title stays the SEO team's list's.
 
 export type ServiceCopy = {
   seo?: { title: string; description: string };
@@ -67,12 +69,12 @@ export const serviceCopy: Record<string, ServiceCopy> = {
     intro: {
       title: "Collaborate Today with the best Logo Design Services Company!",
       text: [
-        "Whether creating a new logo or refreshing an existing one, we craft cohesive brand identities—pairing custom logos with intentional color, typography, and visual systems. Our focus on cross-platform consistency helps your business build a clear, recognizable, and professional presence.",
+        "Whether you want to create a new logo or refresh your existing one, we create cohesive brand identity systems, from custom logo designs and carefully selected color schemes to typography and other essential visual elements, that reflect your business principles and communicate your message effectively. As a logo design services company, our approach focuses on maintaining consistency across different platforms and marketing materials, helping your business establish a recognizable and professional appearance.",
       ],
     },
     whyChooseUs: {
-      title: "Why Choose Ink Pixel Studios as Your Logo Design Services",
-      text: "Whether designing a new logo or refreshing an existing one, Ink Pixel Studios builds cohesive brand identities with custom logos, color, and typography—keeping your brand consistent and recognizable across every platform.",
+      title: "Why Choose Ink Pixel Studios as Your Logo Design Services Company?",
+      text: "At Ink Pixel Studios, we believe effective logo design is about much more than creating an attractive visual. It's about building a strong and recognizable brand identity that communicates your business message, strengthens brand recognition, and creates a consistent experience across digital and print platforms. As a logo design services company, we combine creative thinking, strategic research, and attention to detail to develop designs that reflect your brand's personality and business objectives.",
       steps: [
         {
           title: "Discovery & Consultation",
@@ -92,7 +94,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
         },
         {
           title: "Finalization & Delivery",
-          text: "Your finalized logo and agreed upon brand identity elements that can be used across your website, social media, marketing materials, etc.",
+          text: "We deliver your finalized logo and agreed-upon brand identity elements, ready to use across your website, social media, marketing materials and more.",
         },
       ],
     },

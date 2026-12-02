@@ -2,7 +2,7 @@
 
 **Website:** inkpixelstudios.com
 **Date:** 2 December 2026
-**Source:** the per-page content PDFs sent by the SEO team (25 PDFs)
+**Source:** the per-page content PDFs sent by the SEO team (26 PDFs)
 
 This note lists the mistakes found in the content PDFs, where each one is, and what was done about it on the website. Please use it to correct the PDFs, so the next round of content doesn't repeat them.
 
@@ -10,6 +10,7 @@ This note lists the mistakes found in the content PDFs, where each one is, and w
 
 | Page | Status on the website |
 |---|---|
+| Brand Identity / Logo Design | Updated, **obvious mistakes fixed** (intro and "Why choose" only; the rest already matched) |
 | Brand Guidelines / Brand Book | Updated, **text used exactly as written** (mistakes still live) |
 | Brand Launch & Implementation | Updated, **text used exactly as written** (mistakes still live) |
 | Stationery Design | Updated, **text used exactly as written** (mistakes still live) |
@@ -132,6 +133,26 @@ The biggest problem here is that parts of this page were **copied from the Logo 
 | Intro, paragraph 3 | "Our social media brand identity services **are different for** platforms such as Facebook…" – unclear | "…are **tailored to** platforms such as Facebook…" | Live |
 | FAQ 1 | "From **content content** planning…" – word repeated | "From content planning…" | Not used |
 | FAQ 4 | "regular content **,** brand communication" – extra space before the comma | "regular content, brand communication" | Not used |
+
+---
+
+## Brand Identity / Logo Design (obvious mistakes fixed)
+
+This PDF came later than the other branding pages (3 December). Most of it matched what the page already had. Only the intro and the "Why choose" heading and text were new. We fixed its mistakes, so this page is **not** word for word.
+
+| Section | Mistake in PDF | Changed on website to | Status |
+|---|---|---|---|
+| Intro | "or want to **refurnish** the existing one" – "refurnish" is for furniture | "or **refresh** your existing one" | Fixed |
+| Intro | "Whether you want to create a new logo or want to refurnish the existing one **with our custom logo designs and carefully selected color schemes to typography and other essential visual elements, we create**…" – the sentence doesn't hold together | "Whether you want to create a new logo or refresh your existing one, we create cohesive brand identity systems, **from** custom logo designs and carefully selected color schemes **to** typography and other essential visual elements, that…" | Fixed |
+| Intro | "**Being a** logo design services company, our approach…" | "**As a** logo design services company, our approach…" | Fixed |
+| Why-choose step 5 | "**Your finalized logo and agreed upon brand identity elements that can be used** across your website…, etc." – not a sentence | "**We deliver** your finalized logo and agreed-upon brand identity elements, **ready to use** across your website, social media, marketing materials and more." | Fixed |
+| Meta title | "Ink Pixel Studio \| Logo Design Services Company" – differs from the SEO team's meta-title list | Kept the list's title: "InkPixel Studios Logo Design Services Company In Pakistan" | Not used |
+| Hero | "Ink Pixel Studio is a logo design services **offering company** where our aim is…" – awkward | "Ink Pixel Studios is a logo design services company that helps businesses…" | Live |
+| Hero | "it is your business's personality, and reflects your business values, and identity" – stray commas | "it is your business's personality and reflects your values and identity" | Live |
+| Intro heading | "Collaborate Today with **the best** Logo Design Services Company!" – lower-case "best", and a claim we can't prove | "…with the **Best**…", or drop "best" | Live |
+| Why-choose steps 1 and 4 | "We **know** your business…"; "**This is where we take the feedback from you and make the chosen concept more refined in order to** make it fit your needs" – wordy | "We **learn about** your business…"; "We refine the chosen concept based on your feedback to fit your needs" | Live |
+| FAQs 1 and 3 | "What makes **you guys**…", "How do **you guys**…" – too informal | "What makes Ink Pixel Studios…", "How do you…" | Not used |
+| FAQ 4 | "a consistent **and a** reliable brand identity … Each element **provides a brand its trait or a characteristic**" | "a consistent, reliable brand identity … Each element gives the brand a distinct characteristic" | Not used |
 
 ---
 

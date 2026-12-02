@@ -8,7 +8,7 @@
 
 ## 1. Summary
 
-- **25 service pages** were updated from the SEO team's content PDFs.
+- **26 service pages** were updated from the SEO team's content PDFs.
 - **15 meta titles** were updated from the SEO team's list.
 - Many PDFs had **sections copied from other pages**, plus spelling and grammar mistakes. We corrected these on the website where the fix was clear. Each mistake is listed for the content writer in **Content Mistakes.md**.
 - The company name is now **"Ink Pixel Studios"** in the text across the whole website.
@@ -23,6 +23,7 @@ The code changes go live with the **next deployment**. The Home and About titles
 | Area | Pages | How the PDF text was used |
 |---|---|---|
 | Branding | Brand Guidelines / Brand Book, Brand Launch & Implementation, Stationery Design, Website & Digital Branding, Social Media Branding | **Word for word**, as requested at the time. Their mistakes are still on the website (see Content Mistakes.md). |
+| Branding | Brand Identity / Logo Design (PDF received 3 Dec) | Obvious mistakes fixed. Only the intro and "Why Choose" were new; the rest already matched. |
 | Development | Web Development, CMS Development, Backend & API, E-commerce, Front End, Website Maintenance & Support | Obvious mistakes fixed, keywords kept |
 | Digital Marketing | Social Media Marketing, Paid Advertising, Email & WhatsApp, SEO, Content Marketing, Analytics & Growth Strategy | Obvious mistakes fixed, keywords kept |
 | Software | Custom Software Development, ERP & CRM Systems | Obvious mistakes fixed, keywords kept |
@@ -88,8 +89,12 @@ These are the kinds of mistakes we corrected (the full list is in Content Mistak
 
 Updated on 15 pages: Logo Design, Social Media Branding, Web Development, E-commerce, CMS, Front End, Backend & API, Website Maintenance, Social Media Marketing, SEO, Paid Advertising, Content Marketing, Custom Software, Web Applications and iOS.
 
-- **Home** ("InkPixel No.1 Digital Marketing Agency In Karachi") and **About** ("InkPixel Best Website Design Company In Karachi") were already set in Contentful and are live.
-- **Web Development** is set on the website, but a Contentful setting overrides it (section 6).
+These three are managed in Contentful and are updated there (live without a deployment):
+- **Home:** "InkPixel Studios | No.1 Digital Marketing Agency In Karachi"
+- **About:** "InkPixel Studios | Best Website Design Company In Karachi"
+- **Web Development:** "InkPixel Studios | Pakistan No.1 Website Development Company", plus the PDF's meta description
+
+The Logo Design PDF has its own meta title, which differs from the SEO team's list. We kept the list's title.
 
 ---
 
@@ -97,14 +102,13 @@ Updated on 15 pages: Logo Design, Social Media Branding, Web Development, E-comm
 
 | # | Item | Who |
 |---|---|---|
-| 1 | **Web Development meta title.** A Contentful "Page SEO" entry overrides it, so the old title still shows: "Ink Pixel Studios \| Web Development". Update the entry's title to "InkPixel Studios Pakistan No.1 Website Development Company" and its description to the PDF's, then publish. We couldn't do this ourselves, because the Contentful access token was refused. | Contentful admin |
+| 1 | **About meta description** (Contentful) still says "Ink Pixel Studio a website design company…". It should be "Ink Pixel Studio**s,** a website design company…". | Contentful admin |
 | 2 | **Page-specific FAQs.** Should each service page show its own four FAQs from the PDFs? If yes, it's a small development task. | Manager |
 | 3 | **Questions on claims and keywords:** | Manager / SEO team |
 | | – "the best SEO company" and "the best iOS development company" are stated as facts. Are we happy to publish them? | |
 | | – Website Maintenance promises "runs smoothly 24/7" and "one of the best". Do we offer 24/7 support? | |
 | | – Paid Advertising targets only "Facebook advertising agency", though the service also covers Google Ads | |
 | | – Front End targets "frontend **and backend** web development", which overlaps the Backend page | |
-| | – Home and About meta titles say "InkPixel"; every other title says "InkPixel Studios". Keep them or match? | |
 
 ---
 
@@ -114,7 +118,6 @@ These service pages had no content PDF, so they still show older text:
 
 - **Software:** POS & Inventory Software, SaaS Product Development, Software Integration & Migration, QA, Testing & Support
 - **AI & Automation:** Business Process Automation, AI Chatbots, AI Content & Marketing Automation, Document & Data Processing, AI Agents, AI Consulting
-- **Logo Design** already had content from an earlier document, and only its meta title changed.
 
 ---
 
