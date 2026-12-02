@@ -11,7 +11,34 @@ import { AboutHeroVideo } from "./AboutHeroVideo";
 // video fills the right ~65% and fades into the navy toward the text; its near-black background
 // blends into the navy (lighten), so only the drop shows. Phones and tablets: the video behind
 // the text under a navy veil. The entrance is CSS, like the home hero.
+// The intro shows its first two paragraphs; the rest opens with "See more" (project head).
+const shownParagraphs = 2;
+
+// A paragraph with the keywords in bold white; after the first, a blank line before it.
+function introParagraph(paragraph: string, index: number) {
+  return (
+    <span key={index}>
+      {index > 0 && (
+        <>
+          <br />
+          <br />
+        </>
+      )}
+      {paragraph.split(/(website design company|website design in Karachi)/gi).map((part, partIndex) =>
+        /^(website design company|website design in Karachi)$/i.test(part) ? (
+          <strong key={partIndex} className="font-semibold text-white">
+            {part}
+          </strong>
+        ) : (
+          part
+        ),
+      )}
+    </span>
+  );
+}
+
 export function AboutHero() {
+  const rest = aboutHero.paragraphs.slice(shownParagraphs);
   return (
     <section
       aria-labelledby="about-title"
@@ -37,29 +64,10 @@ export function AboutHero() {
           <ReadMoreText
             className="max-w-[40em]"
             textClassName="text-light/85"
-            text={
-              <>
-                {aboutHero.paragraphs.map((paragraph, index) => (
-                  <span key={index}>
-                    {index > 0 && (
-                      <>
-                        <br />
-                        <br />
-                      </>
-                    )}
-                    {paragraph.split(/(website design company|website design in Karachi)/gi).map((part, partIndex) =>
-                      /^(website design company|website design in Karachi)$/i.test(part) ? (
-                        <strong key={partIndex} className="font-semibold text-white">
-                          {part}
-                        </strong>
-                      ) : (
-                        part
-                      ),
-                    )}
-                  </span>
-                ))}
-              </>
-            }
+            text={<>{aboutHero.paragraphs.slice(0, shownParagraphs).map(introParagraph)}</>}
+            more={rest.length > 0 ? <>{rest.map((paragraph, index) => introParagraph(paragraph, shownParagraphs + index))}</> : undefined}
+            moreLabel="See more"
+            lessLabel="See less"
           />
           <div className="mt-8 2xl:mt-10">
             <Magnetic>

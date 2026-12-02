@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef, type ComponentProps } from "react";
-import { gsap, useGSAP } from "@/lib/gsap";
+import { gsap, ScrollSmoother, ScrollTrigger, useGSAP } from "@/lib/gsap";
 
 const PINNED = "(min-width: 64rem) and (prefers-reduced-motion: no-preference)";
 
@@ -32,7 +32,7 @@ export function HorizontalPin({ className, children, ...props }: ComponentProps<
         };
         const header = () => document.querySelector("header")?.offsetHeight ?? 0;
 
-        gsap.to(track, {
+        const tween = gsap.to(track, {
           x: () => -distance(),
           ease: "none",
           scrollTrigger: {
@@ -45,7 +45,28 @@ export function HorizontalPin({ className, children, ...props }: ComponentProps<
           },
         });
 
+        // If the page is measured again while the section is locked (e.g. "Read more" opened
+        // inside it), stay at the same point of the slide instead of jumping to wherever the old
+        // scroll position now falls.
+        const trigger = tween.scrollTrigger;
+        let resume: number | null = null;
+        const remember = () => {
+          resume = trigger?.isActive ? trigger.progress : null;
+        };
+        const restore = () => {
+          if (!trigger || resume === null) return;
+          const target = trigger.start + resume * (trigger.end - trigger.start);
+          resume = null;
+          const smoother = ScrollSmoother.get();
+          if (smoother) smoother.scrollTop(target);
+          else window.scrollTo({ top: target, behavior: "instant" });
+        };
+        ScrollTrigger.addEventListener("refreshInit", remember);
+        ScrollTrigger.addEventListener("refresh", restore);
+
         return () => {
+          ScrollTrigger.removeEventListener("refreshInit", remember);
+          ScrollTrigger.removeEventListener("refresh", restore);
           delete root.dataset.pinned;
         };
       });
