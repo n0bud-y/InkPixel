@@ -32,7 +32,14 @@ export function ServiceIntro({ page }: { page: ServicePage }) {
               data-reveal
               className="mt-[clamp(1.25rem,1.7vw,2rem)] text-[clamp(0.9375rem,1vw,1.1875rem)] leading-[1.85] text-light/90"
             >
-              {paragraph}
+              {intro.emphasizedText && paragraph.includes(intro.emphasizedText)
+                ? paragraph.split(intro.emphasizedText).map((part, partIndex) => (
+                    <span key={partIndex}>
+                      {partIndex > 0 && <strong className="font-semibold text-white">{intro.emphasizedText}</strong>}
+                      {part}
+                    </span>
+                  ))
+                : paragraph}
             </p>
           ))}
         </Reveal>

@@ -1,5 +1,6 @@
 import { Magnetic } from "@/components/motion/Magnetic";
 import { Reveal } from "@/components/motion/Reveal";
+import { ReadMoreText } from "@/components/sections/home/ReadMoreText";
 import { withAccent } from "@/components/ui/accent";
 import { Button } from "@/components/ui/Button";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -25,8 +26,15 @@ export function ServiceOfferings({ page }: { page: ServicePage }) {
             tone="onLight"
             descriptionTone="bright"
             title={withAccent(offerings.title)}
-            description={offerings.text}
+            description={offerings.readMore ? undefined : offerings.text}
           />
+          {offerings.readMore && (
+            <ReadMoreText
+              text={offerings.text}
+              className="!mt-5 !max-w-[44em] !animate-none"
+              textClassName="!text-primary !text-[clamp(1rem,1.17vw,1.4rem)] !leading-[1.85]"
+            />
+          )}
           <div data-reveal className="mt-8 2xl:mt-10">
             <Magnetic>
               <Button href={offerings.button.href} icon>

@@ -61,11 +61,11 @@ export async function FeaturedWork() {
             tone="onLight"
             title={
               <>
-                Ideas Engineered
-                <br /> Into Impact
+                With The Best Digital Marketing Agency in
+                <br /> Karachi - Stay Ahead
               </>
             }
-            description="From startups finding product-market fit to enterprises modernizing at scale, we engineer digital products that perform in the market."
+            description="As a Digital Marketing Agency in Karachi, we understand that technology is constantly evolving, and your business should evolve with it. At Ink Pixel Studio, we help businesses stay informed and prepared for what's next by exploring emerging concepts, strategies, trends, and innovations."
           />
           <div data-reveal className="mt-5 2xl:mt-4">
             <Magnetic>

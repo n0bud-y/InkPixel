@@ -13,19 +13,13 @@ export type Faq = {
 
 export const faqs: Faq[] = [
   {
-    question: "What services does Ink Pixel Studios provide?",
-    answer: [
-      "Ink Pixel Studios offers a wide array of technology and digital solutions such as mobile app development, web development, custom software development, AI development, cloud services, blockchain development, game development, digital marketing, staff augmentation, and technology consulting.",
-    ],
-  },
-  {
     question: "Are you able to build an app for iOS and Android?",
     answer: [
-      "Yes. Depending on the project needs, our mobile app development teams can create apps designed for iOS and Android, or build cross-platform apps, such as the ones built using Flutter and React Native.",
+      "Yes. Depending on the project needs, our mobile app development teams can create apps designed for iOS and Android or build cross-platform apps, such as the ones built using Flutter and React Native.",
     ],
   },
   {
-    question: "Will Ink Pixel Studios be able to create a custom software solution for my business?",
+    question: "Will Ink Pixel Studio be able to create a custom software solution for my business?",
     answer: [
       "Absolutely. Rather than putting your business into a “one size fits all” solution, we create custom software solutions tailored to your workflows, your users, your requirements for operation, and your business goals.",
     ],
@@ -52,6 +46,18 @@ export const faqs: Faq[] = [
     question: "Are you able to come up with ideas for particular industries?",
     answer: [
       "Yes. We develop industry specific technology solutions for industries such as fintech, healthcare, real estate, e-commerce, retail, logistics, telecom, construction and on-demand.",
+    ],
+  },
+  {
+    question: "What makes your company different from the other website design companies in Karachi?",
+    answer: [
+      "At Ink Pixel Studio we believe that every business has different needs and that is why we offer each business with customized solutions. We don’t believe that a one size fits all approach should be used for each query but our focus is on providing creative digital solutions.",
+    ],
+  },
+  {
+    question: "What services do you guys offer?",
+    answer: [
+      "We offer a wide range of digital services including website design in Karachi, web development, eCommerce development, branding, social media marketing, SEO, custom software, mobile applications and AI automation.",
     ],
   },
 ];

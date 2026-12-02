@@ -28,7 +28,7 @@ export type Testimonial = {
 
 // "What Our Clients Say About Us": the line under the heading (content document, 23 Oct 2026).
 export const testimonialsIntro =
-  "We believe it's important to understand our clients' goals and make their ideas a reality, and this is where great digital solutions start. Understand how our Web Development, Software Solutions, AI Automation and Digital Services enable businesses to advance.";
+  "At Ink Pixel Studio, we believe that understanding our clients' goals is the foundation of every successful digital solution. We take the time to understand their ideas, challenges, and expectations before transforming them into practical technology solutions.";
 
 // The clients' words, one per slide in order (content document, 23 Oct 2026; the project head
 // confirmed they are from these clients). The first was the video slide's, removed on 26 Oct 2026
@@ -36,11 +36,11 @@ export const testimonialsIntro =
 // able to leave a positive impression as they worked with us from our initial needs through to the
 // final solution, seeing how our technology could then work for us."
 const quotes = [
-  "What Ink Pixel Studios did was exactly what we wanted and they were able to execute that exactly as our brand. They knew what we wanted, and they made it easy for us.",
-  "We required a software solution that fit our business operations and Ink Pixel Studios was able to accommodate our needs and make it a viable solution because they took a personal approach to us.",
-  "The team has made the process of developing the app smoother by keeping our end users and objectives in mind. We were impressed by their attention to detail and understanding of our goals.",
-  "Ink Pixel Studios guided us through strategies we could use to streamline repetitive tasks by making them automated; their suggestions helped us to see how technology could play a role in our workflow.",
-  "The collaborative nature of the team, their willingness to listen to our ideas, consider our feedback and strive to create a digital solution that fitted our business needs was what we valued the most.",
+  "What Ink Pixel Studio delivered was exactly what we wanted. They understood our brand, captured our vision, and executed everything according to our expectations. Their approach made the entire process simple and straightforward.",
+  "We needed a software solution that aligned with our business operations, and Ink Pixel Studio understood our requirements. Their personalized approach helped them develop a practical solution that worked for our business.",
+  "The team made the app development process much smoother by keeping our end users and business objectives in mind. We were impressed by their attention to detail and their understanding of what we wanted to achieve.",
+  "Ink Pixel Studio guided us through different strategies for automating repetitive tasks and improving our workflows. Their recommendations helped us understand how technology could make our everyday operations more efficient.",
+  "What we valued most was the team's collaborative approach. They listened to our ideas, considered our feedback, and remained focused on developing a digital solution that genuinely suited our business requirements.",
 ];
 
 // PLACEHOLDER (issue I8): the same results on every slide; none of these figures is a client's.
@@ -70,36 +70,36 @@ export type ProcessStep = {
 // The process section: its heading and line, then the five phases, then the outcome ("Live").
 // Heading, line, and phases from the content document (23 Oct 2026).
 export const processIntro = {
-  title: "Built With Precision.",
+  title: "Our Systematic Process.",
   description:
-    "Great technology requires great ideas. From strategic planning to secure engineering, thorough testing, continuous improvement, and more, we ensure that each solution is designed around your business goals, technical needs, security needs, and applicable industry standard.",
+    "Successful technology solutions require thoughtful planning, reliable engineering, and a clear understanding of business requirements.",
 };
 
 export const processSteps: ProcessStep[] = [
   {
     title: "Discover & Define",
     description:
-      "Before defining the right solution, we grasp your business, user, problems, targets, and technical needs.",
+      "Before developing a solution, we take the time to understand your business, target audience, challenges, objectives, and technical requirements.",
   },
   {
     title: "Strategize & Architect",
     description:
-      "Our experts prepare the product roadmap, technology architecture, workflows and security aspects essential for large-scale product development.",
+      "We develop a structured product roadmap covering technology architecture, workflows, functionality, and security considerations.",
   },
   {
     title: "Design & Develop",
     description:
-      "Using an agile development process, we turn the approved strategy into easy-to-use designs and strong digital products.",
+      "Using an agile development approach, we transform approved strategies into intuitive designs and functional digital products.",
   },
   {
     title: "Test & Validate",
     description:
-      "Each solution is thoroughly quality checked, performance tested, security tested, and validated for quality and reliability.",
+      "Every solution undergoes thorough quality assurance to evaluate functionality, performance, compatibility, security, and reliability.",
   },
   {
     title: "Launch & Evolve",
     description:
-      "We deploy, monitor, troubleshoot and continually enhance your product throughout your business and technology evolution.",
+      "Our work continues beyond deployment. We help launch your digital product, monitor its performance, troubleshoot technical issues, and implement improvements as your business requirements evolve.",
   },
 ];
 

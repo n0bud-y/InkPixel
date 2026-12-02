@@ -140,7 +140,7 @@ export function BookingDialog({
             ))}
           </div>
           <p className="mt-3 rounded-xl bg-white/70 px-4 py-3 text-[13px] leading-relaxed text-primary/70 ring-1 ring-primary/10">
-            This package includes 1 person and 2 pets.
+            This package includes 2 people and 1 pet.
           </p>
         </fieldset>
 

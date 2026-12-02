@@ -34,7 +34,7 @@ export type EventTicket = {
   /** Paid once per booking on top of `price × quantity`, e.g. the exhibitor's own entry. */
   entry: number | null;
   description: string;
-  /** Optional short package summary, e.g. "1 person + 2 pets". */
+  /** Optional short package summary, e.g. "2 people + 1 pet". */
   includes?: string;
   /** Exhibitor tickets are per dog (with the exhibitor's entry). */
   exhibitor: boolean;
@@ -160,14 +160,14 @@ export const events: SiteEvent[] = [
       profileUrl: "https://www.facebook.com/yaroshuk.vladislava",
     },
     currency: "PKR",
-    // One Rs 3,000 package includes entry for one person and two pets.
+    // One Rs 3,000 package includes entry for two people and one pet.
     tickets: [
       {
         name: "Visitor",
         price: 3000,
         entry: null,
-        description: "Entry for one person and two pets.",
-        includes: "1 person + 2 pets",
+        description: "Entry for two people and one pet.",
+        includes: "2 people + 1 pet",
         exhibitor: false,
       },
     ],
@@ -197,7 +197,7 @@ export const events: SiteEvent[] = [
       {
         question: "How much does it cost to show my dogs?",
         answer:
-          "The entry package is Rs 3,000 and includes one person and two pets.",
+          "The entry package is Rs 3,000 and includes two people and one pet.",
       },
       {
         question: "Who do I contact for questions?",

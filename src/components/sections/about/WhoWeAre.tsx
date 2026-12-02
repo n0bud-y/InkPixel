@@ -2,6 +2,7 @@ import Image from "next/image";
 import { CountUp } from "@/components/motion/CountUp";
 import { HorizontalPin } from "@/components/motion/HorizontalPin";
 import { Reveal } from "@/components/motion/Reveal";
+import { ReadMoreText } from "@/components/sections/home/ReadMoreText";
 import { withAccent } from "@/components/ui/accent";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { whoWeAre } from "@/content/about";
@@ -23,8 +24,33 @@ export function WhoWeAre() {
             <SectionHeading
               id="who-title"
               title={withAccent(whoWeAre.title)}
-              description={whoWeAre.text}
-              descriptionTone="bright"
+            />
+            <ReadMoreText
+              className="max-w-[44em]"
+              textClassName="text-white"
+              text={
+                <>
+                  {whoWeAre.paragraphs.map((paragraph, index) => (
+                    <span key={index}>
+                      {index > 0 && (
+                        <>
+                          <br />
+                          <br />
+                        </>
+                      )}
+                      {paragraph.split(/(website design company|website design in Karachi)/gi).map((part, partIndex) =>
+                        /^(website design company|website design in Karachi)$/i.test(part) ? (
+                          <strong key={partIndex} className="font-semibold">
+                            {part}
+                          </strong>
+                        ) : (
+                          part
+                        ),
+                      )}
+                    </span>
+                  ))}
+                </>
+              }
             />
           </Reveal>
 

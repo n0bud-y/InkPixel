@@ -40,8 +40,12 @@ import wajiHussain from "@/assets/images/about/team/waji-hussain.webp";
 import wali from "@/assets/images/about/team/wali.webp";
 
 export const aboutHero = {
-  title: "Where Creativity Meets Technology",
-  text: "We build powerful digital experiences through smart technology, creative design, and strategic thinking—helping businesses grow, scale, and stand out in a digital-first world.",
+  title: "About Ink Pixel Studio – A Creative Website Design Company in Karachi",
+  paragraphs: [
+    "At Ink Pixel Studio, our goal is to combine creativity and technology in such a way that we give rise to powerful digital experiences that not only help businesses grow but also to stand out in a world filled with competition.",
+    "As a website design company, we aim to create innovative designs, build smart technology and incorporate strategic thinking to develop digital solutions that reflect each business's identity and objectives.",
+    "Our approach to website design in Karachi goes beyond creating visually appealing websites. Our focus is on developing engaging, user-friendly and responsive digital experiences that communicate your brand message, connect with your target audience and support your business goals. From creative website layouts to functional digital platforms and customized technology solutions, every project is approached with attention to detail and a clear understanding of what your business needs.",
+  ],
   button: { label: "Explore Our Work", href: "/case-studies" },
 };
 
@@ -79,8 +83,11 @@ export type AboutStat = {
 // project head (9 Oct 2026). "500+ Professionals" was removed in the site review (20 Nov 2026,
 // project head): it contradicted the studio's size and the other figures.
 export const whoWeAre = {
-  title: "Who *Are We*",
-  text: "Ink Pixel Studios stands out as a leading software and digital solutions company in Pakistan because we combine creativity, technical expertise, and business strategy. Our team of skilled professionals is committed to delivering innovative, reliable, and high-quality solutions that help businesses grow, improve efficiency, and achieve measurable results. From web and mobile development to branding and digital marketing, we ensure every project is handled with professionalism and care.",
+  title: "Our Website Design in Karachi: Turning Ideas into Digital Experiences",
+  paragraphs: [
+    "Ink Pixel Studio is a software and digital solutions company in Pakistan that merges creativity, technical expertise and business strategy to help businesses establish and strengthen their digital presence. As a website design company, we focus on creating meaningful digital experiences that combine attractive visuals, practical functionality and user-friendly designs.",
+    "Our expertise extends across website design in Karachi, web and mobile application development, custom software solutions, branding and digital marketing. We approach every project with a clear understanding of the client's requirements, ensuring that the final solution reflects their brand identity and business goals.",
+  ],
   stats: [
     { value: 100, suffix: "+", label: "Successful Projects", icon: statProjects },
     { value: 93, suffix: "%", label: "Client Satisfaction", icon: statSatisfaction },
@@ -89,23 +96,23 @@ export const whoWeAre = {
   values: [
     {
       title: "Expertise & Experience",
-      text: "With a team of highly skilled designers, developers, and digital marketers, we bring years of expertise to deliver solutions tailored to your business needs.",
+      text: "Our team comprises skilled designers, developers and digital marketers with experience across different areas of digital development. From creating engaging website layouts to developing functional applications and implementing marketing strategies, we provide solutions tailored to your business requirements.",
       icon: valueShield,
     },
     {
       title: "Innovative Solutions",
-      text: "We leverage modern technologies and creative strategies to develop web, mobile, branding, and marketing solutions that stand out in the market.",
+      text: "We believe innovation begins with understanding what your business needs to achieve. By combining modern technologies with creative thinking and practical strategies, we develop web, mobile, branding and marketing solutions that help businesses establish a distinctive market presence. As a forward-thinking website design company, we continuously explore new approaches and technologies to create digital experiences that adapt to changing customer expectations and business requirements.",
       icon: valueBulb,
     },
     {
       title: "Client-Centric Approach",
-      text: "Our process is designed around client satisfaction. We focus on clear communication, understanding your goals, and delivering results that exceed expectations.",
+      text: "Every successful project starts with understanding the people and business behind it. Our process revolves around clear communication, collaboration and a thorough understanding of your goals. We take your ideas, requirements and feedback into consideration throughout the development process to ensure the final outcome aligns with your expectations.",
       icon: valueMonitor,
     },
     // Not in the design; added on 10 Oct 2026 (project head).
     {
       title: "Long-Term Partnership",
-      text: "We don't disappear after launch. From ongoing support to new features, we grow with your business and stay the team you can call.",
+      text: "Our relationship with clients doesn't end when a project goes live. We believe in building lasting partnerships by providing ongoing support, addressing evolving requirements and helping businesses improve their digital platforms over time.",
       icon: valueHandshake,
     },
   ],
@@ -117,9 +124,9 @@ export type TeamMember = { name: string; role: string; photo: StaticImageData };
 // come from the live site's About page (inkpixelstudios.com/about-us), added at the project
 // head's request on 10 Oct 2026; the first four on 9 Oct (photos from the design).
 export const team = {
-  title: "Meet The People Behind *Ink Pixel Studios*",
+  title: "Meet the People Behind Our Website Design Company *Ink Pixel Studios*",
   intro:
-    "Behind every project at Ink Pixel Studios is a team of developers, designers, and strategists who bring ideas to life with precision and creativity. Get to know the people who turn your vision into reliable, high-quality digital solutions.",
+    "Behind every successful project at Ink Pixel Studio is a dedicated team of developers, designers and strategists who bring ideas to life through creativity, technical expertise and attention to detail. As a growing website design company, our team works collaboratively to create digital experiences that reflect each client's vision, business identity and objectives.",
   members: [
     { name: "Monis Bari", role: "Founder & CEO", photo: monisBariTeam },
     { name: "Danish Khalid Bari", role: "COO", photo: danishKhalidBari },
@@ -149,27 +156,27 @@ export const team = {
 // studio's own lines (home hero, process); issue I5: the studio to confirm or rewrite.
 export const drivesUs = {
   title: "What Drives Us *Forward*",
-  text: "We started Ink Pixel Studios to give businesses one partner for everything digital: strategy, design, development, marketing, and automation. What keeps us going is seeing the products we build make a real difference to the people who use them and the businesses behind them.",
+  text: "Ink Pixel Studio was founded with a clear purpose: to give businesses one reliable partner for all their digital needs, bringing strategy, design, development, marketing and automation together under one roof. As a website design company, we believe that successful digital solutions go beyond attractive visuals.",
   button: { label: "Talk to Us", href: "/contact" },
   items: [
     {
       question: "Our Mission",
       answer: [
-        "To turn our clients' ideas into digital products that are useful, reliable, and built to grow, by bringing thoughtful design, solid engineering, and smart marketing together in one team.",
+        "Our mission is to transform our clients' ideas into practical, reliableand scalable digital products. We bring thoughtful design, strong engineeringand strategic marketing together to create solutions that address real business challenges.",
       ],
       icon: missionIcon,
     },
     {
       question: "Our Vision",
       answer: [
-        "To be the technology partner businesses in Pakistan and around the world trust first: known for honest advice, work that lasts, and results our clients can see.",
+        "Our vision is to become a trusted technology partner for businesses in Pakistan and around the world. We strive to build a reputation through honest guidance, innovative thinking, dependable solutionsand lasting client relationships.",
       ],
       icon: visionIcon,
     },
     {
       question: "Our Values",
       answer: [
-        "Clarity: we explain what we're doing and why. Craft: we care about the details others skip. Ownership: we treat your product like our own. Partnership: we stay with you after launch and grow as you grow.",
+        "Clarity: We believe in transparent communication. We explain our processes, recommendationsand decisions so our clients understand what we're doing and why it matters to their projects. Craft: We pay attention to the details that make a difference. From website design and user experience to software functionality and technical performance, we approach every project with care and a commitment to quality. Ownership: We take responsibility for our work and treat every project with the same dedication we would give to our own. We focus on understanding requirements, addressing challengesand delivering solutions that align with our clients' objectives. Partnership: We believe meaningful business relationships extend beyond project completion. We remain available for ongoing support, improvementsand new opportunities, growing alongside our clients as their businesses and digital requirements evol ",
       ],
       icon: valuesIcon,
     },
@@ -182,7 +189,7 @@ export const drivesUs = {
 export const founder = {
   name: "Monis Bari",
   role: "Founder & CEO",
-  bio: "As Founder & CEO, Monis Bari leads Ink Pixel Studios' vision and client partnerships, bringing design, engineering, and marketing together under one roof so businesses can build, launch, and grow with a single partner they trust.",
+  bio: "As the Founder and CEO of Ink Pixel Studio, Monis Bari leads the company's vision, business strategy and client partnerships. He brings design, engineering and marketing together under one roof, creating an integrated approach to digital solutions. His vision is to make Ink Pixel Studio a trusted website design company and technology partner that helps businesses turn their ideas into successful digital experiences.",
   photo: monisBari,
 };
 

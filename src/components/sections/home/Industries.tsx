@@ -24,8 +24,8 @@ export function Industries({ tone = "onDark" }: { tone?: "onDark" | "onLight" })
               tone={tone}
               title={
                 <>
-                  One Technology Partner.
-                  <br className="max-sm:hidden" /> Solutions for all industries.
+                  One Partner. Infinite Solutions.
+                  {/* <br className="max-sm:hidden" /> Solutions for all industries. */}
                 </>
               }
             />

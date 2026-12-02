@@ -36,14 +36,7 @@ export function Faq({ eyebrow = "08 · FAQ" }: { eyebrow?: string }) {
             data-reveal
             className="mt-6 max-w-[34em] text-[clamp(1rem,1.25vw,1.5rem)] leading-[1.8] text-primary"
           >
-            Don&apos;t see yours? Email us at{" "}
-            <a
-              href={`mailto:${siteConfig.email}`}
-              className="text-crimson underline decoration-crimson/30 underline-offset-4 transition-colors duration-300 hover:decoration-crimson"
-            >
-              {siteConfig.email}
-            </a>{" "}
-            — we reply within a working day.
+            Ink Pixel Studio offers a wide array of technology and digital solutions such as mobile app development, web development, custom software development, AI development, cloud services, blockchain development, game development, digital marketing, staff augmentation, and technology consulting.
           </p>
         </Reveal>
 

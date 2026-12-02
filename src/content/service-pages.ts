@@ -62,14 +62,23 @@ export type ServicePage = {
   slug: string;
   /** The service's name, e.g. in the browser tab. */
   name: string;
+  seo?: { title: string; description: string };
   /** Case studies with this service ticked in Contentful are its projects (the slugs in
    *  contentful/migrations/0002). */
   caseStudyService: string;
   description: string;
-  hero: { title: string; text: string; button: Link };
+  hero: {
+    title: string;
+    text: string;
+    button: Link;
+    subheading?: string;
+    descriptionTitle?: string;
+    emphasizedText?: string;
+    readMore?: boolean;
+  };
   consultation: { title: string; text: string; button: Link };
-  intro: { title: string; text: string[]; image: StaticImageData };
-  offerings: { title: string; text: string; button: Link; items: { title: string; text: string }[] };
+  intro: { title: string; text: string[]; image: StaticImageData; emphasizedText?: string };
+  offerings: { title: string; text: string; button: Link; items: { title: string; text: string }[]; readMore?: boolean };
   types: { title: string; text: string; items: IconItem[]; button: Link };
   projects: { title: string; button: Link };
   estimator: { title: string; image: StaticImageData; questions: EstimatorQuestion[] };
@@ -235,16 +244,31 @@ function dummyServicePage(category: ServiceCategory, service: Service): ServiceP
   return {
     slug,
     name,
+    seo: copy?.seo,
     caseStudyService: category.slug,
     description: service.description,
-    hero: { ...webDevelopment.hero, title: `${name} Services Built to Grow Your Business` },
+    hero: {
+      ...webDevelopment.hero,
+      title: copy?.hero?.title ?? `${name} Services Built to Grow Your Business`,
+      text: copy?.hero?.text ?? webDevelopment.hero.text,
+      ...(copy?.hero?.subheading && { subheading: copy.hero.subheading }),
+      ...(copy?.hero?.descriptionTitle && { descriptionTitle: copy.hero.descriptionTitle }),
+      ...(copy?.hero?.emphasizedText && { emphasizedText: copy.hero.emphasizedText }),
+      ...(copy?.hero?.readMore && { readMore: true }),
+    },
     consultation: webDevelopment.consultation,
     // The content document's copy (service-copy.ts) where it has the service; else placeholders.
     intro: copy
-      ? { title: copy.intro.title, text: copy.intro.text, image: category.image }
+      ? { ...copy.intro, image: category.image }
       : { title: `${name} That Works as Hard as You Do`, text: [`${lorem} ${loremShort}`], image: category.image },
     offerings: copy
-      ? { title: whyChooseUsTitle, text: copy.whyChooseUs.text, button: webDevelopment.offerings.button, items: copy.whyChooseUs.steps }
+      ? {
+          title: copy.whyChooseUs.title ?? whyChooseUsTitle,
+          text: copy.whyChooseUs.text,
+          button: webDevelopment.offerings.button,
+          items: copy.whyChooseUs.steps,
+          readMore: copy.whyChooseUs.readMore,
+        }
       : {
           title: `${name} Services for Novel, *Best-Functioning Results*`,
           text: lorem,
@@ -288,8 +312,16 @@ function dummyServicePage(category: ServiceCategory, service: Service): ServiceP
     },
     workflow: {
       ...webDevelopment.workflow,
-      title: `Our Simple, Frictionless ${category.label} Workflow`,
-      text: "We use lean, agile methodology for collaborative work and faster turnarounds, with you involved at every step.",
+      title: copy?.workflow?.title ?? `Our Simple, Frictionless ${category.label} Workflow`,
+      text:
+        copy?.workflow?.text ??
+        "We use lean, agile methodology for collaborative work and faster turnarounds, with you involved at every step.",
+      ...(copy?.workflow && {
+        steps: copy.workflow.steps.map((step, index) => ({
+          ...step,
+          icon: webDevelopment.workflow.steps[index % webDevelopment.workflow.steps.length].icon,
+        })),
+      }),
     },
     stats: webDevelopment.stats,
   };

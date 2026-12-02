@@ -38,7 +38,11 @@ export async function generateMetadata(props: PageProps<"/services/[core]/[servi
   if (!found) return {};
   const { page, path } = found;
   // From the page's Page SEO entry in Contentful; the content file's name and description otherwise.
-  return pageMetadataFromCms({ title: page.name, description: page.description, path });
+  return pageMetadataFromCms({
+    title: page.seo ? { absolute: page.seo.title } : page.name,
+    description: page.seo?.description ?? page.description,
+    path,
+  });
 }
 
 // A service page: static content from src/content/service-pages.ts, its projects from
@@ -74,7 +78,11 @@ export default async function ServicePage(props: PageProps<"/services/[core]/[se
           eyebrow={`${category.label} · ${page.name}`}
           // The service's name in the brand gradient.
           title={page.hero.title.replace(page.name, `*${page.name}*`)}
+          subheading={page.hero.subheading}
+          descriptionTitle={page.hero.descriptionTitle}
           text={page.hero.text}
+          emphasizedText={page.hero.emphasizedText}
+          readMore={page.hero.readMore}
           button={page.consultation.button}
           workHref={`/case-studies?service=${category.slug}`}
           compact

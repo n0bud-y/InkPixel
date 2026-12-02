@@ -68,7 +68,7 @@ export const industries: Industry[] = [
     label: "Fintech",
     description:
       "We create secure fintech solutions, making financial services, payments, banking, lending and digital transactions easier and more secure, with scalability at the forefront.",
-    summary: "Secure fintech for payments, banking, lending and digital transactions, built to scale.",
+    summary: "We develop secure and scalable fintech solutions that simplify financial services, including digital payments, banking, lending, and online transactions.",
     icon: fintech,
     solutions: [
       { title: "Digital Banking Apps", description: "Secure mobile and web banking with accounts, transfers, and statements.", icon: landmark },
@@ -84,7 +84,7 @@ export const industries: Industry[] = [
     label: "Healthcare",
     description:
       "The healthcare technology solutions we offer bridge the gap between patients, providers and operations via secure digital platforms, fostering greater access, efficiency and experience.",
-    summary: "Secure platforms connecting patients, providers and operations for better access and care.",
+    summary: "Our healthcare technology solutions help connect patients, healthcare providers, and administrative operations through secure digital platforms.",
     icon: healthcare,
     solutions: [
       { title: "Patient Portals", description: "Records, results, and messages patients can reach anytime.", icon: contact },
@@ -100,7 +100,7 @@ export const industries: Industry[] = [
     label: "Real estate",
     description:
       "We build real estate tech solutions, from the process of discovering home, management, transactions, communication, to customer engagement.",
-    summary: "Tech for home discovery, property management, transactions and customer engagement.",
+    summary: "We build technology solutions for the real estate industry that simplify property discovery, management, transactions, communication, and customer engagement.",
     icon: realEstate,
     solutions: [
       { title: "Property Listing Websites", description: "Searchable listings with filters, maps, and enquiry forms.", icon: house },
@@ -132,7 +132,7 @@ export const industries: Industry[] = [
     label: "Logistics",
     description:
       "Our logistics software solution optimizes transportation, tracking, fleet operation, inventory and delivery process to enable businesses to move smarter.",
-    summary: "Software that streamlines transport, tracking, fleets, inventory and delivery.",
+    summary: "Our logistics software solutions help businesses optimize transportation, shipment tracking, fleet operations, inventory management, and delivery processes.",
     icon: logistics,
     solutions: [
       { title: "Fleet & Shipment Tracking", description: "Live locations, status updates, and delivery history.", icon: truck },
@@ -148,7 +148,7 @@ export const industries: Industry[] = [
     label: "Ecommerce",
     description:
       "We develop eCommerce solutions that drive performance and deliver a compelling shopping journey, alongside smooth payment handling, engaging customer journeys and business expansion.",
-    summary: "High-performing online stores with smooth payments and engaging shopping journeys.",
+    summary: "We develop customized eCommerce solutions that help businesses establish and expand their online stores.",
     icon: ecommerce,
     solutions: [
       { title: "Online Stores", description: "Fast, branded storefronts on Shopify, WooCommerce, or custom builds.", icon: store },

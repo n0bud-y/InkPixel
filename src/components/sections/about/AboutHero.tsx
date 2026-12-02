@@ -1,12 +1,13 @@
 import poster from "@/assets/images/about/hero-video-poster.webp";
 import droplet from "@/assets/videos/about-droplet.mp4";
 import { Magnetic } from "@/components/motion/Magnetic";
+import { ReadMoreText } from "@/components/sections/home/ReadMoreText";
 import { Button } from "@/components/ui/Button";
 import { aboutHero } from "@/content/about";
 import { AboutHeroVideo } from "./AboutHeroVideo";
 
-// "Where Creativity Meets Technology": the heading, intro, and button on the left, and behind
-// them a looping video of a red drop forming the Ink Pixel drop (AboutHeroVideo). On desktop the
+// "About Ink Pixel Studio": the heading, intro, and button on the left, and behind them a
+// looping video of a red drop forming the Ink Pixel drop (AboutHeroVideo). On desktop the
 // video fills the right ~65% and fades into the navy toward the text; its near-black background
 // blends into the navy (lighten), so only the drop shows. Phones and tablets: the video behind
 // the text under a navy veil. The entrance is CSS, like the home hero.
@@ -33,9 +34,33 @@ export function AboutHero() {
           >
             {aboutHero.title}
           </h1>
-          <p className="mt-6 max-w-[40em] text-[clamp(0.9375rem,1.05vw,1.25rem)] leading-[1.75] text-light/85">
-            {aboutHero.text}
-          </p>
+          <ReadMoreText
+            className="max-w-[40em]"
+            textClassName="text-light/85"
+            text={
+              <>
+                {aboutHero.paragraphs.map((paragraph, index) => (
+                  <span key={index}>
+                    {index > 0 && (
+                      <>
+                        <br />
+                        <br />
+                      </>
+                    )}
+                    {paragraph.split(/(website design company|website design in Karachi)/gi).map((part, partIndex) =>
+                      /^(website design company|website design in Karachi)$/i.test(part) ? (
+                        <strong key={partIndex} className="font-semibold text-white">
+                          {part}
+                        </strong>
+                      ) : (
+                        part
+                      ),
+                    )}
+                  </span>
+                ))}
+              </>
+            }
+          />
           <div className="mt-8 2xl:mt-10">
             <Magnetic>
               <Button href={aboutHero.button.href} icon>

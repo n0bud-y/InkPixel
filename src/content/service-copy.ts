@@ -9,8 +9,22 @@
 // document and is titled here: Email & WhatsApp Marketing's "Campaign Scheduling & Delivery".
 
 export type ServiceCopy = {
-  intro: { title: string; text: string[] };
-  whyChooseUs: { text: string; steps: { title: string; text: string }[] };
+  seo?: { title: string; description: string };
+  hero?: {
+    title: string;
+    subheading: string;
+    descriptionTitle: string;
+    text: string;
+    emphasizedText?: string;
+    readMore?: boolean;
+  };
+  intro: { title: string; text: string[]; emphasizedText?: string };
+  whyChooseUs: { title?: string; text: string; steps: { title: string; text: string }[]; readMore?: boolean };
+  workflow?: {
+    title: string;
+    text: string;
+    steps: { title: string; text: string }[];
+  };
   more: {
     title: string;
     text: string;
@@ -20,14 +34,27 @@ export type ServiceCopy = {
 
 export const serviceCopy: Record<string, ServiceCopy> = {
   "brand-identity-logo-design": {
+    seo: {
+      title: "Ink Pixel Studio | Logo Design Services Company",
+      description:
+        "Avail Ink Pixel Studio's creative logo design services, a company offering brand identity, website development, and tailored digital solutions.",
+    },
+    hero: {
+      title: "Meet Ink Pixel Studio – A Creative Logo Design Services Company",
+      subheading: "Building Brands Through Creative Design and Technology",
+      descriptionTitle: "Creative Branding and Logo Design Solutions",
+      text: "Ink Pixel Studio is a logo design services offering company where our aim is to help businesses create brand identities through creative and strategic design. We understand that a logo is more than just a visual symbol; it is your business's personality, and reflects your business values, and identity. That's why we approach every project with a clear understanding of your brand, target audience, and business objectives.",
+      emphasizedText: "logo design services",
+    },
     intro: {
-      title: "Brand Identity & Logo Design",
+      title: "Collaborate Today with the best Logo Design Services Company!",
       text: [
-        "Ink Pixel Studios creates a memorable impression with your brand identity design and creative logo design services. Whether it's logos, color schemes, typography, or any other aspect of the visual brand, we produce design systems that are unified and aligned with your business principles and your audience. We're not afraid to think outside the box and work with market research so that you'll stand out in today's competitive marketplace.",
+        "Whether creating a new logo or refreshing an existing one, we craft cohesive brand identities—pairing custom logos with intentional color, typography, and visual systems. Our focus on cross-platform consistency helps your business build a clear, recognizable, and professional presence.",
       ],
     },
     whyChooseUs: {
-      text: "We don't just work on a pretty picture, we work on a strong brand identity that conveys your message, enhances brand recognition and creates a seamless experience on both digital and print. The thing that sets us apart is our personalized approach to design, attention to detail and our focus on directing every creative choice to your corporate objectives. From start-ups to established businesses, our custom branding services ensure you create a memorable, unique, and professional brand.",
+      title: "Why Choose Ink Pixel Studio as Your Logo Design Services",
+      text: "Whether designing a new logo or refreshing an existing one, Ink Pixel Studio builds cohesive brand identities with custom logos, color, and typography—keeping your brand consistent and recognizable across every platform.",
       steps: [
         {
           title: "Discovery & Consultation",
@@ -48,6 +75,36 @@ export const serviceCopy: Record<string, ServiceCopy> = {
         {
           title: "Finalization & Delivery",
           text: "Your finalized logo and agreed upon brand identity elements that can be used across your website, social media, marketing materials, etc.",
+        },
+      ],
+    },
+    workflow: {
+      title: "Our Simple, Frictionless Logo Designing Services Workflow",
+      text: "At Ink Pixel Studio, we follow a structured and collaborative branding workflow designed to make the logo design process straightforward and efficient. As a logo design services company, we combine creative thinking, market research, and strategic planning to develop visual identities that reflect your business goals.",
+      steps: [
+        {
+          title: "Your Initial Project Idea",
+          text: "Every branding project begins with understanding your ideas and business objectives. We discuss your brand vision, target audience, industry, competitors, and design preferences to establish a clear creative direction.",
+        },
+        {
+          title: "Research",
+          text: "Once we understand your requirements, we research your industry, market trends, competitors, and audience expectations. This helps us identify suitable design styles, color palettes, typography, and visual concepts.",
+        },
+        {
+          title: "Design",
+          text: "Our designers transform the approved creative direction into initial logo concepts and visual identity elements. We explore different combinations of typography, colors, symbols, and layouts to create designs that communicate your brand message effectively.",
+        },
+        {
+          title: "Refinement & Finalization",
+          text: "After presenting the initial concepts, we gather your feedback and refine the selected design. We make adjustments to the visual elements, proportions, typography, and color combinations to ensure the final logo meets your expectations.",
+        },
+        {
+          title: "Quality Review & Brand Consistency",
+          text: "Before delivery, we review the finalized logo to ensure visual clarity, consistency, and usability across different applications. We consider how the design appears on websites, social media profiles, business stationery, marketing materials, and other brand touchpoints.",
+        },
+        {
+          title: "Launch & Ongoing Brand Support",
+          text: "Once approved, we deliver your finalized logo and agreed-upon brand identity assets in formats suitable for their intended applications. We can also assist with implementing your new visual identity across relevant platforms and marketing materials.",
         },
       ],
     },
@@ -240,10 +297,25 @@ export const serviceCopy: Record<string, ServiceCopy> = {
     },
   },
   "social-media-branding": {
+    seo: {
+      title: "Social Media Marketing and Advertising | Ink Pixel Studio",
+      description:
+        "Build a stronger online presence with our social media marketing and advertising services. Connect with your audience through strategic campaigns.",
+    },
+    hero: {
+      title: "Social Media Marketing and Advertising That Builds Stronger Brands",
+      subheading:
+        "Social Media Branding That Connects Your Business with the Right Audience",
+      descriptionTitle: "Building a Consistent Brand Identity Across Social Platforms",
+      text: "At Ink Pixel Studio we help businesses in building a strong and recognizable online presence through creative and impactful social media branding, strategic planning and effective social media marketing and advertising. We work by combining smart technology, engaging content and thoughtful design, we create digital experiences that help the brands to connect with their target audiences, strengthen their identity and support long-term business growth. Our focus is on making your brand stand out in a competitive digital landscape while creating meaningful connections across social platforms.",
+      readMore: true,
+    },
     intro: {
-      title: "Social Media Branding Services",
+      title: "Our Social Media Marketing and Advertising Services",
       text: [
-        "Strategic social media branding services are what Ink Pixel Studios can help you with to help businesses create a recognizable online presence. We develop consistent designs for your brand, including branded post templates, profile graphics, story designs, cover images and platform specific graphics. We have brand identity solutions for social media, including Facebook, Instagram, LinkedIn, and other social media sites.",
+        "At Ink Pixel Studio, we provide strategic social media branding services that help businesses establish a recognizable and consistent online presence. Our approach merges creative design and effective social media marketing and advertising strategies to make sure that your brand communicates a clear and unique identity across different platforms.",
+        "We create customized visuals that reflect your brand's personality, values and communication style. These include customized post templates, profile graphics, story designs, cover images and platform-specific visuals that maintain consistency throughout your social media channels. Every design is developed to make your content visually appealing while helping audiences recognize and connect with your brand.",
+        "Our social media brand identity services are different for platforms such as Facebook, Instagram, LinkedIn and other relevant social networks. Whether you are building a new brand or want to refresh your existing online presence, we help you in creating cohesive social media visuals that support your marketing goals, strengthen brand recognition and provide a consistent experience for your audience.",
       ],
     },
     whyChooseUs: {

@@ -5,13 +5,14 @@ import { Magnetic } from "@/components/motion/Magnetic";
 import { AboutHeroVideo } from "@/components/sections/about/AboutHeroVideo";
 import { Button } from "@/components/ui/Button";
 import { Eyebrow } from "@/components/ui/Eyebrow";
+import { ReadMoreText } from "./ReadMoreText";
 
 // From the content document (23 Oct 2026). A line break (\n) wraps a line there on every screen
 // ("Limits." on its own line: project head, 23 Oct 2026).
 const headlineLines = [
-  { text: "Build Smarter." },
-  { text: "Innovate Faster.", accent: true },
-  { text: "Grow Without\nLimits." },
+  { text: "Ink Pixel Studio." },
+  { text: "A Contemporary", accent: true },
+  { text: "Digital Marketing\nAgency" },
 ];
 
 // Entrance animations are CSS (`motion-safe:animate-*` in globals.css) so they start on the
@@ -56,7 +57,7 @@ export function Hero() {
               seconds (LetterWave); its mask has room above for the letters' hop. */}
           <h1
             id="hero-title"
-            className="mt-7 font-display text-[clamp(2.75rem,5.8vw,7rem)] leading-[1.04] font-bold tracking-[-0.02em] text-light sm:mt-8"
+            className="mt-7 font-display text-[clamp(2.25rem,4.8vw,5.5rem)] leading-[1.04] font-bold tracking-[-0.02em] text-light sm:mt-8"
           >
             {headlineLines.map((line, index) => (
               <span
@@ -74,13 +75,17 @@ export function Hero() {
             ))}
           </h1>
 
-          <p
-            className="mt-6 max-w-[41em] text-[clamp(0.9375rem,1.05vw,1.25rem)] leading-[1.75] text-light/70 motion-safe:animate-rise"
-            style={{ animationDelay: "520ms" }}
-          >
-            Ink Pixel Studios is a place where you get to convert your visions into digital products
-            that are successful and strong for businesses today and tomorrow.
-          </p>
+          <h2 className="mt-7 max-w-[36em] font-display text-[clamp(1.25rem,2vw,2rem)] leading-tight font-semibold text-light">
+            Collaborate with the best Digital Marketing
+          </h2>
+          <h2 className=" max-w-[36em] font-display text-[clamp(1.25rem,2vw,2rem)] leading-tight font-semibold text-light">
+             Agency in Karachi
+          </h2>
+          <h3 className="mt-2 max-w-[42em] text-[clamp(1rem,1.35vw,1.25rem)] leading-relaxed text-light/80">
+            Digital Marketing that takes your brands to new heights!
+          </h3>
+
+          <ReadMoreText text="At Ink Pixel Studio, we  are committed to turn your ideas and visions into impactful digital experiences that create unforgettable experiences in your audience's mind. Being one of the adept Digital Marketing Agency in Karachi, we combine technology, creativity and unique strategies to help businesses establish a strong digital presence, connect with their target audiences and achieve growth." />
 
           <div
             className="mt-9 flex flex-wrap items-center gap-3 motion-safe:animate-rise sm:gap-4 2xl:mt-11 2xl:gap-6"

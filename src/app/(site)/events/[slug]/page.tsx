@@ -227,31 +227,28 @@ export default async function EventPage(props: PageProps<"/events/[slug]">) {
             </Reveal>
 
             {/* Who it's for. */}
-            <Reveal stagger={0.1}>
-              <section aria-labelledby="audience-title">
-                <p className={kicker}>Who it&apos;s for</p>
-                <h2 id="audience-title" className={`mt-2 ${sectionTitle}`}>
-                  Everyone Who Loves Dogs
-                </h2>
-                <ul className="mt-6 grid gap-4 sm:grid-cols-3">
-                  {event.audience.map(({ title, text }, index) => (
-                    <li
-                      key={title}
-                      data-reveal
-                      className="group relative overflow-hidden rounded-[1.5rem] bg-white p-6 ring-1 ring-primary/10 transition duration-500 hover:-translate-y-1.5 hover:shadow-[0_30px_60px_-35px_rgb(201_29_76_/_0.5)]"
-                    >
-                      {/* A gradient line that grows across the top on hover. */}
-                      <span aria-hidden="true" className="absolute inset-x-0 top-0 h-1 origin-left scale-x-0 bg-brand-gradient transition-transform duration-500 ease-out group-hover:scale-x-100" />
-                      <span className="grid size-11 place-items-center rounded-full bg-brand-gradient-reverse font-display font-semibold text-white shadow-[0_10px_22px_-10px_rgb(250_97_67_/_0.9)] transition-transform duration-700 ease-out group-hover:scale-110 group-hover:rotate-[360deg]">
-                        {index + 1}
-                      </span>
-                      <h3 className="mt-4 font-display text-[1.2rem] font-semibold text-primary">{title}</h3>
-                      <p className="mt-2 text-[15px] leading-relaxed text-primary/70">{text}</p>
-                    </li>
-                  ))}
-                </ul>
-              </section>
-            </Reveal>
+            <section aria-labelledby="audience-title">
+              <p className={kicker}>Who it&apos;s for</p>
+              <h2 id="audience-title" className={`mt-2 ${sectionTitle}`}>
+                Everyone Who Loves Dogs
+              </h2>
+              <ul className="mt-6 grid gap-4 sm:grid-cols-3">
+                {event.audience.map(({ title, text }, index) => (
+                  <li
+                    key={title}
+                    className="group relative overflow-hidden rounded-[1.5rem] bg-white p-6 ring-1 ring-primary/10 transition duration-500 hover:-translate-y-1.5 hover:shadow-[0_30px_60px_-35px_rgb(201_29_76_/_0.5)]"
+                  >
+                    {/* A gradient line that grows across the top on hover. */}
+                    <span aria-hidden="true" className="absolute inset-x-0 top-0 h-1 origin-left scale-x-0 bg-brand-gradient transition-transform duration-500 ease-out group-hover:scale-x-100" />
+                    <span className="grid size-11 place-items-center rounded-full bg-brand-gradient-reverse font-display font-semibold text-white shadow-[0_10px_22px_-10px_rgb(250_97_67_/_0.9)] transition-transform duration-700 ease-out group-hover:scale-110 group-hover:rotate-[360deg]">
+                      {index + 1}
+                    </span>
+                    <h3 className="mt-4 font-display text-[1.2rem] font-semibold text-primary">{title}</h3>
+                    <p className="mt-2 text-[15px] leading-relaxed text-primary/70">{text}</p>
+                  </li>
+                ))}
+              </ul>
+            </section>
 
             {/* Tickets. */}
             <Reveal>
@@ -289,34 +286,31 @@ export default async function EventPage(props: PageProps<"/events/[slug]">) {
             </Reveal>
 
             {/* How booking works. */}
-            <Reveal stagger={0.1}>
-              <section aria-labelledby="how-title">
-                <p className={kicker}>How booking works</p>
-                <h2 id="how-title" className={`mt-2 ${sectionTitle}`}>
-                  Book in Three Steps
-                </h2>
-                <ol className="mt-6 grid gap-4 sm:grid-cols-3">
-                  {[
-                    ["Choose & pay", "Press Book now, choose your ticket, and scan the Raast QR code with your banking app to pay."],
-                    ["Send your proof", "Tap \"Send payment proof on WhatsApp\" and send us the screenshot or transaction reference."],
-                    ["Get your ticket", "We check the payment and send your ticket on WhatsApp."],
-                  ].map(([title, text], index) => (
-                    <li
-                      key={title}
-                      data-reveal
-                      className="group relative rounded-[1.5rem] border border-dashed border-primary/20 p-6 transition duration-500 hover:-translate-y-1.5 hover:border-solid hover:border-coral/50 hover:bg-white hover:shadow-[0_30px_60px_-36px_rgb(201_29_76_/_0.55)]"
-                    >
-                      {/* The outlined number fills with the brand gradient on hover. */}
-                      <span className="bg-clip-text font-display text-[2.5rem] leading-none font-semibold text-transparent [-webkit-text-stroke:1.5px_rgb(201_29_76_/_0.55)] group-hover:bg-brand-gradient-reverse group-hover:[-webkit-text-stroke-color:transparent]">
-                        0{index + 1}
-                      </span>
-                      <h3 className="mt-3 font-display text-[1.15rem] font-semibold text-primary">{title}</h3>
-                      <p className="mt-2 text-[15px] leading-relaxed text-primary/70">{text}</p>
-                    </li>
-                  ))}
-                </ol>
-              </section>
-            </Reveal>
+            <section aria-labelledby="how-title">
+              <p className={kicker}>How booking works</p>
+              <h2 id="how-title" className={`mt-2 ${sectionTitle}`}>
+                Book in Three Steps
+              </h2>
+              <ol className="mt-6 grid gap-4 sm:grid-cols-3">
+                {[
+                  ["Choose & pay", "Press Book now, choose your ticket, and scan the Raast QR code with your banking app to pay."],
+                  ["Send your proof", "Tap \"Send payment proof on WhatsApp\" and send us the screenshot or transaction reference."],
+                  ["Get your ticket", "We check the payment and send your ticket on WhatsApp."],
+                ].map(([title, text], index) => (
+                  <li
+                    key={title}
+                    className="group relative rounded-[1.5rem] border border-dashed border-primary/20 p-6 transition duration-500 hover:-translate-y-1.5 hover:border-solid hover:border-coral/50 hover:bg-white hover:shadow-[0_30px_60px_-36px_rgb(201_29_76_/_0.55)]"
+                  >
+                    {/* The outlined number fills with the brand gradient on hover. */}
+                    <span className="bg-clip-text font-display text-[2.5rem] leading-none font-semibold text-transparent [-webkit-text-stroke:1.5px_rgb(201_29_76_/_0.55)] group-hover:bg-brand-gradient-reverse group-hover:[-webkit-text-stroke-color:transparent]">
+                      0{index + 1}
+                    </span>
+                    <h3 className="mt-3 font-display text-[1.15rem] font-semibold text-primary">{title}</h3>
+                    <p className="mt-2 text-[15px] leading-relaxed text-primary/70">{text}</p>
+                  </li>
+                ))}
+              </ol>
+            </section>
 
             {/* Venue. */}
             <Reveal>

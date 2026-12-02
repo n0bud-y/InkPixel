@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { Magnetic } from "@/components/motion/Magnetic";
+import { ReadMoreText } from "@/components/sections/home/ReadMoreText";
 import { Button } from "@/components/ui/Button";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { withAccent } from "@/components/ui/accent";
@@ -16,7 +17,11 @@ type Link = { label: string; href: string };
 export function SceneHero({
   eyebrow,
   title,
+  subheading,
+  descriptionTitle,
   text,
+  emphasizedText,
+  readMore = false,
   button,
   workHref,
   compact = false,
@@ -24,12 +29,25 @@ export function SceneHero({
 }: {
   eyebrow: string;
   title: string;
+  subheading?: string;
+  descriptionTitle?: string;
   text: string;
+  emphasizedText?: string;
+  readMore?: boolean;
   button: Link;
   workHref: string;
   compact?: boolean;
   scene: ReactNode;
 }) {
+  const paragraph = emphasizedText && text.includes(emphasizedText)
+    ? text.split(emphasizedText).map((part, index) => (
+        <span key={index}>
+          {index > 0 && <strong className="font-semibold text-white">{emphasizedText}</strong>}
+          {part}
+        </span>
+      ))
+    : text;
+
   return (
     <section aria-labelledby="hero-title" className="relative isolate overflow-hidden bg-primary">
       <div aria-hidden="true" className="absolute inset-0 -z-10 bg-grid [mask-image:radial-gradient(ellipse_at_70%_45%,#000,transparent_75%)]" />
@@ -53,9 +71,27 @@ export function SceneHero({
           >
             {withAccent(title)}
           </h1>
-          <p className="mx-auto mt-[clamp(1.25rem,1.6vw,2rem)] max-w-[36em] text-[clamp(1rem,1.15vw,1.375rem)] leading-[1.8] text-light/80 lg:mx-0">
-            {text}
-          </p>
+          {subheading && (
+            <h2 className="mx-auto mt-6 max-w-[34em] font-display text-[clamp(1.25rem,1.8vw,2rem)] leading-tight font-bold text-white lg:mx-0">
+              {subheading}
+            </h2>
+          )}
+          {descriptionTitle && (
+            <h3 className="mx-auto mt-6 max-w-[36em] font-display text-[clamp(1.0625rem,1.3vw,1.5rem)] leading-tight font-semibold text-white lg:mx-0">
+              {descriptionTitle}
+            </h3>
+          )}
+          {readMore ? (
+            <ReadMoreText
+              text={paragraph}
+              className="!mt-[clamp(1.25rem,1.6vw,2rem)] !max-w-[36em] !animate-none"
+              textClassName="!text-[clamp(1rem,1.15vw,1.375rem)] !leading-[1.8] !text-light/80"
+            />
+          ) : (
+            <p className="mx-auto mt-[clamp(1.25rem,1.6vw,2rem)] max-w-[36em] text-[clamp(1rem,1.15vw,1.375rem)] leading-[1.8] text-light/80 lg:mx-0">
+              {paragraph}
+            </p>
+          )}
           <div className="mt-[clamp(1.75rem,2.2vw,2.75rem)] flex flex-wrap justify-center gap-3 lg:justify-start">
             <Magnetic>
               <Button href={button.href} icon>
