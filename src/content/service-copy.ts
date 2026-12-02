@@ -15,6 +15,10 @@
 // same sections from their PDFs (2 Dec 2026), with obvious typos fixed (e.g. "improvised" →
 // "improved") at the project head's request; FAQs not used. Website Maintenance waits for a
 // corrected PDF (its process is a copy of Backend's).
+// Social Media Marketing, Paid Advertising, Email & WhatsApp, SEO, Content Marketing, and
+// Analytics & Growth Strategy: the same sections from their PDFs (2 Dec 2026), obvious typos
+// fixed; Content Marketing's process, copied from Paid Advertising in the PDF, uses content
+// wording. FAQs not used.
 
 export type ServiceCopy = {
   seo?: { title: string; description: string };
@@ -1170,17 +1174,29 @@ export const serviceCopy: Record<string, ServiceCopy> = {
     },
   },
   "social-media-marketing": {
+    seo: {
+      title: "Social Media Marketing Agency | Ink Pixel Studio",
+      description:
+        "Looking for a social media marketing agency? We help businesses grow online through creative content and audience-focused social media management.",
+    },
+    hero: {
+      title: "Social Media Marketing Agency Helping Businesses Grow Online",
+      subheading: "Social Media Marketing Services That Build Your Online Presence",
+      descriptionTitle: "Social Media Strategy and Content Planning",
+      text: "At Ink Pixel Studio, we help our customers create a strong digital impact through creative ideas, strategies and thoughtful social media planning. As a contemporary social media marketing agency, we curate your social media in a way that reflects your brand's objectives and reaches your target audience.",
+    },
     intro: {
-      title: "Social media marketing services",
+      title: "Build a Stronger Online Presence with Ink Pixel Studio",
       text: [
-        "Ink Pixel Studios is dedicated to helping businesses create meaningful connections online through innovative social media marketing solutions designed for businesses and their audience. Our social media solutions encompass social media strategy, content planning, social media management, engaging with the audience and paid promotions, all aimed at improving the visibility of your brand on platforms such as Facebook, Instagram, LinkedIn and others. We focus on consistent communications, engaging content and data-driven decisions to support sustainable growth in our social media management services.",
+        "Ink Pixel Studio is a social media marketing agency dedicated to helping businesses create meaningful connections online through innovative social media marketing solutions designed for businesses and their audience. Our social media solutions encompass social media strategy, content planning, social media management, engaging with the audience and paid promotions, all aimed at improving the visibility of your brand on platforms such as Facebook, Instagram, LinkedIn and others. We focus on consistent communications, engaging content and data-driven decisions to support sustainable growth in our social media management services.",
       ],
     },
     whyChooseUs: {
-      text: "We utilize creative storytelling and strategic planning to ensure that your brand resonates with the appropriate audience. Our uniqueness is in our personalized strategies, attention to your brand identity and our emphasis on meaningful engagement, not more posts. From new-focused brands to improving social media campaigns, we help you make your social media channels a valuable asset to your business.",
+      title: "Why Choose Ink Pixel Studio as Your Social Media Marketing Agency?",
+      text: "We utilize creative storytelling and strategic planning to ensure that your brand resonates with the appropriate audience. Our uniqueness as a social media marketing agency lies in our personalized strategies, attention to your brand identity and our emphasis on meaningful engagement, not more posts.",
       steps: [
         {
-          title: "Design & Consultation",
+          title: "Discovery & Consultation",
           text: "First, we define your business goals, your target users and your preferred social media channels.",
         },
         {
@@ -1197,13 +1213,42 @@ export const serviceCopy: Record<string, ServiceCopy> = {
         },
         {
           title: "Performance Analysis & Reporting",
-          text: "We analyze important metrics, are able to review results and make recommendations to improve future social media campaigns.",
+          text: "We analyze important metrics, review results and make recommendations to improve future social media campaigns.",
+        },
+      ],
+    },
+    workflow: {
+      title: "Our Social Media Marketing Agency Workflow",
+      steps: [
+        {
+          title: "Understanding Your Target Audience",
+          text: "Our first and foremost step is to understand your target audience: their wants, their needs, the content that appeals to them and what exactly you are offering them. This step helps us understand the brand's aims and objectives.",
+        },
+        {
+          title: "Deciding on the Social Media Strategy",
+          text: "After understanding the brand's aims and objectives, we decide on a social media plan: the platforms on which we will target your audience, the content themes and more.",
+        },
+        {
+          title: "Creating Content Based on Your Brand's Objectives",
+          text: "We then develop social media posts, captions, visuals and graphics that reflect your brand's personality. We create content that feels relatable, is consistent and actually engages your audience.",
+        },
+        {
+          title: "Scheduling Posts",
+          text: "We then organize your content into a posting schedule so that your social media accounts stay active. Each post is prepared for the platform it will appear on, with attention to timing, format, and messaging.",
+        },
+        {
+          title: "Managing Campaigns",
+          text: "After scheduling and publishing posts, we focus on keeping your social media accounts active. This includes monitoring audience interactions, supporting community engagement, and also managing paid campaigns when needed to help your business reach more people.",
+        },
+        {
+          title: "Review and Improvement",
+          text: "We review the performance indicators of your social media accounts such as reach, engagement, clicks, and campaign results to understand how your content is performing. Based on these insights, we make adjustments to improve future posts and keep your social media strategy aligned with your goals.",
         },
       ],
     },
     more: {
       title: "Broaden Your Businesses with Our Digital Marketing Services",
-      text: "Ink Pixel Studios is a digital marketing agency that provides custom-made solutions to assist businesses in becoming more visible and attracting a more targeted audience while fostering long-term customer connections.",
+      text: "Ink Pixel Studio is a digital marketing agency that provides custom-made solutions to assist businesses in becoming more visible and attracting a more targeted audience while fostering long-term customer connections.",
       items: [
         {
           title: "Search Engine Optimization (SEO)",
@@ -1225,26 +1270,38 @@ export const serviceCopy: Record<string, ServiceCopy> = {
     },
   },
   "paid-advertising": {
+    seo: {
+      title: "Facebook Advertising Agency | Paid Ads - Ink Pixel Studio",
+      description:
+        "Looking for a Facebook advertising agency? We create targeted Facebook and Instagram ads to attract leads and support business growth.",
+    },
+    hero: {
+      title: "Facebook Advertising Agency Helping Businesses Reach the Right Audience",
+      subheading: "Paid Advertising Services That Put Your Business in Front of Potential Customers",
+      descriptionTitle: "Facebook Advertising Campaigns",
+      text: "Looking for a Facebook advertising agency that understands your business goals and knows how to reach your target audience? We at Ink Pixel Studio help businesses create and manage paid advertising campaigns that attract customers, build visibility and turn into leads, not just views!",
+    },
     intro: {
-      title: "Paid Advertising Services",
+      title: "Make Your Advertising Budget Work Toward Meaningful Business Goals",
       text: [
-        "Ink Pixel Studios offers strategic paid ads services that can help your business connect with the right people and yield relevant results. Whether you need Google Ads management or PPC advertising, Facebook and Instagram ads, we're able to develop targeted campaigns that will increase your brand visibility, attract quality leads, and help you convert them. Each of our paid digital marketing solutions is built around the concept of optimizing campaigns to better target your audience, craft compelling ads, perform keyword research, and save money.",
+        "As a Facebook advertising agency, Ink Pixel Studio offers strategic paid ads services that can help your business connect with the right people and yield relevant results. Whether you need Google Ads management or PPC advertising, Facebook and Instagram ads, we're able to develop targeted campaigns that will increase your brand visibility, attract quality leads, and help you convert them. Each of our paid digital marketing solutions is built around the concept of optimizing campaigns to better target your audience, craft compelling ads, perform keyword research, and save money.",
       ],
     },
     whyChooseUs: {
+      title: "Why Choose Ink Pixel Studio as Your Facebook Advertising Agency?",
       text: "We use creativity and data-based decisions to match your business goals with advertising. Our unique approach is to customize a strategy, continually monitor the campaigns, and never chase clicks, just results. We create advertising campaigns for various markets and growth objectives, whether you're seeking to promote a product, generate leads, or expand your market.",
       steps: [
         {
-          title: "Goal setting & consultation",
+          title: "Goal Setting & Consultation",
           text: "We define your business goals, target, budget & campaign outcomes.",
         },
         {
           title: "Audience & Keyword Research",
-          text: "Conducting audience research and keyword research.",
+          text: "We conduct audience research and keyword research.",
         },
         {
-          title: "Step",
-          text: "Campaign Setup & Ad Creation - We create and configure advertising campaigns and produce engaging ad copy and creatives that resonate with your audience.",
+          title: "Campaign Setup & Ad Creation",
+          text: "We create and configure advertising campaigns and produce engaging ad copy and creatives that resonate with your audience.",
         },
         {
           title: "Monitoring & Optimization",
@@ -1252,13 +1309,42 @@ export const serviceCopy: Record<string, ServiceCopy> = {
         },
         {
           title: "Reporting & Improvement",
-          text: "We look at critical metrics like clicks, conversions, cost per lead, etc., to inform paid campaigns and provide improvement chances.",
+          text: "We look at critical metrics like clicks, conversions, cost per lead, etc., to inform paid campaigns and identify opportunities for improvement.",
+        },
+      ],
+    },
+    workflow: {
+      title: "Our Simple, Frictionless Paid Advertising Workflow",
+      steps: [
+        {
+          title: "Understanding Your Business Goals",
+          text: "Our first step is to learn the basics of your business, products or services, target audience, and advertising goals. Whether you want more enquiries, website visits, product sales, or brand awareness, we use this information to understand what your campaigns need to achieve.",
+        },
+        {
+          title: "Researching Your Audience and Choosing the Right Platform",
+          text: "Then we look at your target audience, interests, online behaviour, and potential customer segments. We also identify the most suitable platforms, including Facebook, Instagram, and Google Ads, based on where your audience is most likely to engage.",
+        },
+        {
+          title: "Planning Campaigns",
+          text: "Once our research is complete, we plan the campaign structure, advertising message, budget, and targeting approach. Our team prepares ad copy and creative visuals that communicate your offer clearly and encourage people to take the next step.",
+        },
+        {
+          title: "Launching Campaigns",
+          text: "We select relevant audiences, set budgets, and prepare the necessary tracking. Before going live, we review the campaign settings and creatives to make sure everything is aligned with your objectives.",
+        },
+        {
+          title: "Monitoring Campaigns",
+          text: "After launching the campaign, we keep track of how your ads are performing. We review clicks, impressions, conversions, cost per lead, and audience responses. When something needs improvement, we adjust targeting, budgets, bidding, or creatives to make better use of your advertising spend.",
+        },
+        {
+          title: "Reviewing Campaigns",
+          text: "We review your campaign performance and share the key findings with you. By looking at what attracted attention, generated enquiries, or led to conversions, we identify opportunities to improve future campaigns.",
         },
       ],
     },
     more: {
       title: "Broaden Your Businesses with Our Digital Marketing Services",
-      text: "Ink Pixel Studios is a digital marketing agency that provides custom-made solutions to assist businesses in becoming more visible and attracting a more targeted audience while fostering long-term customer connections.",
+      text: "Ink Pixel Studio is a digital marketing agency that provides custom-made solutions to assist businesses in becoming more visible and attracting a more targeted audience while fostering long-term customer connections.",
       items: [
         {
           title: "Search Engine Optimization (SEO)",
@@ -1280,13 +1366,25 @@ export const serviceCopy: Record<string, ServiceCopy> = {
     },
   },
   "email-whatsapp-marketing": {
+    seo: {
+      title: "Email Marketing Services in Pakistan | Ink Pixel Studio",
+      description:
+        "Looking for an email marketing agency? Explore email marketing services in Pakistan, including campaigns, newsletters, and WhatsApp marketing.",
+    },
+    hero: {
+      title: "Email Marketing Services in Pakistan for Business Growth",
+      subheading: "Email and WhatsApp Marketing Services for Your Business",
+      descriptionTitle: "Email Campaign Management",
+      text: "Are you in search of reliable email marketing services in Pakistan to connect with your audience and build stronger customer relationships? At Ink Pixel Studio, we help businesses communicate with their customers through targeted email campaigns and personalized WhatsApp marketing.",
+    },
     intro: {
-      title: "Email & WhatsApp Marketing Services",
+      title: "Email Marketing Agency Focused on Audience Engagement",
       text: [
-        "At Ink Pixel Studios, we can assist you in strengthening the relationship with your clientele by providing you with customized email marketing and WhatsApp marketing services. Whether you're sending out a newsletter, product announcement, personalized marketing message or a follow-up to your customers, we develop campaigns for you to keep your audience informed and engaged. We specialize in lead nurturing and customer retention by delivering focused, segmented and timely messages through our email campaign management and WhatsApp Business marketing solutions.",
+        "At Ink Pixel Studio, we can assist you in strengthening the relationship with your clientele by providing you with customized email marketing services. Whether you're sending out a newsletter, product announcement, personalized marketing message or a follow-up to your customers, we develop campaigns for you to keep your audience informed and engaged. We specialize in lead nurturing and customer retention by delivering focused, segmented and timely messages through our email campaign management and WhatsApp Business marketing solutions.",
       ],
     },
     whyChooseUs: {
+      title: "Why Choose Ink Pixel Studio for Email and WhatsApp Marketing?",
       text: "Dynamic content and campaign strategies are used to make sure that messages are delivered to accomplish your business needs. Our uniqueness lies in our customization, audience awareness, and in-depth engagement, not in the generic messages we send. Our multichannel marketing strategies ensure that you can communicate consistently across all channels, building lasting customer loyalty, whether you're nurturing potential customers or reconnecting with existing ones.",
       steps: [
         {
@@ -1295,11 +1393,11 @@ export const serviceCopy: Record<string, ServiceCopy> = {
         },
         {
           title: "Audience Segmentation",
-          text: "We segment our eligible contact lists on customer interests, preferences and engagement.",
+          text: "We segment your eligible contact lists by customer interests, preferences and engagement.",
         },
         {
           title: "Campaign Planning & Content Creation",
-          text: "Create your emails, promotions & content for WhatsApp campaigns that are engaging and effective for your audience.",
+          text: "We create your emails, promotions & content for WhatsApp campaigns that are engaging and effective for your audience.",
         },
         {
           title: "Campaign Scheduling & Delivery",
@@ -1311,9 +1409,38 @@ export const serviceCopy: Record<string, ServiceCopy> = {
         },
       ],
     },
+    workflow: {
+      title: "Our Simple and Frictionless Email and WhatsApp Marketing Process",
+      steps: [
+        {
+          title: "Understanding Your Business and Marketing Goals",
+          text: "We begin by getting to know your business, target audience, products or services, and marketing objectives. Whether you want to generate leads, promote an offer, increase customer engagement, or improve retention, we identify what your campaigns need to achieve.",
+        },
+        {
+          title: "Organizing and Segmenting Your Audience",
+          text: "We review your available contact lists and divide eligible subscribers and customers into relevant audience segments. By considering interests, preferences, previous interactions, and engagement, we can plan messages that are more relevant to each group.",
+        },
+        {
+          title: "Planning Campaigns and Creating Content",
+          text: "We then decide on campaign ideas and prepare email content, newsletters, promotional messages, and WhatsApp communications. From subject lines and calls to action to message formatting and creative elements, we focus on making every communication clear and relevant to its intended audience.",
+        },
+        {
+          title: "Scheduling and Sending Your Campaigns",
+          text: "Once the content is approved, we schedule campaigns across the appropriate channels. We organize email delivery and WhatsApp Business messaging around your campaign timeline, audience preferences, and applicable consent and platform requirements.",
+        },
+        {
+          title: "Monitoring Engagement and Improving Performance",
+          text: "After campaigns go out, we review available performance data such as email opens, clicks, delivery, responses, and conversions. We use these insights to identify what is working and make adjustments to improve future campaign performance.",
+        },
+        {
+          title: "Reviewing Results and Planning Future Campaigns",
+          text: "Finally, we assess the overall campaign results against your original goals and identify opportunities for improvement. Based on audience responses and engagement patterns, we plan future campaigns that support ongoing communication, lead nurturing, and customer relationships.",
+        },
+      ],
+    },
     more: {
       title: "Broaden Your Businesses with Our Digital Marketing Services",
-      text: "Ink Pixel Studios is a digital marketing agency that provides custom-made solutions to assist businesses in becoming more visible and attracting a more targeted audience while fostering long-term customer connections.",
+      text: "Ink Pixel Studio is a digital marketing agency that provides custom-made solutions to assist businesses in becoming more visible and attracting a more targeted audience while fostering long-term customer connections.",
       items: [
         {
           title: "Search Engine Optimization (SEO)",
@@ -1335,14 +1462,26 @@ export const serviceCopy: Record<string, ServiceCopy> = {
     },
   },
   seo: {
+    seo: {
+      title: "Best SEO Company for Business Growth | Ink Pixel Studio",
+      description:
+        "Looking for the best SEO company? We offer keyword research, on-page SEO, technical optimization, and strategies to improve your website's visibility.",
+    },
+    hero: {
+      title: "Best SEO Company to Help Your Business Grow Online",
+      subheading: "SEO Services That Help Improve Your Website's Search Visibility",
+      descriptionTitle: "Keyword Research and Search Intent Analysis",
+      text: "Looking for the best SEO company to get your website noticed by your potential customers? We at Ink Pixel Studio take a thoughtful, practical approach to search engine optimization that focuses entirely on your business objectives and goals. Be it finding the right keywords to incorporate in your website content or fixing a technical issue, we can work on any area to improve your business visibility.",
+    },
     intro: {
-      title: "SEO Services",
+      title: "Build a Stronger Online Presence with Ink Pixel Studio",
       text: [
-        'Ink Pixel Studios has the ability to assist businesses in enhancing their online presence and driving targeted traffic to their website with the help of a well-considered approach to Search Engine Optimization (SEO). This involves keyword research, on-page optimization, technical optimization, content optimization, and link building strategies that will help enhance the performance of your website in search. We work on optimizing your website structure, user experience and content relevance to ensure search engines "understand" your business.',
+        'As the best SEO company, Ink Pixel Studio has the ability to assist businesses in enhancing their online presence and driving targeted traffic to their website with the help of a well-considered approach to Search Engine Optimization (SEO). This involves keyword research, on-page optimization, technical optimization, content optimization, and link building strategies that will help enhance the performance of your website in search. We work on optimizing your website structure, user experience and content relevance to ensure search engines "understand" your business.',
       ],
     },
     whyChooseUs: {
-      text: "Data-driven insights coupled with personalized SEO by industry, audience and business goals. We strive for sustainable, organic growth instead of quick fixes and unrealistic promises, and we have a personalized approach and open tracking of performance. Whether you're starting a new website or enhancing your current online presence, our SEO services are designed to help you gain search visibility, reach potential customers, and foster long-term digital success.",
+      title: "Why Choose Ink Pixel Studio as Your SEO Partner?",
+      text: "We couple data-driven insights with SEO personalized to your industry, audience and business goals. We strive for sustainable, organic growth instead of quick fixes and unrealistic promises, and we have a personalized approach and open tracking of performance. Whether you're starting a new website or enhancing your current online presence, our SEO services are designed to help you gain search visibility, reach potential customers, and foster long-term digital success.",
       steps: [
         {
           title: "SEO Audit & Consultation",
@@ -1350,11 +1489,11 @@ export const serviceCopy: Record<string, ServiceCopy> = {
         },
         {
           title: "Keyword Research & Competitor Analysis",
-          text: "This involves finding SEO keywords that are relevant to your business and examining your competitor's tactics to see if there's any room to compete.",
+          text: "This involves finding SEO keywords that are relevant to your business and examining your competitors' tactics to see if there's any room to compete.",
         },
         {
           title: "On-Page & Technical Optimization",
-          text: "Optimizes page titles, headings, content, internal-links, site-structure and technical performance.",
+          text: "We optimize page titles, headings, content, internal links, site structure and technical performance.",
         },
         {
           title: "Content & Authority Building",
@@ -1366,9 +1505,38 @@ export const serviceCopy: Record<string, ServiceCopy> = {
         },
       ],
     },
+    workflow: {
+      title: "Our Frictionless SEO Workflow",
+      steps: [
+        {
+          title: "Initial Website Review",
+          text: "We start by reviewing how your existing website is performing. Our team reviews your website's structure, existing content, and current search visibility to understand what's working well and what needs attention.",
+        },
+        {
+          title: "Keyword and Competitor Analysis",
+          text: "Our next step is to find the specific keywords that your potential customers use when looking for products or services like yours. We also review your competitors to identify useful content opportunities and areas where your business can improve.",
+        },
+        {
+          title: "On-Page SEO and Content Improvements",
+          text: "We work on the elements that your visitors and search engines see on your website. These elements include page titles, meta descriptions, headings, internal links, keyword placement, and content structure.",
+        },
+        {
+          title: "SEO and Website Optimization",
+          text: "A good website is one that works properly behind the scenes. We review important technical areas of your website such as page speed, mobile usability, indexing, site structure, and crawlability. When issues are found, we work on improvements that make it easier for search engines to access and understand your website.",
+        },
+        {
+          title: "Content and Link Building",
+          text: "Meaningful and important content gives visitors a reason to explore your website and helps answer their questions. We identify where good content opportunities exist and improve relevant website pages.",
+        },
+        {
+          title: "Ongoing Improvements",
+          text: "SEO is not instant magic; it takes time, so we keep an eye on how your website progresses. We monitor keyword rankings, organic traffic, search visibility, and other relevant metrics. Based on what the data shows, we adjust the strategy and identify the next areas to work on.",
+        },
+      ],
+    },
     more: {
       title: "Broaden Your Businesses with Our Digital Marketing Services",
-      text: "Ink Pixel Studios is a digital marketing agency that provides custom-made solutions to assist businesses in becoming more visible and attracting a more targeted audience while fostering long-term customer connections.",
+      text: "Ink Pixel Studio is a digital marketing agency that provides custom-made solutions to assist businesses in becoming more visible and attracting a more targeted audience while fostering long-term customer connections.",
       items: [
         {
           title: "Search Engine Optimization (SEO)",
@@ -1390,13 +1558,25 @@ export const serviceCopy: Record<string, ServiceCopy> = {
     },
   },
   "content-marketing": {
+    seo: {
+      title: "Content Marketing Agency & Services | Ink Pixel Studio",
+      description:
+        "Looking for a content marketing agency? We offer content marketing services, including blog writing, website copy, SEO articles, and social media content.",
+    },
+    hero: {
+      title: "Content Marketing Agency Helping Brands Connect with Their Audience",
+      subheading: "Content Marketing Services That Give Your Brand a Stronger Voice",
+      descriptionTitle: "Blog Writing and Article Creation",
+      text: "Are you looking for a content marketing agency that knows how to communicate with your audience? We at Ink Pixel Studio provide our customers with premium content marketing services that help brands build their identity and create meaningful connections with potential customers.",
+    },
     intro: {
-      title: "Content Marketing",
+      title: "Give Your Audience Something Worth Reading with Ink Pixel Studio",
       text: [
-        "Ink Pixel Studios' content marketing services are crafted to inform, engage, and inspire, ensuring that businesses are reaching their audience through strategic content. Whether it's blog posts, website articles, social media posts, email newsletters, or SEO-optimized articles, we produce content that is valuable and that has your voice and aligns with your business objectives. The content marketing strategy emphasizes the needs of the audience, appropriate keywords, and regular content, as it helps build brand recognition and contributes to organic growth.",
+        "Ink Pixel Studio's content marketing services are crafted to inform, engage, and inspire, ensuring that businesses are reaching their audience through strategic content. Whether it's blog posts, website articles, social media posts, email newsletters, or SEO-optimized articles, we produce content that is valuable and that has your voice and aligns with your business objectives. The content marketing strategy emphasizes the needs of the audience, appropriate keywords, and regular content, as it helps build brand recognition and contributes to organic growth.",
       ],
     },
     whyChooseUs: {
+      title: "Why Choose Ink Pixel Studio as Your Content Marketing Agency?",
       text: "We tell stories in a creative way and we plan accordingly based on research so you can be understood correctly. The difference that sets us apart is our personalized approach, attention to brand consistency, commitment to creating purposeful content, and not producing content just for the sake of filling a schedule. From creating brand awareness to developing a potential customer, we can help you get the right message to the right audience.",
       steps: [
         {
@@ -1421,9 +1601,40 @@ export const serviceCopy: Record<string, ServiceCopy> = {
         },
       ],
     },
+    // Steps 1, 2, 4, and 5 of the PDF's process were copied from Paid Advertising (ads, budgets,
+    // bidding); their ad wording is changed to content wording here (project head, 2 Dec 2026).
+    workflow: {
+      title: "Our Simple, Frictionless Content Marketing Workflow",
+      steps: [
+        {
+          title: "Understanding Your Business Goals",
+          text: "Our first step is to learn the basics of your business, products or services, target audience, and content goals. Whether you want more enquiries, website visits, product sales, or brand awareness, we use this information to understand what your content needs to achieve.",
+        },
+        {
+          title: "Researching Your Audience and Choosing the Right Platform",
+          text: "Then we look at your target audience, interests, online behaviour, and potential customer segments. We also identify the most suitable channels, including your website, blog, social media, and email, based on where your audience is most likely to engage.",
+        },
+        {
+          title: "Creating Content that Sounds Like You",
+          text: "Our team develops content that matches your brand's voice and speaks to your audience in an engaging way. From writing website copy and blog posts to preparing social media content and email messages, we focus on making every piece useful, relevant, and easy to understand.",
+        },
+        {
+          title: "Publishing",
+          text: "We plan where and when each piece will appear, prepare it for its channel, and set up the necessary tracking. Before going live, we review the content and visuals to make sure everything is aligned with your objectives.",
+        },
+        {
+          title: "Monitoring Content Performance",
+          text: "After publishing, we keep track of how your content is performing. We review traffic, engagement, clicks, enquiries, and audience responses. When something needs improvement, we adjust topics, formats, timing, or distribution to get more value from your content.",
+        },
+        {
+          title: "Reviewing Performance",
+          text: "We review your performance and share the key findings with you. By looking at what attracted attention, generated enquiries, or led to conversions, we identify opportunities to improve future content.",
+        },
+      ],
+    },
     more: {
-      title: "Broaden Your Businesses with Our Digital Marketing Services",
-      text: "Ink Pixel Studios is a digital marketing agency that provides custom-made solutions to assist businesses in becoming more visible and attracting a more targeted audience while fostering long-term customer connections.",
+      title: "Broaden Your Businesses with Our Content Marketing Services",
+      text: "Ink Pixel Studio is a digital marketing agency that provides custom-made solutions to assist businesses in becoming more visible and attracting a more targeted audience while fostering long-term customer connections.",
       items: [
         {
           title: "Search Engine Optimization (SEO)",
@@ -1445,13 +1656,25 @@ export const serviceCopy: Record<string, ServiceCopy> = {
     },
   },
   "analytics-growth-strategy": {
+    seo: {
+      title: "Growth Strategy & Business Growth Strategies | Ink Pixel Studio",
+      description:
+        "Build a smarter growth strategy with data-driven business growth strategies, marketing analytics, performance tracking, and conversion optimization.",
+    },
+    hero: {
+      title: "Growth Strategy and Analytics Services for Business Growth",
+      subheading: "Data-Driven Business Growth Strategies",
+      descriptionTitle: "Business Performance Analysis",
+      text: "Are you in search of an agency that can provide you with a clear growth strategy for your business? At Ink Pixel Studio, we help businesses make informed decisions through data analysis, performance tracking, and practical marketing insights.",
+    },
     intro: {
-      title: "Analytics & Growth Strategy",
+      title: "Growth Strategy Services Built Around Your Business Goals",
       text: [
-        "Ink Pixel Studios' data-driven analytics and growth strategy services assist businesses in making intelligent decisions and fostering sustainable growth. We monitor the traffic, customer engagement, campaign effectiveness and conversion patterns to uncover areas for improvement. We use digital marketing data and analytics to guide our strategies, helping you to optimize marketing campaigns, enhance customer engagement and make informed decisions about resource allocation.",
+        "Ink Pixel Studio's data-driven analytics and growth strategy services assist businesses in making intelligent decisions and fostering sustainable growth. We monitor the traffic, customer engagement, campaign effectiveness and conversion patterns to uncover areas for improvement. We use digital marketing data and analytics to guide our strategies, helping you to optimize marketing campaigns, enhance customer engagement and make informed decisions about resource allocation.",
       ],
     },
     whyChooseUs: {
+      title: "Why Choose Ink Pixel Studio for Your Growth Strategy?",
       text: "We merge analytical thinking with practical solutions that assist you to achieve your business goals. What sets us apart is our customization, the fact that we focus on what matters most as far as performance indicators go, and the fact that we are not just giving you numbers, but actually help you to see them as measurable opportunities. From conversion optimization to marketing campaign optimization and from digital expansion, our data-driven growth solutions tell you what's working and what needs to be done next for sustained success.",
       steps: [
         {
@@ -1476,9 +1699,38 @@ export const serviceCopy: Record<string, ServiceCopy> = {
         },
       ],
     },
+    workflow: {
+      title: "Our Simple and Frictionless Growth Strategy Process",
+      steps: [
+        {
+          title: "Understanding Your Business Goals",
+          text: "We start by learning about your business, target audience, current challenges, and long-term objectives. We discuss what you want to improve, whether it's website traffic, lead generation, customer engagement, conversions, or overall marketing performance.",
+        },
+        {
+          title: "Analyzing Business Data",
+          text: "We review the available data from your website, marketing campaigns, audience interactions, and other relevant digital channels. By examining traffic sources, user behavior, engagement, and conversion patterns, we build a clearer picture of your current business performance.",
+        },
+        {
+          title: "Identifying Growth Opportunities",
+          text: "After reviewing the data, we identify areas where your business may be losing potential customers or missing opportunities. This can include conversion barriers, underperforming campaigns, audience gaps, and areas where improvements could make a meaningful difference.",
+        },
+        {
+          title: "Developing Your Growth Strategy",
+          text: "Then we turn findings into a practical action plan based on your business priorities. This may include recommendations for marketing channels, campaign improvements, conversion optimization, audience targeting, and resource allocation, with clear priorities for implementation.",
+        },
+        {
+          title: "Monitoring Performance",
+          text: "Once the strategy is underway, we monitor relevant key performance indicators (KPIs) and review how different activities are performing. We use these insights to refine campaigns, improve conversion paths, and adjust the strategy as your business needs change.",
+        },
+        {
+          title: "Reviewing Progress and Planning the Next Steps",
+          text: "We evaluate the results against your original goals and highlight what is working, what needs improvement, and where new opportunities exist. Based on these findings, we recommend the next steps to keep your business moving toward sustainable growth.",
+        },
+      ],
+    },
     more: {
       title: "Broaden Your Businesses with Our Digital Marketing Services",
-      text: "Ink Pixel Studios is a digital marketing agency that provides custom-made solutions to assist businesses in becoming more visible and attracting a more targeted audience while fostering long-term customer connections.",
+      text: "Ink Pixel Studio is a digital marketing agency that provides custom-made solutions to assist businesses in becoming more visible and attracting a more targeted audience while fostering long-term customer connections.",
       items: [
         {
           title: "Search Engine Optimization (SEO)",

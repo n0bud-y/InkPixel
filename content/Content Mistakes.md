@@ -2,7 +2,7 @@
 
 **Website:** inkpixelstudios.com
 **Date:** 2 December 2026
-**Source:** the per-page content PDFs sent by the SEO team (11 PDFs)
+**Source:** the per-page content PDFs sent by the SEO team (17 PDFs)
 
 This note lists the mistakes found in the content PDFs, where each one is, and what was done about it on the website. Please use it to correct the PDFs, so the next round of content doesn't repeat them.
 
@@ -21,6 +21,12 @@ This note lists the mistakes found in the content PDFs, where each one is, and w
 | E-commerce Development | Updated, **obvious mistakes fixed** |
 | Front End Development | Updated, **mistakes fixed and copied wording corrected** |
 | Website Maintenance & Support | **Not updated** – the PDF needs to be corrected first (see below) |
+| Social Media Marketing | Updated, **obvious mistakes fixed** |
+| Paid Advertising | Updated, **obvious mistakes fixed** |
+| Email & WhatsApp Marketing | Updated, **obvious mistakes fixed** |
+| SEO | Updated, **obvious mistakes fixed** |
+| Content Marketing | Updated, **mistakes fixed and copied wording corrected** |
+| Analytics & Growth Strategy | Updated, **obvious mistakes fixed** |
 
 **Status key**
 - **Fixed** – corrected on the website as shown.
@@ -36,6 +42,9 @@ This note lists the mistakes found in the content PDFs, where each one is, and w
 3. **Front End vs Backend keywords.** The Front End page targets **"Frontend and Backend Web Development"**, but there is also a separate Backend page that targets **"Backend Web Development Company"**. Two pages competing for "backend" keywords may hurt both. Please confirm this is intended.
 4. **Website Maintenance PDF.** It can't be used as it is (details below). Please send a corrected version.
 5. **Duplicate file.** "Stationery Design.pdf" and "Stationery Design (1).pdf" are the same file.
+6. **"Best SEO company".** The SEO page calls us **"the best SEO company"** as a fact, in the intro and the meta title. This is a strong claim that we can't prove. Is the business happy to publish it?
+7. **Paid Advertising targets only Facebook.** The page also covers Google Ads and PPC, but the meta title, hero and headings target only **"Facebook Advertising Agency"**. Please confirm that Google Ads searches shouldn't be targeted here.
+8. **Same intro heading on two pages.** Social Media Marketing and SEO both use **"Build a Stronger Online Presence with Ink Pixel Studio"**. Please give each page its own heading.
 
 ---
 
@@ -189,6 +198,100 @@ The process section in this PDF was **copied from the E-commerce page** and talk
 | Why-choose step 3 | Titled "Frontend **and Backend** Development", but the text only describes frontend work | Add a sentence about backend work, or retitle it | Live |
 | Hero | "the latest **and trending** front-end frameworks" – says the same thing twice | "the latest front-end frameworks" | Live |
 | Why-choose step 4 | "so that the end product is **always a winner amongst the rest of your competition**" – too informal | "…so your website performs well against competitors" | Live |
+
+---
+
+## Digital marketing pages (obvious mistakes fixed)
+
+As with the development pages, we fixed **obvious mistakes without changing the keywords or meaning**. The website already has the corrected text below. Please update the PDFs to match.
+
+### Social Media Marketing
+
+| Section | Mistake in PDF | Changed on website to | Status |
+|---|---|---|---|
+| Hero | "we help our customers **to create** a strong digital impact" | "we help our customers **create**…" | Fixed |
+| Hero | "**Being a** contemporary social media marketing agency, we curate your social media **in such a way that** reflects…" | "**As a** contemporary … agency, we curate your social media **in a way that** reflects…" | Fixed |
+| Intro | "is a social media marketing agency **where we are dedicated** to helping businesses" | "is a social media marketing agency **dedicated** to helping businesses" | Fixed |
+| Why-choose step 1 | Titled "**Design** & Consultation", but it describes consultation, not design | "**Discovery** & Consultation" | Fixed |
+| Why-choose step 5 | "We analyze important metrics, **are able to** review results" | "We analyze important metrics, review results" | Fixed |
+| Process, step 1 | "their wants, their needs, **what is the content** that appeals to them, **what exactly are you offering to them**" | "their wants, their needs, the content that appeals to them and what exactly you are offering them" | Fixed |
+| Process, step 2 | "we decide a social media plan. **The platforms on which we will be targeting your audience, the content themes and everything.**" – the second sentence isn't complete | "we decide on a social media plan: the platforms on which we will target your audience, the content themes and more." | Fixed |
+| Process, step 5 | "keeping your social media accounts **moving**" | "keeping your social media accounts **active**" | Fixed |
+| FAQ 4 | "How do **you guys** measure…" – too informal | "How do you measure…" | Not used |
+
+### Paid Advertising
+
+| Section | Mistake in PDF | Changed on website to | Status |
+|---|---|---|---|
+| Hero | "understands your business goals and **know** how to reach…" | "…and **knows** how to reach…" | Fixed |
+| Hero | "help businesses **in creating and managing** paid advertising campaigns" | "help businesses **create and manage**…" | Fixed |
+| Intro | "Ink Pixel Studio **being a** Facebook advertising agency offers…" | "**As a** Facebook advertising agency, Ink Pixel Studio offers…" | Fixed |
+| Why-choose step 1 | "Goal **setting** & **consultation**" – inconsistent capitals | "Goal **Setting** & **Consultation**" | Fixed |
+| Why-choose step 2 | "**Conducting** audience research and keyword research." – not a full sentence | "**We conduct** audience research and keyword research." | Fixed |
+| Why-choose step 3 | "Campaign Setup & Ad Creation **-** We create…" – the title is joined to the text with a dash, so the website showed the step as "**Step**" | Title "Campaign Setup & Ad Creation", text "We create and configure…" | Fixed |
+| Why-choose step 5 | "provide **improvement chances**" | "**identify opportunities for improvement**" | Fixed |
+| Process heading | "Our Simple Frictionless…" | "Our Simple**,** Frictionless…" | Fixed |
+| Process, step 1 | "**What is it that you want, whether it is** more enquiries, website visits…" – garbled | "**Whether you want** more enquiries, website visits…" | Fixed |
+| Process, step 3 | "**Once everything is planned then we plan** the campaign structure" – says "plan" twice | "**Once our research is complete, we plan** the campaign structure" | Fixed |
+| Process, step 4 | "Before launching the advertising campaigns, **select** relevant audiences… **Before** going live…" – missing "we", and "Before" twice | "**We select** relevant audiences… Before going live…" | Fixed |
+| Process, step 6 | "opportunities to **improvise** future campaigns" | "opportunities to **improve** future campaigns" | Fixed |
+| Intro | "Whether you need Google Ads management or PPC advertising, Facebook and Instagram ads" – a confusing list | "Whether you need Google Ads management, PPC advertising, or Facebook and Instagram ads" | Live |
+| Meta title | Uses "**-** Ink Pixel Studio", but every other page uses "**\|** Ink Pixel Studio" | Use "\|" | Live |
+
+### Email & WhatsApp Marketing
+
+| Section | Mistake in PDF | Changed on website to | Status |
+|---|---|---|---|
+| Why-choose step 2 | "We segment **our** eligible contact lists **on** customer interests" | "We segment **your** eligible contact lists **by** customer interests" | Fixed |
+| Why-choose step 3 | "**Create** your emails, promotions…" – missing "We" | "**We create** your emails, promotions…" | Fixed |
+| Why-choose step 4 | Titled "**Review**", but the text describes **scheduling and sending** campaigns | Kept the website's title: "**Campaign Scheduling & Delivery**" | Fixed |
+| Process, step 1 | "We begin by **knowing** your business" | "We begin by **getting to know** your business" | Fixed |
+| Why choose us | "Dynamic content and campaign strategies **are used** to make sure that messages are delivered to accomplish your business needs" – passive and unclear | "We use dynamic content and campaign strategies so every message supports your business goals" | Live |
+| FAQ 3 | "Yes, **both the Email** and WhatsApp marketing can work together" | "Yes, email and WhatsApp marketing can work together" | Not used |
+
+### SEO
+
+| Section | Mistake in PDF | Changed on website to | Status |
+|---|---|---|---|
+| Hero | "we can work **at** any area" | "we can work **on** any area" | Fixed |
+| Intro | "Ink Pixel Studio **being the best SEO company** has the ability…" | "**As the best SEO company**, Ink Pixel Studio has the ability…" (see question 6) | Fixed |
+| Why choose us | "**Data-driven insights coupled with** personalized SEO by industry, audience and business goals." – not a full sentence | "**We couple data-driven insights with** SEO personalized to your industry, audience and business goals." | Fixed |
+| Why-choose step 2 | "your **competitor's** tactics" | "your **competitors'** tactics" | Fixed |
+| Why-choose step 3 | "**Optimizes** page titles, headings, content, **internal-links, site-structure**…" | "**We optimize** page titles, headings, content, **internal links, site structure**…" | Fixed |
+| Process, step 4 | "A good website is **the one** that works properly behind the scenes" | "A good website is **one** that works…" | Fixed |
+| Process, step 5 | "We identify **where there exist some** good content opportunities" | "We identify **where good content opportunities exist**" | Fixed |
+| Process, step 6 | "SEO is not **some instant magic it** takes time" | "SEO is not **instant magic; it** takes time" | Fixed |
+| Process, step 4 | Titled "**SEO** and Website Optimization", but the text is about **technical** SEO | "**Technical SEO** and Website Optimization" | Live |
+| Process, step 5 | Titled "Content and **Link Building**", but the text never mentions link building | Add a sentence about link building | Live |
+| FAQ heading | "Frequently Asked **Question**" | "Frequently Asked **Questions**" | Not used |
+| FAQ 2 | "SEO is a bit of a **time-taking** process" | "SEO takes time" / "a **time-consuming** process" | Not used |
+
+### Content Marketing
+
+The process section in this PDF was **copied from the Paid Advertising page** and talked about ads, budgets and bidding (steps 1, 2, 4 and 5).
+
+| Section | Mistake in PDF | Changed on website to | Status |
+|---|---|---|---|
+| Process, step 1 | "target audience, and **advertising goals** … what your **campaigns** need to achieve" | "target audience, and **content goals** … what your **content** needs to achieve" | Fixed |
+| Process, step 2 | "the most suitable platforms, including **Facebook, Instagram, and Google Ads**" | "the most suitable channels, including **your website, blog, social media, and email**" | Fixed |
+| Process, step 4 | "Before publishing the content, we select relevant audiences, **set budgets** … we review the **campaign settings and creatives**" | "We plan where and when each piece will appear, prepare it for its channel, and set up the necessary tracking. Before going live, we review the **content and visuals**…" | Fixed |
+| Process, step 5 | "Monitoring Campaigns: … how your **ads** are performing … **cost per lead** … we adjust targeting, **budgets, bidding**, or creatives to make better use of your **advertising spend**" | "Monitoring Content Performance: … how your **content** is performing … we adjust **topics, formats, timing, or distribution** to get more value from your content" | Fixed |
+| Process, step 6 | "opportunities to **improvise** future campaigns" | "opportunities to **improve** future content" | Fixed |
+| Hero | "help brands **in building** their identity and **in creating** meaningful connections" | "help brands **build** their identity and **create** meaningful connections" | Fixed |
+| "Broaden…" heading | "Broaden Your Businesses with Our **Content Marketing** Services", but the list underneath is **other** services (SEO, Paid Ads, Email) | "…with Our **Digital Marketing** Services", as on the other marketing pages | Live |
+| Why-choose step 5 | "**Review of engagement, traffic, etc.** to optimize…" – not a full sentence | "We review engagement, traffic and other results to optimize…" | Live |
+| Why choose us | "From creating brand awareness to **developing a potential customer**" – unclear | "…to **turning readers into potential customers**" | Live |
+
+### Analytics & Growth Strategy
+
+This PDF was mostly clean. Nothing in it needed changing for the website.
+
+| Section | Mistake in PDF | Suggested fix | Status |
+|---|---|---|---|
+| Why choose us | "From conversion optimization to marketing campaign optimization **and from** digital expansion" – garbled | "From conversion optimization and campaign optimization to digital expansion" | Live |
+| Why-choose step 3 | "**Performance gap identification, barriers to conversion** and potential growth opportunities." – not a full sentence | "We identify performance gaps, barriers to conversion and potential growth opportunities." | Live |
+| Meta title | "Growth Strategy & Business Growth Strategies" – repeats the same words | Consider "Business Growth Strategy & Analytics \| Ink Pixel Studio" | Live |
+| FAQ 4 | The answer only says some results can come "relatively quickly", and never says how long the rest take | Add how long larger results usually take | Not used |
 
 ---
 
