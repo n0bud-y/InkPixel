@@ -28,7 +28,7 @@ export type Testimonial = {
 
 // "What Our Clients Say About Us": the line under the heading (content document, 23 Oct 2026).
 export const testimonialsIntro =
-  "At Ink Pixel Studio, we believe that understanding our clients' goals is the foundation of every successful digital solution. We take the time to understand their ideas, challenges, and expectations before transforming them into practical technology solutions.";
+  "At Ink Pixel Studios, we believe that understanding our clients' goals is the foundation of every successful digital solution. We take the time to understand their ideas, challenges, and expectations before transforming them into practical technology solutions.";
 
 // The clients' words, one per slide in order (content document, 23 Oct 2026; the project head
 // confirmed they are from these clients). The first was the video slide's, removed on 26 Oct 2026
@@ -36,10 +36,10 @@ export const testimonialsIntro =
 // able to leave a positive impression as they worked with us from our initial needs through to the
 // final solution, seeing how our technology could then work for us."
 const quotes = [
-  "What Ink Pixel Studio delivered was exactly what we wanted. They understood our brand, captured our vision, and executed everything according to our expectations. Their approach made the entire process simple and straightforward.",
-  "We needed a software solution that aligned with our business operations, and Ink Pixel Studio understood our requirements. Their personalized approach helped them develop a practical solution that worked for our business.",
+  "What Ink Pixel Studios delivered was exactly what we wanted. They understood our brand, captured our vision, and executed everything according to our expectations. Their approach made the entire process simple and straightforward.",
+  "We needed a software solution that aligned with our business operations, and Ink Pixel Studios understood our requirements. Their personalized approach helped them develop a practical solution that worked for our business.",
   "The team made the app development process much smoother by keeping our end users and business objectives in mind. We were impressed by their attention to detail and their understanding of what we wanted to achieve.",
-  "Ink Pixel Studio guided us through different strategies for automating repetitive tasks and improving our workflows. Their recommendations helped us understand how technology could make our everyday operations more efficient.",
+  "Ink Pixel Studios guided us through different strategies for automating repetitive tasks and improving our workflows. Their recommendations helped us understand how technology could make our everyday operations more efficient.",
   "What we valued most was the team's collaborative approach. They listened to our ideas, considered our feedback, and remained focused on developing a digital solution that genuinely suited our business requirements.",
 ];
 

@@ -40,9 +40,9 @@ import wajiHussain from "@/assets/images/about/team/waji-hussain.webp";
 import wali from "@/assets/images/about/team/wali.webp";
 
 export const aboutHero = {
-  title: "About Ink Pixel Studio – A Creative Website Design Company in Karachi",
+  title: "About Ink Pixel Studios – A Creative Website Design Company in Karachi",
   paragraphs: [
-    "At Ink Pixel Studio, our goal is to combine creativity and technology in such a way that we give rise to powerful digital experiences that not only help businesses grow but also to stand out in a world filled with competition.",
+    "At Ink Pixel Studios, our goal is to combine creativity and technology in such a way that we give rise to powerful digital experiences that not only help businesses grow but also to stand out in a world filled with competition.",
     "As a website design company, we aim to create innovative designs, build smart technology and incorporate strategic thinking to develop digital solutions that reflect each business's identity and objectives.",
     "Our approach to website design in Karachi goes beyond creating visually appealing websites. Our focus is on developing engaging, user-friendly and responsive digital experiences that communicate your brand message, connect with your target audience and support your business goals. From creative website layouts to functional digital platforms and customized technology solutions, every project is approached with attention to detail and a clear understanding of what your business needs.",
   ],
@@ -85,7 +85,7 @@ export type AboutStat = {
 export const whoWeAre = {
   title: "Our Website Design in Karachi: Turning Ideas into Digital Experiences",
   paragraphs: [
-    "Ink Pixel Studio is a software and digital solutions company in Pakistan that merges creativity, technical expertise and business strategy to help businesses establish and strengthen their digital presence. As a website design company, we focus on creating meaningful digital experiences that combine attractive visuals, practical functionality and user-friendly designs.",
+    "Ink Pixel Studios is a software and digital solutions company in Pakistan that merges creativity, technical expertise and business strategy to help businesses establish and strengthen their digital presence. As a website design company, we focus on creating meaningful digital experiences that combine attractive visuals, practical functionality and user-friendly designs.",
     "Our expertise extends across website design in Karachi, web and mobile application development, custom software solutions, branding and digital marketing. We approach every project with a clear understanding of the client's requirements, ensuring that the final solution reflects their brand identity and business goals.",
   ],
   stats: [
@@ -126,7 +126,7 @@ export type TeamMember = { name: string; role: string; photo: StaticImageData };
 export const team = {
   title: "Meet the People Behind Our Website Design Company *Ink Pixel Studios*",
   intro:
-    "Behind every successful project at Ink Pixel Studio is a dedicated team of developers, designers and strategists who bring ideas to life through creativity, technical expertise and attention to detail. As a growing website design company, our team works collaboratively to create digital experiences that reflect each client's vision, business identity and objectives.",
+    "Behind every successful project at Ink Pixel Studios is a dedicated team of developers, designers and strategists who bring ideas to life through creativity, technical expertise and attention to detail. As a growing website design company, our team works collaboratively to create digital experiences that reflect each client's vision, business identity and objectives.",
   members: [
     { name: "Monis Bari", role: "Founder & CEO", photo: monisBariTeam },
     { name: "Danish Khalid Bari", role: "COO", photo: danishKhalidBari },
@@ -156,7 +156,7 @@ export const team = {
 // studio's own lines (home hero, process); issue I5: the studio to confirm or rewrite.
 export const drivesUs = {
   title: "What Drives Us *Forward*",
-  text: "Ink Pixel Studio was founded with a clear purpose: to give businesses one reliable partner for all their digital needs, bringing strategy, design, development, marketing and automation together under one roof. As a website design company, we believe that successful digital solutions go beyond attractive visuals.",
+  text: "Ink Pixel Studios was founded with a clear purpose: to give businesses one reliable partner for all their digital needs, bringing strategy, design, development, marketing and automation together under one roof. As a website design company, we believe that successful digital solutions go beyond attractive visuals.",
   button: { label: "Talk to Us", href: "/contact" },
   items: [
     {
@@ -189,7 +189,7 @@ export const drivesUs = {
 export const founder = {
   name: "Monis Bari",
   role: "Founder & CEO",
-  bio: "As the Founder and CEO of Ink Pixel Studio, Monis Bari leads the company's vision, business strategy and client partnerships. He brings design, engineering and marketing together under one roof, creating an integrated approach to digital solutions. His vision is to make Ink Pixel Studio a trusted website design company and technology partner that helps businesses turn their ideas into successful digital experiences.",
+  bio: "As the Founder and CEO of Ink Pixel Studios, Monis Bari leads the company's vision, business strategy and client partnerships. He brings design, engineering and marketing together under one roof, creating an integrated approach to digital solutions. His vision is to make Ink Pixel Studios a trusted website design company and technology partner that helps businesses turn their ideas into successful digital experiences.",
   photo: monisBari,
 };
 

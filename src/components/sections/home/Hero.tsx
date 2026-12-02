@@ -10,7 +10,7 @@ import { ReadMoreText } from "./ReadMoreText";
 // From the content document (23 Oct 2026). A line break (\n) wraps a line there on every screen
 // ("Limits." on its own line: project head, 23 Oct 2026).
 const headlineLines = [
-  { text: "Ink Pixel Studio." },
+  { text: "Ink Pixel Studios." },
   { text: "A Contemporary", accent: true },
   { text: "Digital Marketing\nAgency" },
 ];
@@ -85,7 +85,7 @@ export function Hero() {
             Digital Marketing that takes your brands to new heights!
           </h3>
 
-          <ReadMoreText text="At Ink Pixel Studio, we  are committed to turn your ideas and visions into impactful digital experiences that create unforgettable experiences in your audience's mind. Being one of the adept Digital Marketing Agency in Karachi, we combine technology, creativity and unique strategies to help businesses establish a strong digital presence, connect with their target audiences and achieve growth." />
+          <ReadMoreText text="At Ink Pixel Studios, we  are committed to turn your ideas and visions into impactful digital experiences that create unforgettable experiences in your audience's mind. Being one of the adept Digital Marketing Agency in Karachi, we combine technology, creativity and unique strategies to help businesses establish a strong digital presence, connect with their target audiences and achieve growth." />
 
           <div
             className="mt-9 flex flex-wrap items-center gap-3 motion-safe:animate-rise sm:gap-4 2xl:mt-11 2xl:gap-6"

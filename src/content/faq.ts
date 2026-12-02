@@ -19,7 +19,7 @@ export const faqs: Faq[] = [
     ],
   },
   {
-    question: "Will Ink Pixel Studio be able to create a custom software solution for my business?",
+    question: "Will Ink Pixel Studios be able to create a custom software solution for my business?",
     answer: [
       "Absolutely. Rather than putting your business into a “one size fits all” solution, we create custom software solutions tailored to your workflows, your users, your requirements for operation, and your business goals.",
     ],
@@ -51,7 +51,7 @@ export const faqs: Faq[] = [
   {
     question: "What makes your company different from the other website design companies in Karachi?",
     answer: [
-      "At Ink Pixel Studio we believe that every business has different needs and that is why we offer each business with customized solutions. We don’t believe that a one size fits all approach should be used for each query but our focus is on providing creative digital solutions.",
+      "At Ink Pixel Studios we believe that every business has different needs and that is why we offer each business with customized solutions. We don’t believe that a one size fits all approach should be used for each query but our focus is on providing creative digital solutions.",
     ],
   },
   {

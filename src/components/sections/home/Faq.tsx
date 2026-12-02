@@ -36,7 +36,7 @@ export function Faq({ eyebrow = "08 · FAQ" }: { eyebrow?: string }) {
             data-reveal
             className="mt-6 max-w-[34em] text-[clamp(1rem,1.25vw,1.5rem)] leading-[1.8] text-primary"
           >
-            Ink Pixel Studio offers a wide array of technology and digital solutions such as mobile app development, web development, custom software development, AI development, cloud services, blockchain development, game development, digital marketing, staff augmentation, and technology consulting.
+            Ink Pixel Studios offers a wide array of technology and digital solutions such as mobile app development, web development, custom software development, AI development, cloud services, blockchain development, game development, digital marketing, staff augmentation, and technology consulting.
           </p>
         </Reveal>
 

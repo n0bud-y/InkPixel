@@ -2,7 +2,7 @@
 
 **Website:** inkpixelstudios.com
 **Date:** 2 December 2026
-**Source:** the per-page content PDFs sent by the SEO team (17 PDFs)
+**Source:** the per-page content PDFs sent by the SEO team (25 PDFs)
 
 This note lists the mistakes found in the content PDFs, where each one is, and what was done about it on the website. Please use it to correct the PDFs, so the next round of content doesn't repeat them.
 
@@ -27,6 +27,14 @@ This note lists the mistakes found in the content PDFs, where each one is, and w
 | SEO | Updated, **obvious mistakes fixed** |
 | Content Marketing | Updated, **mistakes fixed and copied wording corrected** |
 | Analytics & Growth Strategy | Updated, **obvious mistakes fixed** |
+| Custom Software Development | Updated, **obvious mistakes fixed** |
+| ERP & CRM Systems | Updated, **obvious mistakes fixed** |
+| Web Applications & PWAs | Updated, **mistakes fixed and copied wording corrected** |
+| iOS App Development | Updated, **obvious mistakes fixed** |
+| Android App Development | Updated, **obvious mistakes fixed** |
+| Cross-Platform App Development | Updated, **obvious mistakes fixed** |
+| UI/UX Design for Apps | Updated, **obvious mistakes fixed** |
+| App Maintenance & Scaling | Updated, **obvious mistakes fixed** |
 
 **Status key**
 - **Fixed** – corrected on the website as shown.
@@ -37,7 +45,7 @@ This note lists the mistakes found in the content PDFs, where each one is, and w
 
 ## Questions for the manager / SEO team
 
-1. **Company name.** The PDFs say **"Ink Pixel Studio"**, but parts of the website say **"Ink Pixel Studios"**. Which one is correct? We used "Ink Pixel Studio" on the updated pages.
+1. **Company name – decided: "Ink Pixel Studios".** The PDFs mix **"Ink Pixel Studio"** and **"Ink Pixel Studios"**, sometimes within one PDF. The project head chose **"Ink Pixel Studios"**, and the whole website now uses it, including the pages whose PDFs say "Studio". Please use "Ink Pixel Studios" in all future content.
 2. **FAQs.** Every PDF has four FAQs. They are **not on the website yet**: the service pages currently show one shared FAQ list. Should each page show its own FAQs? That needs a small development change.
 3. **Front End vs Backend keywords.** The Front End page targets **"Frontend and Backend Web Development"**, but there is also a separate Backend page that targets **"Backend Web Development Company"**. Two pages competing for "backend" keywords may hurt both. Please confirm this is intended.
 4. **Website Maintenance PDF.** It can't be used as it is (details below). Please send a corrected version.
@@ -45,6 +53,9 @@ This note lists the mistakes found in the content PDFs, where each one is, and w
 6. **"Best SEO company".** The SEO page calls us **"the best SEO company"** as a fact, in the intro and the meta title. This is a strong claim that we can't prove. Is the business happy to publish it?
 7. **Paid Advertising targets only Facebook.** The page also covers Google Ads and PPC, but the meta title, hero and headings target only **"Facebook Advertising Agency"**. Please confirm that Google Ads searches shouldn't be targeted here.
 8. **Same intro heading on two pages.** Social Media Marketing and SEO both use **"Build a Stronger Online Presence with Ink Pixel Studio"**. Please give each page its own heading.
+9. **"Best iOS development company".** Like the SEO page (question 6), the iOS page calls us **"the best iOS development company"** as a fact.
+10. **Web Applications & PWAs has no FAQs.** Every other PDF has four. Please add them.
+11. **Two headings for the same section.** On the application pages, the "other services" section is called **"Explore Our Other Application Development Services"** on Web Apps and iOS, but **"Broaden Your Businesses with Our Different Applications Services"** on the rest. Please pick one. If you keep the second, it should be "Application Services", not "Applications Services".
 
 ---
 
@@ -292,6 +303,127 @@ This PDF was mostly clean. Nothing in it needed changing for the website.
 | Why-choose step 3 | "**Performance gap identification, barriers to conversion** and potential growth opportunities." – not a full sentence | "We identify performance gaps, barriers to conversion and potential growth opportunities." | Live |
 | Meta title | "Growth Strategy & Business Growth Strategies" – repeats the same words | Consider "Business Growth Strategy & Analytics \| Ink Pixel Studio" | Live |
 | FAQ 4 | The answer only says some results can come "relatively quickly", and never says how long the rest take | Add how long larger results usually take | Not used |
+
+---
+
+## Software and application pages (obvious mistakes fixed)
+
+The same rule applies: we fixed **obvious mistakes without changing the keywords or meaning**, and the website already has the corrected text below. These pages use **"Ink Pixel Studios"** (see question 1).
+
+**Shared across these PDFs (all fixed or not used):**
+- The FAQ heading is spelled **"FAQ's"** (ERP, App Maintenance, Cross-Platform, Android, UI/UX). It should be **"FAQs"** or "Frequently Asked Questions".
+- A step number is missing in the "Why choose" list of Custom Software (step 3) and Web Apps (step 4).
+
+### Custom Software Development
+
+| Section | Mistake in PDF | Changed on website to | Status |
+|---|---|---|---|
+| Intro heading | "Let's Turn Your Business Idea into **a** Custom Software" | "…into Custom Software" | Fixed |
+| Intro | "Ink Pixel Studio **being a** bespoke custom software development agency enables…" | "**As a** bespoke custom software development agency, Ink Pixel Studios enables…" | Fixed |
+| Intro | "**Focus is on** functionality, security…" | "**Our focus is on** functionality, security…" | Fixed |
+| Process heading | "Our Simple Frictionless…" | "Our Simple**,** Frictionless…" | Fixed |
+| Process, step 1 | "understand **business operates**" – missing words | "understand **how your business operates**" | Fixed |
+| Process, step 4 | "Once the planning and **designing is** done" | "Once the planning and **design are** done" | Fixed |
+| Process, step 6 | Title "Launching Providing Ongoing Support" – missing "and" | "Launching **and** Providing Ongoing Support" | Fixed |
+| Process, step 6 | The title promises **ongoing support**, but the text only covers the launch | Add a sentence about support after launch | Live |
+| "Other services" list | "SaaS … **application that enable**"; "new **platforms and platforms**" | Kept the website's text ("applications that enable"; "new platforms") | Fixed |
+| Hero | "Well, if you are, **search no more!**" – informal | Consider a more professional line | Live |
+| Why-choose step 4 | "**Testing** features, performance…" – not a full sentence | "We test features, performance…" | Live |
+| FAQ 2 | "A simple **business model** will generally require…" – probably means a simple tool | "A simple **business tool**…" | Not used |
+
+### ERP & CRM Systems
+
+| Section | Mistake in PDF | Changed on website to | Status |
+|---|---|---|---|
+| Hero | "**every day** processes" | "**everyday** processes" | Fixed |
+| Intro heading | "Easy-to-**use** ERP & CRM Systems" | "Easy-to-**Use**…" | Fixed |
+| Intro | "fostering customer connections by **developing CRM software development services**" – garbled | "fostering customer connections **through CRM software development services and ERP systems** customized to their requirements" | Fixed |
+| Intro | "The ERP solutions **provide us the centralization** … and the CRM systems **helps us** to keep the customer information organized" | "Our ERP solutions **centralize and organize** … and our CRM systems **help** keep customer information organized" | Fixed |
+| Why choose us | "We are about **the** practical functionality" | "We are about practical functionality" | Fixed |
+| Why-choose step 2 | "**System Architecture, required modules, user roles and integration needs.**" – a list, not a sentence | "**We plan the system architecture**, required modules, user roles and integration needs." | Fixed |
+| Why-choose step 3 | "We customize ERP or CRM" | "We customize **the** ERP or CRM **system**" | Fixed |
+| Process, step 1 | "We start by **knowing** how your business operates … where your current **interface** needs improvement" | "We start by **learning** how … where your current **system** needs improvement" | Fixed |
+| Process, step 2 | "We then **start outlining**" | "We then **outline**" | Fixed |
+| Process heading | "…**CRM** Software Development Process" – the page is about ERP **and** CRM | Consider "ERP and CRM Software Development Process" | Live |
+| Meta title | "ERP Services Company \| CRM Software Development Services" – no brand name | Add "\| Ink Pixel Studios" if it fits | Live |
+| Why-choose step 4 | "Functionality, data accuracy … **are tested** to resolve issues" – passive | "We test functionality, data accuracy…" | Live |
+| FAQ 4 | "planned around **how your business requires those**" | "planned around **your business requirements**" | Not used |
+
+### Web Applications & PWAs
+
+The process section in this PDF was **copied from the Custom Software page** and talked about "the software", "the system" and "a business management platform".
+
+| Section | Mistake in PDF | Changed on website to | Status |
+|---|---|---|---|
+| Process, step 1 | "what you want **the software** to accomplish … the people who will use **the system**" | "what you want **your web application** to accomplish … the people who will use **the application**" | Fixed |
+| Process, step 3 | "how people will interact with **the software** … to make **the system** straightforward to use" | "…with **the application** … to make **the application** straightforward to use on every device" | Fixed |
+| Process, step 4 | "Developing and Integrating **the Software** … Whether it's **a business management platform, an automated workflow**, or a custom application" | "Developing and Integrating **the Application** … Whether it's **a customer portal, an interactive dashboard, or a progressive web app**" | Fixed |
+| Process, step 5 | "we test **the software**" | "we test **the application**", and added **browser** compatibility | Fixed |
+| Process, step 6 | Title "Launching Providing Ongoing Support"; text "guidance on using **the system**" | "Launching **and** Providing…"; "guidance on using **the application**" | Fixed |
+| Hero | "simplify your business **process** … **turn your visions to life** … From the **very initial** concept" | "…business **processes** … **bring your vision to life** … From the **very first** concept" | Fixed |
+| Intro | "Ink Pixel Studio **with its exemplary web application development process assists businesses in providing**…" | "**With its exemplary web application development process, Ink Pixel Studios helps businesses provide**…" | Fixed |
+| Intro | "perform **as** apps … **install ability** … **Web** browsers" | "perform **like** apps … **installability** … **web** browsers" | Fixed |
+| FAQs | **None in the PDF** | – | Missing |
+
+### iOS App Development
+
+| Section | Mistake in PDF | Changed on website to | Status |
+|---|---|---|---|
+| Hero | "In search of **a best** iOS development company" | "In search of **the best**…" (see question 9) | Fixed |
+| Hero | "help you **in creating** … or **bringing** a business idea to mobile" | "help you **create** … or **bring** a business idea to mobile" | Fixed |
+| Intro | "Ink Pixel Studio **being a best** iOS development company **that brings**…" – not a sentence | "**As the best** iOS development company, Ink Pixel Studios **brings**…" | Fixed |
+| Process, step 3 | "creates **a** clean, intuitive **interfaces**" | "creates clean, intuitive interfaces" | Fixed |
+| Process, step 4 | "With the design and structure **in line**" | "…structure **in place**" | Fixed |
+| Process, step 5 | "Before **finally launching**" | "Before **launch**" | Fixed |
+| "Other services" list | The iOS page lists **iOS App Development** as one of its "other" services | Replace it with Web Applications or App Maintenance | Live |
+
+### Android App Development
+
+| Section | Mistake in PDF | Changed on website to | Status |
+|---|---|---|---|
+| Why choose us | "**The difference that makes us different** is…" | "**What makes us different** is…" | Fixed |
+| Why-choose step 2 | "We build intuitive interfaces of Android applications, **which ensures ease of navigation and make users enjoy using it**" | "We build intuitive Android app interfaces **that make navigation easy and the app enjoyable to use**" | Fixed |
+| Why-choose step 3 | "**Custom Android App that has** the necessary features…" – not a sentence | "**We build your custom Android app with** the necessary features…" | Fixed |
+| Why-choose step 5 | "Google Play **store**" | "Google Play **Store**" | Fixed |
+| Process, step 4 | "Our team of expert developers **build** … and **implement**" | "…**builds** … and **implements**" | Fixed |
+
+### Cross-Platform App Development
+
+| Section | Mistake in PDF | Changed on website to | Status |
+|---|---|---|---|
+| Why-choose step 3 | "using reusable code **if** applicable" | "use reusable code **where** applicable" | Fixed |
+| Process, step 2 | "After **knowing** your requirements" | "After **understanding** your requirements" | Fixed |
+| Process, step 5 | "Before **launching it**" | "Before **launch**" | Fixed |
+| Throughout | "**Cross Platform**" (meta, hero, headings) and "**Cross-Platform**" (intro, steps) are both used | Pick one (the keyword may need "cross platform") | Live |
+| Why-choose step 4 | "**Testing** functionality, responsiveness…" – not a full sentence | "We test functionality, responsiveness…" | Live |
+
+### UI/UX Design for Apps
+
+| Section | Mistake in PDF | Changed on website to | Status |
+|---|---|---|---|
+| Intro | "We design every aspect of your **website**" – this page is about **apps** | "We design every aspect of your **app**" | Fixed |
+| Why choose us | "observe their interactions with **our websites** and simplify the process of interacting with **our site**" | "observe how they interact with **your app** and simplify those interactions" | Fixed |
+| Hero | "makes your mobile application easier and enjoyable to use" … "bring together navigation, engaging visuals" | "easier and **more** enjoyable to use" … "bring together **clear** navigation, engaging visuals" | Fixed |
+| Why-choose steps 1, 3, 5 | "We **know** your business objectives"; "App wireframing and interactive prototyping **are provided** for visualizing…"; "**Test** the design…" | "We **learn**…"; "**We provide** app wireframing and interactive prototyping **to visualize**…"; "**We test** the design…" | Fixed |
+| Process heading | "UI/UX **Designing** Process" | "UI/UX **Design** Process" | Fixed |
+| Process, step 1 | "Understanding Your **App** Target Users"; "We begin by **knowing about**" | "Understanding Your **App's** Target Users"; "We begin by **learning about**" | Fixed |
+| Process, step 2 | "into a logical structure **accordingly**" | "into a logical structure" | Fixed |
+| Process, step 3 | "We create wireframes **for** the placement of buttons" | "We create wireframes **that set out** the placement of buttons" | Fixed |
+| Intro heading | "Creating Interactive UI UX Design for Apps **Services**" – awkward | "Interactive UI/UX Design for Mobile Apps" | Live |
+| Throughout | "**UI UX**" and "**UI/UX**" are both used | Keep "UI UX" only where it is the keyword | Live |
+
+### App Maintenance & Scaling
+
+| Section | Mistake in PDF | Changed on website to | Status |
+|---|---|---|---|
+| Hero | "help businesses **in maintaining** their applications" | "help businesses **maintain**…" | Fixed |
+| Why-choose step 4 | "**Improve** application performance…" – missing "We" | "**We improve** application performance…" | Fixed |
+| Why-choose step 5 | "All application performance **is monitored**, new problems **are identified**…" – passive | "**We monitor** application performance, **identify** new problems…" | Fixed |
+| Process, step 1 | "helps us **in understanding**" | "helps us **understand**" | Fixed |
+| Process, step 2 | "security vulnerabilities that **exists**" | "…that **exist**" | Fixed |
+| Process, step 6 | One long run-on sentence ("…and feature enhancements **and as** your business requirements change…") | Split into two sentences | Fixed |
+| Meta title | "App Maintenance Services \| Application Support & Scaling" – no brand name | Add "\| Ink Pixel Studios" if it fits | Live |
+| FAQ 1 | "App maintenance services **are the ones that** involve…" | "App maintenance services involve…" | Not used |
 
 ---
 

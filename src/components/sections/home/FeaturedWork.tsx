@@ -65,7 +65,7 @@ export async function FeaturedWork() {
                 <br /> Karachi - Stay Ahead
               </>
             }
-            description="As a Digital Marketing Agency in Karachi, we understand that technology is constantly evolving, and your business should evolve with it. At Ink Pixel Studio, we help businesses stay informed and prepared for what's next by exploring emerging concepts, strategies, trends, and innovations."
+            description="As a Digital Marketing Agency in Karachi, we understand that technology is constantly evolving, and your business should evolve with it. At Ink Pixel Studios, we help businesses stay informed and prepared for what's next by exploring emerging concepts, strategies, trends, and innovations."
           />
           <div data-reveal className="mt-5 2xl:mt-4">
             <Magnetic>

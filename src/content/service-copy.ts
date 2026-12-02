@@ -19,6 +19,11 @@
 // Analytics & Growth Strategy: the same sections from their PDFs (2 Dec 2026), obvious typos
 // fixed; Content Marketing's process, copied from Paid Advertising in the PDF, uses content
 // wording. FAQs not used.
+// Custom Software, ERP & CRM, Web Applications & PWAs, iOS, Android, Cross-Platform, UI/UX for
+// Apps, and App Maintenance: the same sections from their PDFs (2 Dec 2026), obvious typos fixed,
+// the studio named "Ink Pixel Studios" (project head); Web Applications' process, copied from
+// Custom Software in the PDF, uses web-application wording. FAQs not used.
+// The studio is "Ink Pixel Studios" on every page, whatever a PDF says (project head, 2 Dec 2026).
 
 export type ServiceCopy = {
   seo?: { title: string; description: string };
@@ -48,15 +53,15 @@ export type ServiceCopy = {
 export const serviceCopy: Record<string, ServiceCopy> = {
   "brand-identity-logo-design": {
     seo: {
-      title: "Ink Pixel Studio | Logo Design Services Company",
+      title: "Ink Pixel Studios | Logo Design Services Company",
       description:
-        "Avail Ink Pixel Studio's creative logo design services, a company offering brand identity, website development, and tailored digital solutions.",
+        "Avail Ink Pixel Studios' creative logo design services, a company offering brand identity, website development, and tailored digital solutions.",
     },
     hero: {
-      title: "Meet Ink Pixel Studio – A Creative Logo Design Services Company",
+      title: "Meet Ink Pixel Studios – A Creative Logo Design Services Company",
       subheading: "Building Brands Through Creative Design and Technology",
       descriptionTitle: "Creative Branding and Logo Design Solutions",
-      text: "Ink Pixel Studio is a logo design services offering company where our aim is to help businesses create brand identities through creative and strategic design. We understand that a logo is more than just a visual symbol; it is your business's personality, and reflects your business values, and identity. That's why we approach every project with a clear understanding of your brand, target audience, and business objectives.",
+      text: "Ink Pixel Studios is a logo design services offering company where our aim is to help businesses create brand identities through creative and strategic design. We understand that a logo is more than just a visual symbol; it is your business's personality, and reflects your business values, and identity. That's why we approach every project with a clear understanding of your brand, target audience, and business objectives.",
       emphasizedText: "logo design services",
     },
     intro: {
@@ -66,8 +71,8 @@ export const serviceCopy: Record<string, ServiceCopy> = {
       ],
     },
     whyChooseUs: {
-      title: "Why Choose Ink Pixel Studio as Your Logo Design Services",
-      text: "Whether designing a new logo or refreshing an existing one, Ink Pixel Studio builds cohesive brand identities with custom logos, color, and typography—keeping your brand consistent and recognizable across every platform.",
+      title: "Why Choose Ink Pixel Studios as Your Logo Design Services",
+      text: "Whether designing a new logo or refreshing an existing one, Ink Pixel Studios builds cohesive brand identities with custom logos, color, and typography—keeping your brand consistent and recognizable across every platform.",
       steps: [
         {
           title: "Discovery & Consultation",
@@ -93,7 +98,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
     },
     workflow: {
       title: "Our Simple, Frictionless Logo Designing Services Workflow",
-      text: "At Ink Pixel Studio, we follow a structured and collaborative branding workflow designed to make the logo design process straightforward and efficient. As a logo design services company, we combine creative thinking, market research, and strategic planning to develop visual identities that reflect your business goals.",
+      text: "At Ink Pixel Studios, we follow a structured and collaborative branding workflow designed to make the logo design process straightforward and efficient. As a logo design services company, we combine creative thinking, market research, and strategic planning to develop visual identities that reflect your business goals.",
       steps: [
         {
           title: "Your Initial Project Idea",
@@ -146,7 +151,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
   },
   "stationery-design": {
     seo: {
-      title: "Stationery Design & Custom Stationery Design | Ink Pixel Studio",
+      title: "Stationery Design & Custom Stationery Design | Ink Pixel Studios",
       description:
         "Get custom stationery design for your business, including business cards, letterheads, envelopes, folders, and branded business templates.",
     },
@@ -154,16 +159,16 @@ export const serviceCopy: Record<string, ServiceCopy> = {
       title: "Custom Stationery Design Services for Your Business",
       subheading: "Professional Stationery Design for a Consistent Brand Identity",
       descriptionTitle: "Business Card Design",
-      text: "Want to make your every business interaction more memorable with thoughtful stationery design that reflects your brand's identity. We at Ink Pixel Studio create custom stationery design solutions that bring consistency to your everyday business materials, from business cards and letterheads to envelopes, folders, email signatures, and branded templates.",
+      text: "Want to make your every business interaction more memorable with thoughtful stationery design that reflects your brand's identity. We at Ink Pixel Studios create custom stationery design solutions that bring consistency to your everyday business materials, from business cards and letterheads to envelopes, folders, email signatures, and branded templates.",
     },
     intro: {
       title: "Custom Stationery Design That Reflects Your Brand",
       text: [
-        "At Ink Pixel Studio, we will help you get the custom stationery design that can make a lasting impression and make it appear as if your business logo is on it. Whether you're looking for business cards, letterheads, envelopes, custom folders, or even branded company stationery, our custom stationery design services will ensure that all of your elements are in harmony with your business image. We meet the needs of creativity, consistency, and functionality to generate stationery with credibility and professionalism.",
+        "At Ink Pixel Studios, we will help you get the custom stationery design that can make a lasting impression and make it appear as if your business logo is on it. Whether you're looking for business cards, letterheads, envelopes, custom folders, or even branded company stationery, our custom stationery design services will ensure that all of your elements are in harmony with your business image. We meet the needs of creativity, consistency, and functionality to generate stationery with credibility and professionalism.",
       ],
     },
     whyChooseUs: {
-      title: "Why Choose Ink Pixel Studio for Stationery Design?",
+      title: "Why Choose Ink Pixel Studios for Stationery Design?",
       text: "Each design is customized to your brand, audience, and business goals. The difference is our sensitivity and dedication to uniformity of visuals throughout all your branded products. From establishing a brand-new business to refreshing the identity of your current company, our team can help you create stationery that's a real branding touch for increased recognition and trust in your clients.",
       steps: [
         {
@@ -242,7 +247,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
   },
   "digital-branding": {
     seo: {
-      title: "Digital Branding Company & Services | Ink Pixel Studio",
+      title: "Digital Branding Company & Services | Ink Pixel Studios",
       description:
         "Looking for a digital branding company? Explore digital branding services for website visuals, brand identity, typography, graphics, and online consistency.",
     },
@@ -250,16 +255,16 @@ export const serviceCopy: Record<string, ServiceCopy> = {
       title: "Digital Branding Company Building Strong Online Brand Identities",
       subheading: "Digital Branding Services for a Consistent Online Presence",
       descriptionTitle: "Website Visual Branding",
-      text: "In search of a digital branding company that can give your business a consistent and recognizable online identity? At Ink Pixel Studio, we provide digital branding services that help businesses create a strong visual presence across websites, social media, and other digital platforms.",
+      text: "In search of a digital branding company that can give your business a consistent and recognizable online identity? At Ink Pixel Studios, we provide digital branding services that help businesses create a strong visual presence across websites, social media, and other digital platforms.",
     },
     intro: {
       title: "Custom Digital Branding Solutions for Your Business",
       text: [
-        "Our digital branding services at Ink Pixel Studio empower businesses to build a strong online footprint. Whether it's your website design, graphics, branding colors, fonts, or digital marketing pieces, we make sure everything is consistent and represents your brand. With our digital brand design, you'll have a consistent experience whether you're on a website, social media, or other digital touchpoint.",
+        "Our digital branding services at Ink Pixel Studios empower businesses to build a strong online footprint. Whether it's your website design, graphics, branding colors, fonts, or digital marketing pieces, we make sure everything is consistent and represents your brand. With our digital brand design, you'll have a consistent experience whether you're on a website, social media, or other digital touchpoint.",
       ],
     },
     whyChooseUs: {
-      title: "Why Choose Ink Pixel Studio as Your Digital Branding Company?",
+      title: "Why Choose Ink Pixel Studios as Your Digital Branding Company?",
       text: "With our creative design, you get a unique and engaging online identity that your customers will recognize your business by. We are different because we are highly personalized, we ensure a visual consistency and because we aim to create digital experiences that convey your brand's values, not just chasing design trends. We help you make a splash, establish and reinforce brand identity and foster meaningful relationships with your audience, whether you are building a new site or refreshing your digital presence.",
       steps: [
         {
@@ -338,7 +343,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
   },
   "brand-guidelines": {
     seo: {
-      title: "Brand Guidelines Design & Template | Ink Pixel Studio",
+      title: "Brand Guidelines Design & Template | Ink Pixel Studios",
       description:
         "Get custom brand guidelines design and a practical brand guidelines template covering logo usage, colors, typography, and visual identity standards.",
     },
@@ -346,16 +351,16 @@ export const serviceCopy: Record<string, ServiceCopy> = {
       title: "Brand Guidelines Design for a Consistent Brand Identity",
       subheading: "Custom Brand Guidelines Design Services",
       descriptionTitle: "Logo Usage and Placement Guidelines",
-      text: "Want to build a brand identity with thoughtful brand guideline designs that keeps every element of your business consistent? We at Ink Pixel Studio create practical brand guidelines that explains very simply how to use your logo, typography, imagery and other elements across different platforms.",
+      text: "Want to build a brand identity with thoughtful brand guideline designs that keeps every element of your business consistent? We at Ink Pixel Studios create practical brand guidelines that explains very simply how to use your logo, typography, imagery and other elements across different platforms.",
     },
     intro: {
       title: "Create a Brand Guidelines Template That Fits Your Business",
       text: [
-        "Businesses need to be consistent and recognizable and at Ink Pixel Studio, we can help you with brand guidelines designs and a brand book that will guide you to that. Brand style guides outline usage of your logo, font, color scheme, photography and graphics in your marketing and digital communications. We develop bespoke branding guidelines, aligning your brand with your values and maintaining brand consistency at all customer interactions.",
+        "Businesses need to be consistent and recognizable and at Ink Pixel Studios, we can help you with brand guidelines designs and a brand book that will guide you to that. Brand style guides outline usage of your logo, font, color scheme, photography and graphics in your marketing and digital communications. We develop bespoke branding guidelines, aligning your brand with your values and maintaining brand consistency at all customer interactions.",
       ],
     },
     whyChooseUs: {
-      title: "Why Choose Ink Pixel Studio for Brand Guidelines Design?",
+      title: "Why Choose Ink Pixel Studios for Brand Guidelines Design?",
       text: "We translate your brand vision into a long-term brand recognizable visual framework that's easy to follow. Our difference is working with you on individual basis, paying attention to detail and designing guidelines that are esthetically pleasing and functional.",
       steps: [
         {
@@ -434,7 +439,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
   },
   "social-media-branding": {
     seo: {
-      title: "Social Media Marketing and Advertising | Ink Pixel Studio",
+      title: "Social Media Marketing and Advertising | Ink Pixel Studios",
       description:
         "Build a stronger online presence with our social media marketing and advertising services. Connect with your audience through strategic campaigns.",
     },
@@ -443,20 +448,20 @@ export const serviceCopy: Record<string, ServiceCopy> = {
       subheading:
         "Social Media Branding That Connects Your Business with the Right Audience",
       descriptionTitle: "Building a Consistent Brand Identity Across Social Platforms",
-      text: "At Ink Pixel Studio we help businesses in building a strong and recognizable online presence through creative and impactful social media branding, strategic planning and effective social media marketing and advertising. We work by combining smart technology, engaging content and thoughtful design, we create digital experiences that help the brands to connect with their target audiences, strengthen their identity and support long-term business growth. Our focus is on making your brand stand out in a competitive digital landscape while creating meaningful connections across social platforms.",
+      text: "At Ink Pixel Studios we help businesses in building a strong and recognizable online presence through creative and impactful social media branding, strategic planning and effective social media marketing and advertising. We work by combining smart technology, engaging content and thoughtful design, we create digital experiences that help the brands to connect with their target audiences, strengthen their identity and support long-term business growth. Our focus is on making your brand stand out in a competitive digital landscape while creating meaningful connections across social platforms.",
       readMore: true,
     },
     intro: {
       title: "Our Social Media Marketing and Advertising Services",
       text: [
-        "At Ink Pixel Studio, we provide strategic social media branding services that help businesses establish a recognizable and consistent online presence. Our approach merges creative design and effective social media marketing and advertising strategies to make sure that your brand communicates a clear and unique identity across different platforms.",
+        "At Ink Pixel Studios, we provide strategic social media branding services that help businesses establish a recognizable and consistent online presence. Our approach merges creative design and effective social media marketing and advertising strategies to make sure that your brand communicates a clear and unique identity across different platforms.",
         "We create customized visuals that reflect your brand's personality, values and communication style. These include customized post templates, profile graphics, story designs, cover images and platform-specific visuals that maintain consistency throughout your social media channels. Every design is developed to make your content visually appealing while helping audiences recognize and connect with your brand.",
         "Our social media brand identity services are different for platforms such as Facebook, Instagram, LinkedIn and other relevant social networks. Whether you are building a new brand or want to refresh your existing online presence, we help you in creating cohesive social media visuals that support your marketing goals, strengthen brand recognition and provide a consistent experience for your audience.",
       ],
     },
     whyChooseUs: {
-      title: "Why Choose Ink Pixel Studio for Social Media Marketing and Advertising?",
-      text: "At Ink Pixel Studio, we believe effective social media identity is what reflects the entire personality of a brand. It's about building a strong and recognizable brand identity that communicates your business message, strengthens brand recognition and creates a consistent experience across digital and print platforms. As a social media marketing and advertising company, we combine creative thinking, strategic research and attention to detail to develop designs that reflect your brand's personality and business objectives.",
+      title: "Why Choose Ink Pixel Studios for Social Media Marketing and Advertising?",
+      text: "At Ink Pixel Studios, we believe effective social media identity is what reflects the entire personality of a brand. It's about building a strong and recognizable brand identity that communicates your business message, strengthens brand recognition and creates a consistent experience across digital and print platforms. As a social media marketing and advertising company, we combine creative thinking, strategic research and attention to detail to develop designs that reflect your brand's personality and business objectives.",
       steps: [
         {
           title: "Discovery & Consultation",
@@ -482,7 +487,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
     },
     workflow: {
       title: "Our Simple, Frictionless Social Media Marketing and Advertising Workflow",
-      text: "At Ink Pixel Studio, we follow a structured and collaborative branding workflow designed to make the logo design process straightforward and efficient. As a logo design services company, we combine creative thinking, market research and strategic planning to develop visual identities that reflect your business goals.",
+      text: "At Ink Pixel Studios, we follow a structured and collaborative branding workflow designed to make the logo design process straightforward and efficient. As a logo design services company, we combine creative thinking, market research and strategic planning to develop visual identities that reflect your business goals.",
       steps: [
         {
           title: "Your Project Idea",
@@ -535,24 +540,24 @@ export const serviceCopy: Record<string, ServiceCopy> = {
   },
   "brand-launch": {
     seo: {
-      title: "Brand Launch Services & Agency | Ink Pixel Studio",
+      title: "Brand Launch Services & Agency | Ink Pixel Studios",
       description:
-        "Planning a brand launch? Ink Pixel Studio is a brand launching agency helping businesses with launch strategy, creative assets, and brand implementation.",
+        "Planning a brand launch? Ink Pixel Studios is a brand launching agency helping businesses with launch strategy, creative assets, and brand implementation.",
     },
     hero: {
       title: "Brand Launch Services to Introduce Your Business to the Market",
       subheading: "Complete Brand Launch and Implementation Services",
       descriptionTitle: "Brand Launch Strategy and Planning",
-      text: "Planning a brand launch requires more than introducing a new logo or announcing your business. It takes a clear strategy, consistent visuals, and the right preparation to introduce your brand to the market. Being a brand launching agency, Ink Pixel Studio help businesses bring their identities to life through organized brand launch planning and implementation.",
+      text: "Planning a brand launch requires more than introducing a new logo or announcing your business. It takes a clear strategy, consistent visuals, and the right preparation to introduce your brand to the market. Being a brand launching agency, Ink Pixel Studios help businesses bring their identities to life through organized brand launch planning and implementation.",
     },
     intro: {
       title: "Work With a Brand Launching Agency That Understands Your Vision",
       text: [
-        "Ink Pixel Studio is a brand launching agency that specializes in brand implementation to help businesses get a new product to the market with their brand. Whether you need help with establishing your visual presence on multiple platforms or creating and editing the assets you'll need for your marketing campaign, we have you covered. Our brand implementation process ensures that your logo, messaging, website, social media and your promotional tools are all in line with your business objectives.",
+        "Ink Pixel Studios is a brand launching agency that specializes in brand implementation to help businesses get a new product to the market with their brand. Whether you need help with establishing your visual presence on multiple platforms or creating and editing the assets you'll need for your marketing campaign, we have you covered. Our brand implementation process ensures that your logo, messaging, website, social media and your promotional tools are all in line with your business objectives.",
       ],
     },
     whyChooseUs: {
-      title: "Why choose Ink Pixel Studio as Your Brand Launching Agency?",
+      title: "Why choose Ink Pixel Studios as Your Brand Launching Agency?",
       text: "We take an innovative, organized and customized approach on each brand launch. The things that make us so special is that we are not just about launch day; it's about keeping your brand consistent as you grow. Taking either a start-up or a rebranded business to market, our brand launch solutions ensure that your value is communicated, your brand is recognized and you lay a solid foundation for future success.",
       steps: [
         {
@@ -636,20 +641,20 @@ export const serviceCopy: Record<string, ServiceCopy> = {
         "Looking for a reliable website development company? We create responsive, user-friendly websites tailored to your business goals and customer needs.",
     },
     hero: {
-      title: "Ink Pixel Studio – A Website Development Company Building Digital Experiences",
+      title: "Ink Pixel Studios – A Website Development Company Building Digital Experiences",
       subheading: "Website Development Services Designed Around Your Business",
       descriptionTitle: "Custom Website Development",
-      text: "Ink Pixel Studio is a website development company focused on creating powerful, impactful and lasting digital experiences through smart technology, creative design and strategic thinking. Our focus is on helping businesses establish a strong online presence with websites that combine functionality, usability and modern design. Our approach supports business growth, improves user experiences and offers brands the foundation they need to scale and stand out in an increasingly competitive online world.",
+      text: "Ink Pixel Studios is a website development company focused on creating powerful, impactful and lasting digital experiences through smart technology, creative design and strategic thinking. Our focus is on helping businesses establish a strong online presence with websites that combine functionality, usability and modern design. Our approach supports business growth, improves user experiences and offers brands the foundation they need to scale and stand out in an increasingly competitive online world.",
     },
     intro: {
       title: "Responsive Website Development Company",
       text: [
-        "At Ink Pixel Studio, we create impactful digital experiences through improved web development solutions designed around your business objectives. As a website development company, we understand that every business has different requirements, which is why we develop websites that reflect your goals, serve your audience and support your day-to-day operations.",
+        "At Ink Pixel Studios, we create impactful digital experiences through improved web development solutions designed around your business objectives. As a website development company, we understand that every business has different requirements, which is why we develop websites that reflect your goals, serve your audience and support your day-to-day operations.",
       ],
     },
     whyChooseUs: {
-      title: "Why Choose Ink Pixel Studio as Your Website Development Company?",
-      text: "Choosing the right website development company means finding a team that understands your audience, business goals and technical requirements. At Ink Pixel Studio, we take the time to understand what your business needs before developing a solution. Rather than going with a one-size-fits-all approach, we focus on creating customized websites that address your specific requirements and provide room for future growth.",
+      title: "Why Choose Ink Pixel Studios as Your Website Development Company?",
+      text: "Choosing the right website development company means finding a team that understands your audience, business goals and technical requirements. At Ink Pixel Studios, we take the time to understand what your business needs before developing a solution. Rather than going with a one-size-fits-all approach, we focus on creating customized websites that address your specific requirements and provide room for future growth.",
       steps: [
         {
           title: "Discovery & Planning",
@@ -728,7 +733,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
   },
   "cms-development": {
     seo: {
-      title: "CMS Development Company | Ink Pixel Studio",
+      title: "CMS Development Company | Ink Pixel Studios",
       description:
         "Looking for a CMS development company? We build custom CMS websites with easy content management, flexible features, and scalable solutions.",
     },
@@ -736,16 +741,16 @@ export const serviceCopy: Record<string, ServiceCopy> = {
       title: "CMS Development Company Building Custom Content Management Solutions",
       subheading: "Custom CMS Development Services for Your Business",
       descriptionTitle: "WordPress CMS Development",
-      text: "Are you in search of a CMS development company that can make managing your website content easier? At Ink Pixel Studio, we build customized content management systems that give businesses greater control over their websites, pages, blogs, and media.",
+      text: "Are you in search of a CMS development company that can make managing your website content easier? At Ink Pixel Studios, we build customized content management systems that give businesses greater control over their websites, pages, blogs, and media.",
     },
     intro: {
       title: "CMS Solutions Designed Around Your Business Workflows",
       text: [
-        "Unlike generic CMS development solutions, Ink Pixel Studio offers customized services to make web management a breeze, providing businesses with more control over their digital content. Whether it's a custom WordPress site, or a flexible CMS website, we deliver solutions that allow easy updating of pages, publishing blogs, and handling media. Our custom CMS solutions are built around your workflows, using easy-to-use dashboards, responsive design, security and scalability.",
+        "Unlike generic CMS development solutions, Ink Pixel Studios offers customized services to make web management a breeze, providing businesses with more control over their digital content. Whether it's a custom WordPress site, or a flexible CMS website, we deliver solutions that allow easy updating of pages, publishing blogs, and handling media. Our custom CMS solutions are built around your workflows, using easy-to-use dashboards, responsive design, security and scalability.",
       ],
     },
     whyChooseUs: {
-      title: "Why Choose Ink Pixel Studio as Your CMS Development Company?",
+      title: "Why Choose Ink Pixel Studios as Your CMS Development Company?",
       text: "Our emphasis is on developing practical, efficient, business-appropriate content management systems. The difference with us is personalization; we aren't going to force your business into a structure that doesn't suit your content and your future needs.",
       steps: [
         {
@@ -801,7 +806,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
     },
     more: {
       title: "Broaden Your Businesses with Our Different Services",
-      text: "Learn about custom web development solutions that can enhance your website's visibility, user-friendliness, and ability to drive business growth. Ink Pixel Studio offers a blend of cutting-edge technology and a personalized touch, developing digital solutions with your objectives in mind.",
+      text: "Learn about custom web development solutions that can enhance your website's visibility, user-friendliness, and ability to drive business growth. Ink Pixel Studios offers a blend of cutting-edge technology and a personalized touch, developing digital solutions with your objectives in mind.",
       items: [
         {
           title: "Websites",
@@ -824,7 +829,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
   },
   "backend-api-development": {
     seo: {
-      title: "Backend Web Development Company | Ink Pixel Studio",
+      title: "Backend Web Development Company | Ink Pixel Studios",
       description:
         "Looking for a backend web development company? We create secure, scalable backend systems and API integrations for your business applications.",
     },
@@ -832,17 +837,17 @@ export const serviceCopy: Record<string, ServiceCopy> = {
       title: "Backend Web Development Company Building Reliable Digital Solutions",
       subheading: "Custom Backend Development Services for Your Business",
       descriptionTitle: "Server-Side Application Development",
-      text: "At Ink Pixel Studio, we aim to offer businesses modern, state-of-the-art technological solutions, because we are the backend web development company that ensures their businesses and business websites stay up-to-date. With our team of experts and your vision, let's create something that truly reflects your brand's identity!",
+      text: "At Ink Pixel Studios, we aim to offer businesses modern, state-of-the-art technological solutions, because we are the backend web development company that ensures their businesses and business websites stay up-to-date. With our team of experts and your vision, let's create something that truly reflects your brand's identity!",
     },
     intro: {
       title: "Backend and API Solutions for Different Business Needs",
       text: [
-        "At Ink Pixel Studio, we develop the technology that empowers the seamless digital experience with reliable backend development and API development services. Whether it's database management, server-side programming, secure authentication, or third-party integration, our innovative backend development solutions always ensure that your website or your mobile application runs smoothly and efficiently. As a backend web development company, we facilitate business processes and API integration solutions to ensure seamless communication between platforms, applications and external services.",
+        "At Ink Pixel Studios, we develop the technology that empowers the seamless digital experience with reliable backend development and API development services. Whether it's database management, server-side programming, secure authentication, or third-party integration, our innovative backend development solutions always ensure that your website or your mobile application runs smoothly and efficiently. As a backend web development company, we facilitate business processes and API integration solutions to ensure seamless communication between platforms, applications and external services.",
       ],
     },
     whyChooseUs: {
-      title: "Why Choose Ink Pixel Studio as Your Backend Web Development Company?",
-      text: "Our focus at Ink Pixel Studio is on developing secure, efficient and scalable systems to meet your technical needs. We take a personal approach to development and function, and cater to solutions that can grow with your business as it changes. From new application development to optimizing existing systems, we provide the strong technical base that enables sustained digital growth.",
+      title: "Why Choose Ink Pixel Studios as Your Backend Web Development Company?",
+      text: "Our focus at Ink Pixel Studios is on developing secure, efficient and scalable systems to meet your technical needs. We take a personal approach to development and function, and cater to solutions that can grow with your business as it changes. From new application development to optimizing existing systems, we provide the strong technical base that enables sustained digital growth.",
       steps: [
         {
           title: "Requirements Analysis",
@@ -897,7 +902,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
     },
     more: {
       title: "Broaden Your Businesses with Our Backend Development Services",
-      text: "Learn more about our custom backend development services that can enhance your website's visibility, user-friendliness, and ability to drive business growth. Ink Pixel Studio offers a blend of cutting-edge technology and a personalized touch, developing digital solutions with your objectives in mind.",
+      text: "Learn more about our custom backend development services that can enhance your website's visibility, user-friendliness, and ability to drive business growth. Ink Pixel Studios offers a blend of cutting-edge technology and a personalized touch, developing digital solutions with your objectives in mind.",
       items: [
         {
           title: "Websites",
@@ -920,7 +925,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
   },
   "ecommerce-development": {
     seo: {
-      title: "Ecommerce Website Development in Pakistan | Ink Pixel Studio",
+      title: "Ecommerce Website Development in Pakistan | Ink Pixel Studios",
       description:
         "Looking for ecommerce website development in Pakistan? We create eCommerce websites with responsive designs and smooth shopping experiences.",
     },
@@ -928,20 +933,20 @@ export const serviceCopy: Record<string, ServiceCopy> = {
       title: "Ecommerce Website Development in Pakistan for Growing Businesses",
       subheading: "Custom E-Commerce Development Services for Your Online Store",
       descriptionTitle: "Custom Online Store Development",
-      text: "At Ink Pixel Studio, we help businesses establish and expand their digital presence through customized eCommerce solutions. Our approach to ecommerce website development in Pakistan combines smart technology, creative design and strategic planning to create online stores that are functional, user-friendly and built around business needs.",
+      text: "At Ink Pixel Studios, we help businesses establish and expand their digital presence through customized eCommerce solutions. Our approach to ecommerce website development in Pakistan combines smart technology, creative design and strategic planning to create online stores that are functional, user-friendly and built around business needs.",
     },
     intro: {
       title: "E-Commerce Solutions for Different Business Models",
       text: [
-        "At Ink Pixel Studio, we help you make your products accessible to your online customers. We create customized online stores with interactive features that help businesses display their products, manage digital sales and provide convenient add-to-cart and checkout experiences. Our approach to ecommerce website development in Pakistan focuses on building platforms that combine attractive storefronts with the functionality needed to support everyday eCommerce operations.",
+        "At Ink Pixel Studios, we help you make your products accessible to your online customers. We create customized online stores with interactive features that help businesses display their products, manage digital sales and provide convenient add-to-cart and checkout experiences. Our approach to ecommerce website development in Pakistan focuses on building platforms that combine attractive storefronts with the functionality needed to support everyday eCommerce operations.",
         "Whether you need a customized online store or features for secure payment processing, product catalogs, shopping carts and inventory management, we have every solution according to your business needs. We look at how customers browse products, explore categories, review product details and complete purchases to create a smooth and straightforward shopping journey.",
         "We also focus on providing your online store with responsive layouts, intuitive navigation and consistent website performance across different devices. By combining practical functionality and thoughtful design, we create eCommerce platforms that make online shopping easier for customers while helping businesses improve their digital presence, support customer satisfaction and work toward long-term growth.",
       ],
     },
     whyChooseUs: {
-      title: "Why Choose Ink Pixel Studio for Ecommerce Website Development in Pakistan?",
+      title: "Why Choose Ink Pixel Studios for Ecommerce Website Development in Pakistan?",
       // Three paragraphs in the PDF; this section shows one, so they're joined behind "Read more".
-      text: "Creating an effective online store requires more than simply displaying products on a website. It involves understanding customer expectations, business objectives and the features needed to make online shopping convenient. At Ink Pixel Studio, we combine creative design with functional usability to develop eCommerce platforms that reflect your brand and support your business goals. Our approach to ecommerce website development in Pakistan is centered on customized solutions rather than generic storefronts. We take the time to understand your products, target audience and customer journey before planning the structure and functionality of your online store. From product presentation and category organization to shopping cart features and checkout processes, we consider the details that influence the overall shopping experience. We also focus on flexibility and scalability, allowing your online store to adapt as your product range, customer base and operational needs evolve. Whether you're launching a new online business or upgrading an existing eCommerce platform, we help you build a stronger digital presence with a solution designed to support your brand's ongoing development.",
+      text: "Creating an effective online store requires more than simply displaying products on a website. It involves understanding customer expectations, business objectives and the features needed to make online shopping convenient. At Ink Pixel Studios, we combine creative design with functional usability to develop eCommerce platforms that reflect your brand and support your business goals. Our approach to ecommerce website development in Pakistan is centered on customized solutions rather than generic storefronts. We take the time to understand your products, target audience and customer journey before planning the structure and functionality of your online store. From product presentation and category organization to shopping cart features and checkout processes, we consider the details that influence the overall shopping experience. We also focus on flexibility and scalability, allowing your online store to adapt as your product range, customer base and operational needs evolve. Whether you're launching a new online business or upgrading an existing eCommerce platform, we help you build a stronger digital presence with a solution designed to support your brand's ongoing development.",
       readMore: true,
       steps: [
         {
@@ -968,7 +973,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
     },
     workflow: {
       title: "Our Simple, Frictionless eCommerce Website Development Workflow",
-      text: "At Ink Pixel Studio, we follow a structured and collaborative development workflow to keep every project organized, efficient and aligned with your business objectives. Our approach to ecommerce website development in Pakistan combines lean and agile working practices with clear communication and continuous collaboration.",
+      text: "At Ink Pixel Studios, we follow a structured and collaborative development workflow to keep every project organized, efficient and aligned with your business objectives. Our approach to ecommerce website development in Pakistan combines lean and agile working practices with clear communication and continuous collaboration.",
       steps: [
         {
           title: "Project Discovery & Requirement Analysis",
@@ -1021,7 +1026,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
   },
   "frontend-development": {
     seo: {
-      title: "Frontend and Backend Web Development | Ink Pixel Studio",
+      title: "Frontend and Backend Web Development | Ink Pixel Studios",
       description:
         "Explore frontend and backend web development with us. Build responsive, user-friendly websites with modern interfaces and functionality.",
     },
@@ -1029,7 +1034,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
       title: "Frontend and Backend Web Development for Better Digital Experiences",
       subheading: "Frontend Development Services That Bring Your Ideas to Life",
       descriptionTitle: "Responsive Website Interfaces",
-      text: "At Ink Pixel Studio, we make your vision come alive with our exemplary frontend and backend development services. We develop your website using HTML, CSS, JavaScript and the latest and trending front-end frameworks to create responsive and easy-to-navigate websites, with exceptional website performance and compatibility across any device.",
+      text: "At Ink Pixel Studios, we make your vision come alive with our exemplary frontend and backend development services. We develop your website using HTML, CSS, JavaScript and the latest and trending front-end frameworks to create responsive and easy-to-navigate websites, with exceptional website performance and compatibility across any device.",
     },
     intro: {
       title: "Connecting Frontend and Backend Web Development",
@@ -1038,7 +1043,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
       ],
     },
     whyChooseUs: {
-      title: "Why Choose Ink Pixel Studio for Frontend and Backend Web Development?",
+      title: "Why Choose Ink Pixel Studios for Frontend and Backend Web Development?",
       text: "We prioritize user experience and ensure that our interfaces are not only aesthetically pleasing but also intuitive and easy to use. From creating new websites to enhancements to your existing application, we create smooth user experiences (UX) to ensure that your business gets a great impression online.",
       steps: [
         {
@@ -1067,7 +1072,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
     // website's here (project head, 2 Dec 2026).
     workflow: {
       title: "Our Comprehensive Frontend and Backend Development Workflow",
-      text: "At Ink Pixel Studio, we follow a structured and collaborative development workflow to keep every project organized, efficient, and aligned with your business objectives. Our frontend and backend development services combine lean and agile working practices with clear communication and continuous collaboration.",
+      text: "At Ink Pixel Studios, we follow a structured and collaborative development workflow to keep every project organized, efficient, and aligned with your business objectives. Our frontend and backend development services combine lean and agile working practices with clear communication and continuous collaboration.",
       steps: [
         {
           title: "Project Analysis",
@@ -1097,7 +1102,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
     },
     more: {
       title: "Broaden Your Businesses with Our Different Services",
-      text: "Learn about our custom frontend and backend web development services that can enhance your website's visibility, user-friendliness, and ability to drive business growth. Ink Pixel Studio offers a blend of cutting-edge technology and a personalized touch, developing digital solutions with your objectives in mind.",
+      text: "Learn about our custom frontend and backend web development services that can enhance your website's visibility, user-friendliness, and ability to drive business growth. Ink Pixel Studios offers a blend of cutting-edge technology and a personalized touch, developing digital solutions with your objectives in mind.",
       items: [
         {
           title: "Websites",
@@ -1175,7 +1180,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
   },
   "social-media-marketing": {
     seo: {
-      title: "Social Media Marketing Agency | Ink Pixel Studio",
+      title: "Social Media Marketing Agency | Ink Pixel Studios",
       description:
         "Looking for a social media marketing agency? We help businesses grow online through creative content and audience-focused social media management.",
     },
@@ -1183,16 +1188,16 @@ export const serviceCopy: Record<string, ServiceCopy> = {
       title: "Social Media Marketing Agency Helping Businesses Grow Online",
       subheading: "Social Media Marketing Services That Build Your Online Presence",
       descriptionTitle: "Social Media Strategy and Content Planning",
-      text: "At Ink Pixel Studio, we help our customers create a strong digital impact through creative ideas, strategies and thoughtful social media planning. As a contemporary social media marketing agency, we curate your social media in a way that reflects your brand's objectives and reaches your target audience.",
+      text: "At Ink Pixel Studios, we help our customers create a strong digital impact through creative ideas, strategies and thoughtful social media planning. As a contemporary social media marketing agency, we curate your social media in a way that reflects your brand's objectives and reaches your target audience.",
     },
     intro: {
-      title: "Build a Stronger Online Presence with Ink Pixel Studio",
+      title: "Build a Stronger Online Presence with Ink Pixel Studios",
       text: [
-        "Ink Pixel Studio is a social media marketing agency dedicated to helping businesses create meaningful connections online through innovative social media marketing solutions designed for businesses and their audience. Our social media solutions encompass social media strategy, content planning, social media management, engaging with the audience and paid promotions, all aimed at improving the visibility of your brand on platforms such as Facebook, Instagram, LinkedIn and others. We focus on consistent communications, engaging content and data-driven decisions to support sustainable growth in our social media management services.",
+        "Ink Pixel Studios is a social media marketing agency dedicated to helping businesses create meaningful connections online through innovative social media marketing solutions designed for businesses and their audience. Our social media solutions encompass social media strategy, content planning, social media management, engaging with the audience and paid promotions, all aimed at improving the visibility of your brand on platforms such as Facebook, Instagram, LinkedIn and others. We focus on consistent communications, engaging content and data-driven decisions to support sustainable growth in our social media management services.",
       ],
     },
     whyChooseUs: {
-      title: "Why Choose Ink Pixel Studio as Your Social Media Marketing Agency?",
+      title: "Why Choose Ink Pixel Studios as Your Social Media Marketing Agency?",
       text: "We utilize creative storytelling and strategic planning to ensure that your brand resonates with the appropriate audience. Our uniqueness as a social media marketing agency lies in our personalized strategies, attention to your brand identity and our emphasis on meaningful engagement, not more posts.",
       steps: [
         {
@@ -1248,7 +1253,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
     },
     more: {
       title: "Broaden Your Businesses with Our Digital Marketing Services",
-      text: "Ink Pixel Studio is a digital marketing agency that provides custom-made solutions to assist businesses in becoming more visible and attracting a more targeted audience while fostering long-term customer connections.",
+      text: "Ink Pixel Studios is a digital marketing agency that provides custom-made solutions to assist businesses in becoming more visible and attracting a more targeted audience while fostering long-term customer connections.",
       items: [
         {
           title: "Search Engine Optimization (SEO)",
@@ -1271,7 +1276,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
   },
   "paid-advertising": {
     seo: {
-      title: "Facebook Advertising Agency | Paid Ads - Ink Pixel Studio",
+      title: "Facebook Advertising Agency | Paid Ads - Ink Pixel Studios",
       description:
         "Looking for a Facebook advertising agency? We create targeted Facebook and Instagram ads to attract leads and support business growth.",
     },
@@ -1279,16 +1284,16 @@ export const serviceCopy: Record<string, ServiceCopy> = {
       title: "Facebook Advertising Agency Helping Businesses Reach the Right Audience",
       subheading: "Paid Advertising Services That Put Your Business in Front of Potential Customers",
       descriptionTitle: "Facebook Advertising Campaigns",
-      text: "Looking for a Facebook advertising agency that understands your business goals and knows how to reach your target audience? We at Ink Pixel Studio help businesses create and manage paid advertising campaigns that attract customers, build visibility and turn into leads, not just views!",
+      text: "Looking for a Facebook advertising agency that understands your business goals and knows how to reach your target audience? We at Ink Pixel Studios help businesses create and manage paid advertising campaigns that attract customers, build visibility and turn into leads, not just views!",
     },
     intro: {
       title: "Make Your Advertising Budget Work Toward Meaningful Business Goals",
       text: [
-        "As a Facebook advertising agency, Ink Pixel Studio offers strategic paid ads services that can help your business connect with the right people and yield relevant results. Whether you need Google Ads management or PPC advertising, Facebook and Instagram ads, we're able to develop targeted campaigns that will increase your brand visibility, attract quality leads, and help you convert them. Each of our paid digital marketing solutions is built around the concept of optimizing campaigns to better target your audience, craft compelling ads, perform keyword research, and save money.",
+        "As a Facebook advertising agency, Ink Pixel Studios offers strategic paid ads services that can help your business connect with the right people and yield relevant results. Whether you need Google Ads management or PPC advertising, Facebook and Instagram ads, we're able to develop targeted campaigns that will increase your brand visibility, attract quality leads, and help you convert them. Each of our paid digital marketing solutions is built around the concept of optimizing campaigns to better target your audience, craft compelling ads, perform keyword research, and save money.",
       ],
     },
     whyChooseUs: {
-      title: "Why Choose Ink Pixel Studio as Your Facebook Advertising Agency?",
+      title: "Why Choose Ink Pixel Studios as Your Facebook Advertising Agency?",
       text: "We use creativity and data-based decisions to match your business goals with advertising. Our unique approach is to customize a strategy, continually monitor the campaigns, and never chase clicks, just results. We create advertising campaigns for various markets and growth objectives, whether you're seeking to promote a product, generate leads, or expand your market.",
       steps: [
         {
@@ -1344,7 +1349,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
     },
     more: {
       title: "Broaden Your Businesses with Our Digital Marketing Services",
-      text: "Ink Pixel Studio is a digital marketing agency that provides custom-made solutions to assist businesses in becoming more visible and attracting a more targeted audience while fostering long-term customer connections.",
+      text: "Ink Pixel Studios is a digital marketing agency that provides custom-made solutions to assist businesses in becoming more visible and attracting a more targeted audience while fostering long-term customer connections.",
       items: [
         {
           title: "Search Engine Optimization (SEO)",
@@ -1367,7 +1372,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
   },
   "email-whatsapp-marketing": {
     seo: {
-      title: "Email Marketing Services in Pakistan | Ink Pixel Studio",
+      title: "Email Marketing Services in Pakistan | Ink Pixel Studios",
       description:
         "Looking for an email marketing agency? Explore email marketing services in Pakistan, including campaigns, newsletters, and WhatsApp marketing.",
     },
@@ -1375,16 +1380,16 @@ export const serviceCopy: Record<string, ServiceCopy> = {
       title: "Email Marketing Services in Pakistan for Business Growth",
       subheading: "Email and WhatsApp Marketing Services for Your Business",
       descriptionTitle: "Email Campaign Management",
-      text: "Are you in search of reliable email marketing services in Pakistan to connect with your audience and build stronger customer relationships? At Ink Pixel Studio, we help businesses communicate with their customers through targeted email campaigns and personalized WhatsApp marketing.",
+      text: "Are you in search of reliable email marketing services in Pakistan to connect with your audience and build stronger customer relationships? At Ink Pixel Studios, we help businesses communicate with their customers through targeted email campaigns and personalized WhatsApp marketing.",
     },
     intro: {
       title: "Email Marketing Agency Focused on Audience Engagement",
       text: [
-        "At Ink Pixel Studio, we can assist you in strengthening the relationship with your clientele by providing you with customized email marketing services. Whether you're sending out a newsletter, product announcement, personalized marketing message or a follow-up to your customers, we develop campaigns for you to keep your audience informed and engaged. We specialize in lead nurturing and customer retention by delivering focused, segmented and timely messages through our email campaign management and WhatsApp Business marketing solutions.",
+        "At Ink Pixel Studios, we can assist you in strengthening the relationship with your clientele by providing you with customized email marketing services. Whether you're sending out a newsletter, product announcement, personalized marketing message or a follow-up to your customers, we develop campaigns for you to keep your audience informed and engaged. We specialize in lead nurturing and customer retention by delivering focused, segmented and timely messages through our email campaign management and WhatsApp Business marketing solutions.",
       ],
     },
     whyChooseUs: {
-      title: "Why Choose Ink Pixel Studio for Email and WhatsApp Marketing?",
+      title: "Why Choose Ink Pixel Studios for Email and WhatsApp Marketing?",
       text: "Dynamic content and campaign strategies are used to make sure that messages are delivered to accomplish your business needs. Our uniqueness lies in our customization, audience awareness, and in-depth engagement, not in the generic messages we send. Our multichannel marketing strategies ensure that you can communicate consistently across all channels, building lasting customer loyalty, whether you're nurturing potential customers or reconnecting with existing ones.",
       steps: [
         {
@@ -1440,7 +1445,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
     },
     more: {
       title: "Broaden Your Businesses with Our Digital Marketing Services",
-      text: "Ink Pixel Studio is a digital marketing agency that provides custom-made solutions to assist businesses in becoming more visible and attracting a more targeted audience while fostering long-term customer connections.",
+      text: "Ink Pixel Studios is a digital marketing agency that provides custom-made solutions to assist businesses in becoming more visible and attracting a more targeted audience while fostering long-term customer connections.",
       items: [
         {
           title: "Search Engine Optimization (SEO)",
@@ -1463,7 +1468,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
   },
   seo: {
     seo: {
-      title: "Best SEO Company for Business Growth | Ink Pixel Studio",
+      title: "Best SEO Company for Business Growth | Ink Pixel Studios",
       description:
         "Looking for the best SEO company? We offer keyword research, on-page SEO, technical optimization, and strategies to improve your website's visibility.",
     },
@@ -1471,16 +1476,16 @@ export const serviceCopy: Record<string, ServiceCopy> = {
       title: "Best SEO Company to Help Your Business Grow Online",
       subheading: "SEO Services That Help Improve Your Website's Search Visibility",
       descriptionTitle: "Keyword Research and Search Intent Analysis",
-      text: "Looking for the best SEO company to get your website noticed by your potential customers? We at Ink Pixel Studio take a thoughtful, practical approach to search engine optimization that focuses entirely on your business objectives and goals. Be it finding the right keywords to incorporate in your website content or fixing a technical issue, we can work on any area to improve your business visibility.",
+      text: "Looking for the best SEO company to get your website noticed by your potential customers? We at Ink Pixel Studios take a thoughtful, practical approach to search engine optimization that focuses entirely on your business objectives and goals. Be it finding the right keywords to incorporate in your website content or fixing a technical issue, we can work on any area to improve your business visibility.",
     },
     intro: {
-      title: "Build a Stronger Online Presence with Ink Pixel Studio",
+      title: "Build a Stronger Online Presence with Ink Pixel Studios",
       text: [
-        'As the best SEO company, Ink Pixel Studio has the ability to assist businesses in enhancing their online presence and driving targeted traffic to their website with the help of a well-considered approach to Search Engine Optimization (SEO). This involves keyword research, on-page optimization, technical optimization, content optimization, and link building strategies that will help enhance the performance of your website in search. We work on optimizing your website structure, user experience and content relevance to ensure search engines "understand" your business.',
+        'As the best SEO company, Ink Pixel Studios has the ability to assist businesses in enhancing their online presence and driving targeted traffic to their website with the help of a well-considered approach to Search Engine Optimization (SEO). This involves keyword research, on-page optimization, technical optimization, content optimization, and link building strategies that will help enhance the performance of your website in search. We work on optimizing your website structure, user experience and content relevance to ensure search engines "understand" your business.',
       ],
     },
     whyChooseUs: {
-      title: "Why Choose Ink Pixel Studio as Your SEO Partner?",
+      title: "Why Choose Ink Pixel Studios as Your SEO Partner?",
       text: "We couple data-driven insights with SEO personalized to your industry, audience and business goals. We strive for sustainable, organic growth instead of quick fixes and unrealistic promises, and we have a personalized approach and open tracking of performance. Whether you're starting a new website or enhancing your current online presence, our SEO services are designed to help you gain search visibility, reach potential customers, and foster long-term digital success.",
       steps: [
         {
@@ -1536,7 +1541,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
     },
     more: {
       title: "Broaden Your Businesses with Our Digital Marketing Services",
-      text: "Ink Pixel Studio is a digital marketing agency that provides custom-made solutions to assist businesses in becoming more visible and attracting a more targeted audience while fostering long-term customer connections.",
+      text: "Ink Pixel Studios is a digital marketing agency that provides custom-made solutions to assist businesses in becoming more visible and attracting a more targeted audience while fostering long-term customer connections.",
       items: [
         {
           title: "Search Engine Optimization (SEO)",
@@ -1559,7 +1564,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
   },
   "content-marketing": {
     seo: {
-      title: "Content Marketing Agency & Services | Ink Pixel Studio",
+      title: "Content Marketing Agency & Services | Ink Pixel Studios",
       description:
         "Looking for a content marketing agency? We offer content marketing services, including blog writing, website copy, SEO articles, and social media content.",
     },
@@ -1567,16 +1572,16 @@ export const serviceCopy: Record<string, ServiceCopy> = {
       title: "Content Marketing Agency Helping Brands Connect with Their Audience",
       subheading: "Content Marketing Services That Give Your Brand a Stronger Voice",
       descriptionTitle: "Blog Writing and Article Creation",
-      text: "Are you looking for a content marketing agency that knows how to communicate with your audience? We at Ink Pixel Studio provide our customers with premium content marketing services that help brands build their identity and create meaningful connections with potential customers.",
+      text: "Are you looking for a content marketing agency that knows how to communicate with your audience? We at Ink Pixel Studios provide our customers with premium content marketing services that help brands build their identity and create meaningful connections with potential customers.",
     },
     intro: {
-      title: "Give Your Audience Something Worth Reading with Ink Pixel Studio",
+      title: "Give Your Audience Something Worth Reading with Ink Pixel Studios",
       text: [
-        "Ink Pixel Studio's content marketing services are crafted to inform, engage, and inspire, ensuring that businesses are reaching their audience through strategic content. Whether it's blog posts, website articles, social media posts, email newsletters, or SEO-optimized articles, we produce content that is valuable and that has your voice and aligns with your business objectives. The content marketing strategy emphasizes the needs of the audience, appropriate keywords, and regular content, as it helps build brand recognition and contributes to organic growth.",
+        "Ink Pixel Studios' content marketing services are crafted to inform, engage, and inspire, ensuring that businesses are reaching their audience through strategic content. Whether it's blog posts, website articles, social media posts, email newsletters, or SEO-optimized articles, we produce content that is valuable and that has your voice and aligns with your business objectives. The content marketing strategy emphasizes the needs of the audience, appropriate keywords, and regular content, as it helps build brand recognition and contributes to organic growth.",
       ],
     },
     whyChooseUs: {
-      title: "Why Choose Ink Pixel Studio as Your Content Marketing Agency?",
+      title: "Why Choose Ink Pixel Studios as Your Content Marketing Agency?",
       text: "We tell stories in a creative way and we plan accordingly based on research so you can be understood correctly. The difference that sets us apart is our personalized approach, attention to brand consistency, commitment to creating purposeful content, and not producing content just for the sake of filling a schedule. From creating brand awareness to developing a potential customer, we can help you get the right message to the right audience.",
       steps: [
         {
@@ -1634,7 +1639,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
     },
     more: {
       title: "Broaden Your Businesses with Our Content Marketing Services",
-      text: "Ink Pixel Studio is a digital marketing agency that provides custom-made solutions to assist businesses in becoming more visible and attracting a more targeted audience while fostering long-term customer connections.",
+      text: "Ink Pixel Studios is a digital marketing agency that provides custom-made solutions to assist businesses in becoming more visible and attracting a more targeted audience while fostering long-term customer connections.",
       items: [
         {
           title: "Search Engine Optimization (SEO)",
@@ -1657,7 +1662,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
   },
   "analytics-growth-strategy": {
     seo: {
-      title: "Growth Strategy & Business Growth Strategies | Ink Pixel Studio",
+      title: "Growth Strategy & Business Growth Strategies | Ink Pixel Studios",
       description:
         "Build a smarter growth strategy with data-driven business growth strategies, marketing analytics, performance tracking, and conversion optimization.",
     },
@@ -1665,16 +1670,16 @@ export const serviceCopy: Record<string, ServiceCopy> = {
       title: "Growth Strategy and Analytics Services for Business Growth",
       subheading: "Data-Driven Business Growth Strategies",
       descriptionTitle: "Business Performance Analysis",
-      text: "Are you in search of an agency that can provide you with a clear growth strategy for your business? At Ink Pixel Studio, we help businesses make informed decisions through data analysis, performance tracking, and practical marketing insights.",
+      text: "Are you in search of an agency that can provide you with a clear growth strategy for your business? At Ink Pixel Studios, we help businesses make informed decisions through data analysis, performance tracking, and practical marketing insights.",
     },
     intro: {
       title: "Growth Strategy Services Built Around Your Business Goals",
       text: [
-        "Ink Pixel Studio's data-driven analytics and growth strategy services assist businesses in making intelligent decisions and fostering sustainable growth. We monitor the traffic, customer engagement, campaign effectiveness and conversion patterns to uncover areas for improvement. We use digital marketing data and analytics to guide our strategies, helping you to optimize marketing campaigns, enhance customer engagement and make informed decisions about resource allocation.",
+        "Ink Pixel Studios' data-driven analytics and growth strategy services assist businesses in making intelligent decisions and fostering sustainable growth. We monitor the traffic, customer engagement, campaign effectiveness and conversion patterns to uncover areas for improvement. We use digital marketing data and analytics to guide our strategies, helping you to optimize marketing campaigns, enhance customer engagement and make informed decisions about resource allocation.",
       ],
     },
     whyChooseUs: {
-      title: "Why Choose Ink Pixel Studio for Your Growth Strategy?",
+      title: "Why Choose Ink Pixel Studios for Your Growth Strategy?",
       text: "We merge analytical thinking with practical solutions that assist you to achieve your business goals. What sets us apart is our customization, the fact that we focus on what matters most as far as performance indicators go, and the fact that we are not just giving you numbers, but actually help you to see them as measurable opportunities. From conversion optimization to marketing campaign optimization and from digital expansion, our data-driven growth solutions tell you what's working and what needs to be done next for sustained success.",
       steps: [
         {
@@ -1730,7 +1735,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
     },
     more: {
       title: "Broaden Your Businesses with Our Digital Marketing Services",
-      text: "Ink Pixel Studio is a digital marketing agency that provides custom-made solutions to assist businesses in becoming more visible and attracting a more targeted audience while fostering long-term customer connections.",
+      text: "Ink Pixel Studios is a digital marketing agency that provides custom-made solutions to assist businesses in becoming more visible and attracting a more targeted audience while fostering long-term customer connections.",
       items: [
         {
           title: "Search Engine Optimization (SEO)",
@@ -1752,14 +1757,26 @@ export const serviceCopy: Record<string, ServiceCopy> = {
     },
   },
   "custom-software-development": {
+    seo: {
+      title: "Custom Software Development Agency | Ink Pixel Studios",
+      description:
+        "Looking for a custom software development agency? We create tailored solutions, business applications, and automated systems around your needs.",
+    },
+    hero: {
+      title: "Custom Software Development Agency Building Solutions Around Your Business",
+      subheading: "Custom Software Development Services Designed for Your Business",
+      descriptionTitle: "Business Management Software Development",
+      text: "Are you in search of a custom software development agency that knows how business works? Well, if you are, search no more! We at Ink Pixel Studios build software around your business needs, daily processes, and long-term goals.",
+    },
     intro: {
-      title: "Custom Software Development",
+      title: "Let's Turn Your Business Idea into Custom Software",
       text: [
-        "Ink Pixel Studios specializes in delivering bespoke custom software solutions that enable businesses to streamline their operations, address unique challenges, and boost productivity. We specialize in custom software development, offering a range of solutions from business management tools and workflow automation to specialized applications, tailored to your specific needs. Focus is on functionality, security, scalability and seamless integration, ensuring that your software supports your business objectives.",
+        "As a bespoke custom software development agency, Ink Pixel Studios enables businesses to streamline their operations, address unique challenges, and boost productivity. We specialize in custom software development, offering a range of solutions from business management tools and workflow automation to specialized applications, tailored to your specific needs. Our focus is on functionality, security, scalability and seamless integration, ensuring that your software supports your business objectives.",
       ],
     },
     whyChooseUs: {
-      text: "We spend time getting to know your processes before we introduce technologies or features to you, so that the solution we provide meets your actual operational requirements. We are different because we work with you to develop your software in a personal way, with attention to detail, and with commitment to helping you achieve the goals you are looking for; we don't try to make your business fit into a system that doesn't fit. Our custom-made business software solutions enable you to work smartly and future-proof your business, whether you're automating repetitive tasks or building a new digital product.",
+      title: "Why Choose Ink Pixel Studios as Your Custom Software Development Agency?",
+      text: "We spend time getting to know your processes before we introduce technologies or features to you, so that the solution we provide meets your actual operational requirements. We are different because we work with you to develop your software in a personal way, with attention to detail, and with commitment to helping you achieve the goals you are looking for; we don't try to make your business fit into a system that doesn't fit.",
       steps: [
         {
           title: "Discovery & Requirement Analysis",
@@ -1780,6 +1797,35 @@ export const serviceCopy: Record<string, ServiceCopy> = {
         {
           title: "Deployment & Ongoing Support",
           text: "We deploy the approved software and guide and maintain the software as agreed to ensure continued performance.",
+        },
+      ],
+    },
+    workflow: {
+      title: "Our Simple, Frictionless Custom Software Development Process",
+      steps: [
+        {
+          title: "Understanding Your Business Requirements",
+          text: "Our first step is to understand how your business operates, what challenges you're facing, and what you want the software to accomplish. We discuss your existing processes, the people who will use the system, and the features you need. This helps us understand the problem before deciding how to solve it.",
+        },
+        {
+          title: "Planning the Software Structure and Features",
+          text: "Once we understand your requirements, we map out how the software should work. We plan its main features, user roles, data structure, and integrations. We also select suitable technologies based on your project's needs, making sure the solution has room to grow as your business changes.",
+        },
+        {
+          title: "Designing the User Experience",
+          text: "Before moving forward with the development process, we plan how people will interact with the software. Our team works on layouts, screens, navigation, and user flows to make the system straightforward to use.",
+        },
+        {
+          title: "Developing and Integrating the Software",
+          text: "Once the planning and design are done, we start building the software. We develop the required features, connect databases, and integrate relevant tools or existing systems. Whether it's a business management platform, an automated workflow, or a custom application, we keep the development aligned with your requirements.",
+        },
+        {
+          title: "Testing and Refining",
+          text: "Before the final launch, we test the software to check that its features work as expected. We review functionality, performance, security, and compatibility, then address any issues we find.",
+        },
+        {
+          title: "Launching and Providing Ongoing Support",
+          text: "Once everything has been reviewed and approved, we prepare the software for deployment. We help with the launch and provide guidance on using the system.",
         },
       ],
     },
@@ -1917,14 +1963,26 @@ export const serviceCopy: Record<string, ServiceCopy> = {
     },
   },
   "erp-crm-systems": {
+    seo: {
+      title: "ERP Services Company | CRM Software Development Services",
+      description:
+        "ERP services company for customized business systems. CRM software development services built to streamline operations and customer management.",
+    },
+    hero: {
+      title: "ERP Services Company Building Custom ERP and CRM Solutions",
+      subheading: "Customized ERP and CRM Systems for Better Business Management",
+      descriptionTitle: "Centralize Your Business Operations with ERP Solutions",
+      text: "Are you looking for an ERP services company that understands your business operations and customer management needs? At Ink Pixel Studios, we provide customized CRM software development services alongside customized ERP solutions designed to make everyday processes more organized and efficient.",
+    },
     intro: {
-      title: "ERP & CRM Systems Services",
+      title: "Easy-to-Use ERP & CRM Systems",
       text: [
-        "At Ink Pixel Studios, we can assist companies in streamlining their operations and fostering customer connections by developing ERP and CRM systems that are customized to their specific requirements. The ERP solutions provide us the centralization and organization of important business functions like inventory, finance, workflow management etc. and the CRM systems helps us to keep the customer information organized, track the leads and enhance the sales processes. We create bespoke ERP and CRM solutions to suit your business needs, to streamline processes and improve access to information.",
+        "At Ink Pixel Studios, we can assist companies in streamlining their operations and fostering customer connections through CRM software development services and ERP systems customized to their specific requirements. Our ERP solutions centralize and organize important business functions like inventory, finance and workflow management, and our CRM systems help keep customer information organized, track leads and enhance sales processes. We create bespoke ERP and CRM solutions to suit your business needs, to streamline processes and improve access to information.",
       ],
     },
     whyChooseUs: {
-      text: "We are about the practical functionality, seamless integration, and solutions based around your operational needs. We're different because we know your processes and won't recommend features that could be more complicated than they need to be. From simplifying internal processes to enhancing customer management, our scalable ERP and CRM solutions empower businesses to make informed decisions and foster sustainable growth.",
+      title: "Why Choose Ink Pixel Studios for ERP and CRM Development?",
+      text: "We are about practical functionality, seamless integration, and solutions based around your operational needs. We're different because we know your processes and won't recommend features that could be more complicated than they need to be. From simplifying internal processes to enhancing customer management, our scalable ERP and CRM solutions empower businesses to make informed decisions and foster sustainable growth.",
       steps: [
         {
           title: "Evaluation",
@@ -1932,11 +1990,11 @@ export const serviceCopy: Record<string, ServiceCopy> = {
         },
         {
           title: "System Planning",
-          text: "System Architecture, required modules, user roles and integration needs.",
+          text: "We plan the system architecture, required modules, user roles and integration needs.",
         },
         {
           title: "Custom Development",
-          text: "We customize ERP or CRM according to your business processes.",
+          text: "We customize the ERP or CRM system according to your business processes.",
         },
         {
           title: "Testing & Optimization",
@@ -1945,6 +2003,35 @@ export const serviceCopy: Record<string, ServiceCopy> = {
         {
           title: "Deployment & Support",
           text: "We deploy the solution, guide your team in the features of the solution, and offer agreed technical support as needed.",
+        },
+      ],
+    },
+    workflow: {
+      title: "Our Simple and Frictionless CRM Software Development Process",
+      steps: [
+        {
+          title: "Understanding Your Business Requirements",
+          text: "We start by learning how your business operates, how you manage customers, and where your current system needs improvement. This helps us identify the right ERP or CRM features for your goals.",
+        },
+        {
+          title: "Planning the System Structure and Features",
+          text: "We then outline the system architecture, essential modules, user roles, and required integrations. Whether you need inventory management, financial tracking, lead management, or sales automation, we plan a structure that fits your workflow.",
+        },
+        {
+          title: "Designing an Easy-to-Use Interface",
+          text: "We create a clear and practical interface that helps your team navigate the system, access important information, and complete daily tasks without unnecessary complexity.",
+        },
+        {
+          title: "Developing and Integrating Your ERP or CRM System",
+          text: "Our team develops the features your business needs and connects the system with relevant business tools and platforms. We focus on reliable functionality, smooth data flow, and the flexibility to support changing business needs.",
+        },
+        {
+          title: "Testing and Refining the System",
+          text: "Before launching, we test system functionality, data accuracy, integrations, user access, and performance. We identify issues, make necessary improvements, and ensure the solution works as expected.",
+        },
+        {
+          title: "Launching and Providing Ongoing Support",
+          text: "Finally, when everything is ready, we deploy your ERP or CRM system and help your team get familiar with its features. We also provide agreed technical support to help maintain system performance and address future requirements.",
         },
       ],
     },
@@ -2082,14 +2169,26 @@ export const serviceCopy: Record<string, ServiceCopy> = {
     },
   },
   "web-applications": {
+    seo: {
+      title: "Web Application Development Services | Ink Pixel Studios",
+      description:
+        "Looking for web application development services? Ink Pixel Studios builds custom web apps, interactive platforms, dashboards, and PWAs for businesses.",
+    },
+    hero: {
+      title: "Web Application Development Services for Modern Businesses",
+      subheading: "Custom Web Application Development Solutions",
+      descriptionTitle: "Business Web Applications",
+      text: "We are here to simplify your business processes, improve user experience, and bring your vision to life with our web application development services. Whether you are looking for a customer portal, interactive dashboard, or a progressive web app, we customize everything the way you want it. From the very first concept to launch and ongoing improvements, we focus on building practical, scalable applications that support the way your business operates.",
+    },
     intro: {
-      title: "Web Applications & PWAs Services",
+      title: "Responsive and Scalable Web Platforms",
       text: [
-        "Ink Pixel Studios creates scalable web app development and Progressive Web Apps (PWAs) to assist businesses in providing a seamless digital experience across devices. We build web apps, dashboards, interactive platforms, customer portals and business tools tailored to your business needs. Progressive Web App development involves building applications that perform as apps, including offline functionality where supported and install ability, with responsive applications working in Web browsers.",
+        "With its exemplary web application development process, Ink Pixel Studios helps businesses provide a seamless digital experience across devices. We build web apps, dashboards, interactive platforms, customer portals and business tools tailored to your business needs. Progressive Web App development involves building applications that perform like apps, including offline functionality where supported and installability, with responsive applications working in web browsers.",
       ],
     },
     whyChooseUs: {
-      text: "Our technical skill is blended with a user-centric approach to create solutions that are dependable, accessible, and scalable. Our unique selling point is our approach of customizing to the client's needs, performance and our commitment to actually solving problems, not adding unnecessary features. Our custom web applications can optimize internal operations or enhance customer access, boosting your business to meet the evolving demands of the digital age.",
+      title: "Why Choose Ink Pixel Studios for Web Application Development?",
+      text: "Our web application development services create solutions that are dependable, accessible, and scalable. Our unique selling point is our approach of customizing to the client's needs, performance and our commitment to actually solving problems, not adding unnecessary features. Our custom web applications can optimize internal operations or enhance customer access, boosting your business to meet the evolving demands of the digital age.",
       steps: [
         {
           title: "Discovery & Requirement Analysis",
@@ -2113,8 +2212,40 @@ export const serviceCopy: Record<string, ServiceCopy> = {
         },
       ],
     },
+    // The PDF's process was copied from Custom Software ("the software", "the system", "a
+    // business management platform"); its wording is changed to a web application's here
+    // (project head, 2 Dec 2026).
+    workflow: {
+      title: "Our Simple, Frictionless Web Application Development Process",
+      steps: [
+        {
+          title: "Understanding Your Business Requirements",
+          text: "Our first step is to understand your business operations, what challenges you're facing, and what you want your web application to accomplish. We discuss your existing processes, the people who will use the application, and the features you need. This helps us understand the problem before deciding how to solve it.",
+        },
+        {
+          title: "Planning the Application Structure",
+          text: "Once we understand your requirements, we map out the application's structure, user journeys, core features, and technical requirements. We also identify suitable technologies and plan how the different parts of the application will work together.",
+        },
+        {
+          title: "Designing the User Experience",
+          text: "Before moving forward with development, we plan how people will interact with the application. Our team works on layouts, screens, navigation, and user flows to make the application straightforward to use on every device.",
+        },
+        {
+          title: "Developing and Integrating the Application",
+          text: "Once the planning and design are done, we start building the web application. We develop the required features, connect databases, and integrate relevant tools or existing systems. Whether it's a customer portal, an interactive dashboard, or a progressive web app, we keep the development aligned with your requirements.",
+        },
+        {
+          title: "Testing and Refining",
+          text: "Before the final launch, we test the application to check that its features work as expected. We review functionality, performance, security, and browser compatibility, then address any issues we find.",
+        },
+        {
+          title: "Launching and Providing Ongoing Support",
+          text: "Once everything has been reviewed and approved, we prepare the application for deployment. We help with the launch and provide guidance on using the application.",
+        },
+      ],
+    },
     more: {
-      title: "Broaden Your Businesses with Our Different Applications Services",
+      title: "Explore Our Other Application Development Services",
       text: "Our technical skills, creative thinking and client-oriented approach enable us to provide the applications to address real business challenges.",
       items: [
         {
@@ -2137,13 +2268,25 @@ export const serviceCopy: Record<string, ServiceCopy> = {
     },
   },
   "cross-platform-apps": {
+    seo: {
+      title: "Cross Platform App Development Services | Ink Pixel Studios",
+      description:
+        "Custom cross platform app development for iOS and Android. We create user-friendly mobile apps with scalable features and reliable performance.",
+    },
+    hero: {
+      title: "Cross Platform App Development for iOS and Android",
+      subheading: "Custom Cross-Platform Mobile App Development Services",
+      descriptionTitle: "Build Apps for iOS and Android with a Shared Codebase",
+      text: "Are you looking for reliable cross platform app development services to bring your app idea to life on multiple devices? At Ink Pixel Studios, we build custom mobile applications that work across iOS and Android while maintaining a consistent experience for users on both platforms.",
+    },
     intro: {
-      title: "Cross-Platform App Development Services",
+      title: "Contemporary Cross-Platform App Development Services",
       text: [
-        "Ink Pixel Studios empowers businesses to connect with larger audiences by creating custom-made, cross-platform apps. We develop applications that support both iOS and Android devices, providing an identical functionality and user experience and eliminating the need to write and manage two separate codebases. Our tailored cross-platform mobile applications blend user-friendly design with robust performance and scalable architecture, all bolstered by the appropriate technologies and frameworks.",
+        "Ink Pixel Studios empowers businesses to connect with larger audiences by creating custom-made, cross-platform apps. We develop applications that support both iOS and Android devices, providing identical functionality and user experience and eliminating the need to write and manage two separate codebases. Our tailored cross-platform mobile applications blend user-friendly design with robust performance and scalable architecture, all bolstered by the appropriate technologies and frameworks.",
       ],
     },
     whyChooseUs: {
+      title: "Why Choose Ink Pixel Studios for Cross Platform App Development?",
       text: "All applications are aligned with business goals, target audience and technical requirements. Our unique approach to application development is based on personalized development, practical functionality and a desire to create applications that perform well whilst being developed efficiently. With our cross-platform app development solutions, you can create a flexible foundation for your digital product, ready for future growth, whether you're launching a new app or expanding an existing service to mobile users.",
       steps: [
         {
@@ -2156,7 +2299,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
         },
         {
           title: "App Development",
-          text: "We create your cross-platform mobile application in an appropriate framework and using reusable code if applicable.",
+          text: "We create your cross-platform mobile application in an appropriate framework and use reusable code where applicable.",
         },
         {
           title: "Testing & Optimization",
@@ -2165,6 +2308,35 @@ export const serviceCopy: Record<string, ServiceCopy> = {
         {
           title: "Deployment & Support",
           text: "We deploy your app and agree to maintenance & updates for continued performance.",
+        },
+      ],
+    },
+    workflow: {
+      title: "Our Simple and Frictionless Cross Platform App Development Process",
+      steps: [
+        {
+          title: "Understanding Your App Requirements",
+          text: "We start by discussing your app concept, business goals, target audience, and required features. This helps us understand what you want to build and how the application should work across different devices.",
+        },
+        {
+          title: "Choosing the Right Technology and Planning",
+          text: "After understanding your requirements, we select a suitable framework, such as Flutter or React Native. We also plan the app structure, core functionality, integrations, and development milestones.",
+        },
+        {
+          title: "Designing the User Experience",
+          text: "Our team then creates an intuitive interface with clear navigation and consistent design elements. We consider the differences between iOS and Android while maintaining a familiar experience across both platforms.",
+        },
+        {
+          title: "Developing the Cross-Platform Application",
+          text: "We build your application using a shared codebase wherever practical, developing its features and connecting the necessary backend services, APIs, and third-party integrations.",
+        },
+        {
+          title: "Testing Across Devices and Platforms",
+          text: "Before launch, we test the application on supported iOS and Android devices to check functionality, responsiveness, compatibility, security, and performance. Any identified issues are addressed before release.",
+        },
+        {
+          title: "Launching and Supporting Your App",
+          text: "After testing, we prepare and deploy the application to the relevant app stores. We can also provide ongoing maintenance, updates, and improvements as your app and user needs evolve.",
         },
       ],
     },
@@ -2192,18 +2364,30 @@ export const serviceCopy: Record<string, ServiceCopy> = {
     },
   },
   "app-ui-ux-design": {
+    seo: {
+      title: "UI UX App Design & UI UX Design Services | Ink Pixel Studios",
+      description:
+        "Explore UI UX app design and UI UX design services for mobile applications. Get intuitive interfaces, prototypes, and user-focused experiences.",
+    },
+    hero: {
+      title: "UI UX App Design Services for Better Mobile Experiences",
+      subheading: "User-Centered UI/UX Design Services for Mobile Applications",
+      descriptionTitle: "Intuitive App Interfaces That Simplify Navigation",
+      text: "In search of a thoughtful UI UX app design that makes your mobile application easier and more enjoyable to use? At Ink Pixel Studios, we provide customized UI UX design services that bring together clear navigation, engaging visuals, and user-focused functionality.",
+    },
     intro: {
-      title: "UI/UX Design for Apps Services",
+      title: "Creating Interactive UI UX Design for Apps Services",
       text: [
-        "We deliver personalized UI/UX design solutions for mobile applications at Ink Pixel Studios that provide intuitive and engaging mobile experiences. We integrate user interface (UI) design and user experience (UX) design to create applications that are both visually pleasing and easy to navigate and meet the expectations of the user. We design every aspect of your website, from wireframes to interactive prototypes, from interface design to navigation flows, all with usability in mind.",
+        "At Ink Pixel Studios, we deliver personalized UI/UX design solutions for mobile applications that provide intuitive and engaging mobile experiences. We integrate user interface (UI) design and user experience (UX) design to create applications that are both visually pleasing and easy to navigate and meet the expectations of the user. We design every aspect of your app, from wireframes to interactive prototypes, from interface design to navigation flows, all with usability in mind.",
       ],
     },
     whyChooseUs: {
-      text: "Using creative thinking and user-centered design, we make your app look good and intuitive to use. We are unique because we put the needs of the users first, observe their interactions with our websites and simplify the process of interacting with our site without making it more complicated. Our mobile app UI/UX design services streamline and enhance your mobile experience, ensuring consistency across all devices for engagement, accessibility, and business goals.",
+      title: "Why Choose Ink Pixel Studios for UI/UX App Design?",
+      text: "Using creative thinking and user-centered design, we make your app look good and intuitive to use. We are unique because we put the needs of the users first, observe how they interact with your app and simplify those interactions without making them more complicated. Our mobile app UI/UX design services streamline and enhance your mobile experience, ensuring consistency across all devices for engagement, accessibility, and business goals.",
       steps: [
         {
           title: "Discovery & User Research",
-          text: "We know your business objectives, your target users, their needs and what your application needs to achieve.",
+          text: "We learn your business objectives, your target users, their needs and what your application needs to achieve.",
         },
         {
           title: "Information Design",
@@ -2211,7 +2395,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
         },
         {
           title: "Wireframing & Prototyping",
-          text: "App wireframing and interactive prototyping are provided for visualizing layouts and essential interactions.",
+          text: "We provide app wireframing and interactive prototyping to visualize layouts and essential interactions.",
         },
         {
           title: "Visual Interface Design",
@@ -2219,7 +2403,36 @@ export const serviceCopy: Record<string, ServiceCopy> = {
         },
         {
           title: "Usability Testing & Refinement",
-          text: "Test the design, collect input, and make design improvements and interactivity changes prior to developer handoff.",
+          text: "We test the design, collect input, and make design improvements and interactivity changes prior to developer handoff.",
+        },
+      ],
+    },
+    workflow: {
+      title: "Our Simple and Frictionless UI/UX Design Process",
+      steps: [
+        {
+          title: "Understanding Your App's Target Users",
+          text: "We begin by learning about your existing application, business objectives, and intended audience. Through research and requirement discussions, we identify user expectations, common challenges, and the key actions your app needs to support.",
+        },
+        {
+          title: "Planning the User Journey and App Structure",
+          text: "We then organize the app's content, screens, and navigation into a logical structure. By mapping user journeys and defining how different features connect, we create a clear foundation for a smooth app experience.",
+        },
+        {
+          title: "Creating Wireframes and Layouts",
+          text: "We create wireframes that set out the placement of buttons, menus, content, and other interface elements. This allows us to review the app's structure and functionality before moving into detailed visual design.",
+        },
+        {
+          title: "Designing the Visual Interface",
+          text: "We bring the wireframes to life with suitable colors, typography, icons, spacing, and visual elements. Our focus is on creating an attractive and consistent interface that reflects your brand while keeping usability at the center.",
+        },
+        {
+          title: "Building Interactive Prototypes",
+          text: "We create clickable prototypes to demonstrate how users will interact with the app. Through usability reviews and feedback, we identify confusing elements, refine navigation, and improve the overall experience before development.",
+        },
+        {
+          title: "Finalizing Designs and Developer Handoff",
+          text: "Once the designs are approved, we organize the final screens, reusable components, and design specifications. We prepare the assets and documentation developers need to translate the approved UI/UX designs into a working application.",
         },
       ],
     },
@@ -2247,13 +2460,25 @@ export const serviceCopy: Record<string, ServiceCopy> = {
     },
   },
   "ios-app-development": {
+    seo: {
+      title: "Best iOS Development Company | Ink Pixel Studios",
+      description:
+        "Looking for the best iOS development company? Ink Pixel Studios builds custom iPhone and iPad apps with intuitive designs and reliable performance.",
+    },
+    hero: {
+      title: "Best iOS Development Company for Custom iPhone and iPad Apps",
+      subheading: "Custom iOS App Development Services",
+      descriptionTitle: "iPhone App Development",
+      text: "In search of the best iOS development company to turn your app idea into a functional digital product? We at Ink Pixel Studios help you create a custom iOS application designed around your business aims and objectives. Whether you're planning to launch a new product, improve an existing application, or bring a business idea to mobile, our team works with you from concept and design to development, testing, and launch.",
+    },
     intro: {
-      title: "iOS App Development Services",
+      title: "Reliable iOS App Development Services",
       text: [
-        "Ink Pixel Studios is a company that brings innovative iOS app development services to life, catering to each customer's unique objectives and requirements with a customized approach. We develop bespoke iPhone and iPad apps that integrate an easy-to-use interface, adaptable functionality, and a smooth user experience when operating on compatible Apple devices. Whether you're looking to develop a business application or a feature-rich mobile product, our custom iOS app development solutions are tailored to meet your business objectives and audience requirements.",
+        "As the best iOS development company, Ink Pixel Studios brings innovative iOS app development services to life, catering to each customer's unique objectives and requirements with a customized approach. We develop bespoke iPhone and iPad apps that integrate an easy-to-use interface, adaptable functionality, and a smooth user experience when operating on compatible Apple devices. Whether you're looking to develop a business application or a feature-rich mobile product, our custom iOS app development solutions are tailored to meet your business objectives and audience requirements.",
       ],
     },
     whyChooseUs: {
+      title: "Why Choose Ink Pixel Studios for iOS App Development?",
       text: "We focus on both technical and user-centered design to develop functional, interactive, and scalable applications. The key thing which makes us different from others is our customization approach, attention to detail and focusing on understanding your needs and picking features and technologies as per your needs. From a new app to growing digital services, we can help bring your ideas to life and develop a functional iOS application that's designed to help your business thrive.",
       steps: [
         {
@@ -2278,8 +2503,37 @@ export const serviceCopy: Record<string, ServiceCopy> = {
         },
       ],
     },
+    workflow: {
+      title: "Our Simple, Frictionless iOS Development Process",
+      steps: [
+        {
+          title: "Understanding Your App Idea and Requirements",
+          text: "We start by learning about your business, target audience, and the purpose of your iOS application. We discuss the features you have in mind, the problems your app should solve, and the experience you want to provide to users.",
+        },
+        {
+          title: "Planning the Features",
+          text: "Once we know the basics, we map out the app's functionality, user journeys, and technical architecture. We identify the right development approach and technologies to ensure the application aligns with your goals and can support future improvements.",
+        },
+        {
+          title: "Designing the iOS User Experience",
+          text: "Our team then creates clean, intuitive interfaces that feel natural on Apple devices. We focus on navigation, screen layouts, visual consistency, and interactions to make the application easy for users to understand and operate.",
+        },
+        {
+          title: "Developing Your iOS Application",
+          text: "With the design and structure in place, we begin creating the application. We develop its core features, connect necessary APIs and third-party services, and ensure the different components work together smoothly across supported iPhone and iPad devices.",
+        },
+        {
+          title: "Testing and Refining the Application",
+          text: "Before launch, we test the app for functionality, responsiveness, compatibility, and performance. We identify and resolve issues, review the user experience, and refine the application to prepare it for launch.",
+        },
+        {
+          title: "Launching and Supporting Your iOS App",
+          text: "Once everything is finalized, we prepare the application for submission and release through the Apple App Store, following the applicable requirements. After launch, we can also assist with updates, bug fixes, maintenance, and new features as your application evolves.",
+        },
+      ],
+    },
     more: {
-      title: "Broaden Your Businesses with Our Different Applications Services",
+      title: "Explore Our Other Application Development Services",
       text: "Our technical skills, creative thinking and client-oriented approach enable us to provide the applications to address real business challenges.",
       items: [
         {
@@ -2302,14 +2556,26 @@ export const serviceCopy: Record<string, ServiceCopy> = {
     },
   },
   "android-app-development": {
+    seo: {
+      title: "Android App Development Company | Ink Pixel Studios",
+      description:
+        "Looking for an Android app development company? We create custom Android apps with user-friendly designs, reliable features, and scalable solutions.",
+    },
+    hero: {
+      title: "Android App Development Company Building Custom Mobile Applications",
+      subheading: "Custom Android App Development Solutions for Your Business",
+      descriptionTitle: "Business Applications Designed Around Your Needs",
+      text: "Are you in search of an Android app development company that can turn your idea into a functional and engaging mobile application? At Ink Pixel Studios, we create custom Android apps designed around your business goals, objectives, target audience, and specific requirements.",
+    },
     intro: {
-      title: "Android App Development Services",
+      title: "Tailoring Android App Development for Your Business",
       text: [
         "Ink Pixel Studios offers cutting-edge Android application development solutions that are customized to your business objectives and target market. Our team creates personalized Android mobile apps that offer intuitive design, performance and functionality on compatible devices. Whether it's a business app, e-commerce platform, customer portal, or on-demand solution, our custom Android app development services ensure your concept becomes a captivating digital experience.",
       ],
     },
     whyChooseUs: {
-      text: "We work to grasp your needs and define your users' needs and then create applications that meet your business goals. The difference that makes us different is our personalized approach, our attention to detail and our dedication to making scalable solutions, not one size fits all designs. From building a first-time app to making improvements to an existing one, we can help you create an app that is easily accessible, able to function efficiently, and is scalable for future growth.",
+      title: "Why Choose Ink Pixel Studios as Your Android App Development Company?",
+      text: "We work to grasp your needs and define your users' needs and then create applications that meet your business goals. What makes us different is our personalized approach, our attention to detail and our dedication to making scalable solutions, not one size fits all designs. From building a first-time app to making improvements to an existing one, we can help you create an app that is easily accessible, able to function efficiently, and is scalable for future growth.",
       steps: [
         {
           title: "Discovery & Planning",
@@ -2317,11 +2583,11 @@ export const serviceCopy: Record<string, ServiceCopy> = {
         },
         {
           title: "UI/UX Design",
-          text: "We build intuitive interfaces of Android applications, which ensures ease of navigation and make users enjoy using it.",
+          text: "We build intuitive Android app interfaces that make navigation easy and the app enjoyable to use.",
         },
         {
           title: "App Development",
-          text: "Custom Android App that has the necessary features and functions.",
+          text: "We build your custom Android app with the necessary features and functions.",
         },
         {
           title: "Testing & Quality Assurance",
@@ -2329,7 +2595,36 @@ export const serviceCopy: Record<string, ServiceCopy> = {
         },
         {
           title: "Launch & Ongoing Support",
-          text: "We submit your app to the Google Play store and agree to offer maintenance, updates and technical support.",
+          text: "We submit your app to the Google Play Store and agree to offer maintenance, updates and technical support.",
+        },
+      ],
+    },
+    workflow: {
+      title: "Our Simple and Frictionless Android App Development Process",
+      steps: [
+        {
+          title: "Understanding Your App Idea and Requirements",
+          text: "We start by understanding your business objectives, target audience, app concept, and essential features. This step helps us define the project scope and understand what your Android application needs to accomplish.",
+        },
+        {
+          title: "Planning the App Structure and Technology",
+          text: "We map out the app's functionality, navigation, technical requirements, and integrations. Our team selects suitable Android technologies and creates a development roadmap based on your project's goals.",
+        },
+        {
+          title: "Designing the User Interface and Experience",
+          text: "We design intuitive screens, clear navigation, and user-friendly layouts that make the application easy to explore. Every design decision focuses on creating a consistent experience across supported Android devices.",
+        },
+        {
+          title: "Developing Your Android Application",
+          text: "Our team of expert developers builds the application and implements its planned features, backend connections, APIs, and third-party integrations. We focus on functionality, performance, and a structure that can accommodate future updates.",
+        },
+        {
+          title: "Testing App Performance",
+          text: "We then test the application across supported Android devices and screen sizes to check functionality, usability, compatibility, security, and performance. We address identified issues and refine the app before release.",
+        },
+        {
+          title: "Launching Your Application",
+          text: "Once testing is complete, we prepare your app for Google Play submission and deployment. After launching your application, we can also provide maintenance, updates, troubleshooting, and technical support as your application evolves.",
         },
       ],
     },
@@ -2357,13 +2652,25 @@ export const serviceCopy: Record<string, ServiceCopy> = {
     },
   },
   "app-maintenance": {
+    seo: {
+      title: "App Maintenance Services | Application Support & Scaling",
+      description:
+        "Keep your application secure with our app maintenance services, including bug fixes, regular updates, performance optimization, and ongoing support.",
+    },
+    hero: {
+      title: "App Maintenance Services to Keep Your Application Running Smoothly",
+      subheading: "Reliable Application Maintenance and Support Services",
+      descriptionTitle: "Regular App Updates and Bug Fixes",
+      text: "Are you looking for reliable app maintenance services to keep your mobile application secure, stable, and performing at its best? At Ink Pixel Studios, we help businesses maintain their applications through regular updates, bug fixes, performance optimization, and technical support.",
+    },
     intro: {
-      title: "App Maintenance & Scaling Services",
+      title: "Maintenance Tailored to Your Application",
       text: [
         "Businesses can rely on Ink Pixel Studios for their application growth, security, and stability with our customizable app maintenance and scaling solutions. You can expect continuous maintenance of your app for bugs, performance, security and enhancements by our team. Our app scaling solutions can handle growing users, data growth, and changing business requirements without impacting the user experience as your business expands.",
       ],
     },
     whyChooseUs: {
+      title: "Why Choose Ink Pixel Studios for App Maintenance Services?",
       text: "Our attention is given to proactive enhancements, assurance and solutions that work in line with your business vision. We have a personalized approach, a high level of detail and a commitment to solving potential problems before they impact your users, all of which sets us apart. From periodic updates to enhanced functionality, our application support and maintenance services ensure your application can meet evolving needs, optimize performance, and lay the groundwork for long-term digital success.",
       steps: [
         {
@@ -2380,11 +2687,40 @@ export const serviceCopy: Record<string, ServiceCopy> = {
         },
         {
           title: "Performance Optimization & Scaling",
-          text: "Improve application performance and implement app scalability for increasing users, traffic and data.",
+          text: "We improve application performance and implement app scalability for increasing users, traffic and data.",
         },
         {
           title: "Monitoring & Ongoing Support",
-          text: "All application performance is monitored, new problems are identified and solutions are developed as your business grows.",
+          text: "We monitor application performance, identify new problems and develop solutions as your business grows.",
+        },
+      ],
+    },
+    workflow: {
+      title: "Our Simple and Frictionless App Maintenance Process",
+      steps: [
+        {
+          title: "Reviewing Your Existing Application",
+          text: "We begin by reviewing your application's existing condition, technical setup, performance, and security. This step helps us understand how the app works and identify areas that require attention or improvement.",
+        },
+        {
+          title: "Identifying Issues",
+          text: "We carefully examine the application for any bugs, compatibility problems, outdated components, and security vulnerabilities that exist. Based on our findings, we prioritize the issues that need to be addressed first.",
+        },
+        {
+          title: "Fixing Bugs and Applying Updates",
+          text: "Our team then resolves identified issues, installs relevant software updates, applies security patches, and improves existing functionality. Our aim is to keep your application stable while minimizing disruption.",
+        },
+        {
+          title: "Improving Performance and Scalability",
+          text: "We optimize your application speed, responsiveness, resource usage, and backend performance. We also assess whether the infrastructure can support increasing users, traffic, and data as your business expands.",
+        },
+        {
+          title: "Monitoring App Health and Functionality",
+          text: "We keep monitoring the application's performance, check for recurring issues, and review important system functions. This helps us identify potential problems early and maintain a consistent user experience.",
+        },
+        {
+          title: "Providing Ongoing Support",
+          text: "We provide ongoing support for your application through maintenance updates, troubleshooting, compatibility improvements, and feature enhancements. As your business requirements change, we help your app adapt and remain reliable.",
         },
       ],
     },

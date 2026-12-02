@@ -30,7 +30,7 @@ export function ServicesShowcase() {
                 <br className="max-sm:hidden" /> for Creative Growth Solutions
               </>
             }
-            description="We believe that every business is different and has unique goals, challenges, and opportunities. That's why we at Ink Pixel Studio have customized solutions tailored to your specific needs. Whether its mobile app development and custom software solutions to artificial intelligence, cloud-based systems, blockchain architecture or digital marketing, if you are looking for a solution to your queries in Karachi, look no more because we are here to solve all your queries! 
+            description="We believe that every business is different and has unique goals, challenges, and opportunities. That's why we at Ink Pixel Studios have customized solutions tailored to your specific needs. Whether its mobile app development and custom software solutions to artificial intelligence, cloud-based systems, blockchain architecture or digital marketing, if you are looking for a solution to your queries in Karachi, look no more because we are here to solve all your queries! 
 "
           />  
         </Reveal>

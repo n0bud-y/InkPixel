@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/Button";
 import { aboutHero } from "@/content/about";
 import { AboutHeroVideo } from "./AboutHeroVideo";
 
-// "About Ink Pixel Studio": the heading, intro, and button on the left, and behind them a
+// "About Ink Pixel Studios": the heading, intro, and button on the left, and behind them a
 // looping video of a red drop forming the Ink Pixel drop (AboutHeroVideo). On desktop the
 // video fills the right ~65% and fades into the navy toward the text; its near-black background
 // blends into the navy (lighten), so only the drop shows. Phones and tablets: the video behind
