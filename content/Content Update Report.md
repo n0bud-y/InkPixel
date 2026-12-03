@@ -12,7 +12,8 @@
 - **15 meta titles** were updated from the SEO team's list.
 - Many PDFs had **sections copied from other pages**, plus spelling and grammar mistakes. We corrected these on the website where the fix was clear. Each mistake is listed for the content writer in **Content Mistakes.md**.
 - The company name is now **"Ink Pixel Studios"** in the text across the whole website.
-- **3 things need action** (section 6). **10 service pages** have no content yet (section 7).
+- **Home and About** were checked against their content PDFs (section 2). Their text was already on the site. We fixed six run-together words on About, and a few points on Home are still open.
+- **6 things need action** (section 6). **10 service pages** have no content yet (section 7).
 
 The code changes go live with the **next deployment**. The Home and About titles are managed in Contentful and are **already live**.
 
@@ -28,6 +29,8 @@ The code changes go live with the **next deployment**. The Home and About titles
 | Digital Marketing | Social Media Marketing, Paid Advertising, Email & WhatsApp, SEO, Content Marketing, Analytics & Growth Strategy | Obvious mistakes fixed, keywords kept |
 | Software | Custom Software Development, ERP & CRM Systems | Obvious mistakes fixed, keywords kept |
 | Applications | Web Applications & PWAs, iOS, Android, Cross-Platform, UI/UX Design for Apps, App Maintenance & Scaling | Obvious mistakes fixed, keywords kept |
+| Main pages | About | Text was already on the site; checked against the PDF on 3 Dec. Fixed six run-together words copied from the PDF ("reliableand", "engineeringand", "solutionsand", "recommendationsand", "challengesand", "improvementsand") and the cut-off ending "…requirements **evol**" → "evolve." |
+| Main pages | Home | Text was already on the site; checked against the PDF on 3 Dec. Matches, except the points in section 6 (items 4–6). |
 
 **What changed on each page:**
 - meta title and meta description
@@ -52,7 +55,7 @@ In several PDFs, a whole section was copied from a different service and didn't 
 | Front End Development | The process was written for an **online store** (shopping cart, checkout, product search) | Rewritten for websites |
 | Content Marketing | Four of the six process steps were from **Paid Advertising** (ad budgets, bidding, cost per lead) | Rewritten for content |
 | Web Applications & PWAs | The process was copied from **Custom Software** ("the software", "business management platform") | Rewritten for web applications |
-| Website Maintenance & Support | The process was **Backend's**, word for word, and the "other services" heading said "Backend Development Services" | Process rewritten for maintenance; the page keeps its own heading and steps. **This text is ours: please have the content writer review it.** |
+| Website Maintenance & Support | The process was **Backend's**, word for word, and the "other services" heading said "Backend Development Services" | Process rewritten for maintenance; the page keeps its own "other services" heading. **This process text is ours: please have the content writer review it.** The six "Why Choose" steps are the content writer's (sent 3 Dec). |
 | Social Media Branding | The "Why Choose" steps and the process were copied from **Logo Design** ("logo design process", "final logo") | Steps and process rewritten for social media branding |
 
 
@@ -109,6 +112,12 @@ The Logo Design PDF has its own meta title, which differs from the SEO team's li
 | | – Website Maintenance promises "runs smoothly 24/7" and "one of the best". Do we offer 24/7 support? | |
 | | – Paid Advertising targets only "Facebook advertising agency", though the service also covers Google Ads | |
 | | – Front End targets "frontend **and backend** web development", which overlaps the Backend page | |
+| 4 | **Home – mistakes on the page now** (from the Home PDF): "we&nbsp;&nbsp;are" (double space), "committed **to turn**" → "to turning", "one of the adept Digital Marketing **Agency**" → "Agencies", "Whether **its**" → "it's", and informal wording ("look no more… solve all your queries!"). We can fix these on request. | Manager |
+| 5 | **Home – not used from the PDF:** | Manager |
+| | – **Industries intro.** The site keeps the older line ("There are challenges, customers, rules and opportunities in each industry…"), not the PDF's "Every industry has its own challenges…" | |
+| | – **Service descriptions.** The PDF has a two-sentence description for each of the 35 services, but the home page's service list shows one-line short versions | |
+| | – **On-Demand industry.** It's in the PDF but was taken off the site earlier | |
+| 6 | **Home – testimonials.** The PDF has 6 quotes, but the site shows 4, one for each client card (IHR, Gulbaan, Drumond, Pak Armoring). Adding the other two needs the client each quote belongs to. | Manager |
 
 ---
 
@@ -132,4 +141,4 @@ The patterns that came up most, to avoid in future content:
 4. **The company name spelled differently** within the same PDF. Always use **"Ink Pixel Studios"**.
 5. **The same heading used on two pages**, or a page listing **itself** under "other services".
 6. **Small slips:** "improvise" for "improve", "Comapany", "FAQ's", "Businesses" for "Business" in "Broaden Your Business…".
-7. **Missing parts:** Web Applications had no FAQs, and Website Maintenance had no "Why Choose" steps.
+7. **Missing parts:** Web Applications had no FAQs, and Website Maintenance had no "Why Choose" steps. The content writer has since sent those steps, and they're on the page.

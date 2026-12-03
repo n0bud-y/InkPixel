@@ -1147,30 +1147,34 @@ export const serviceCopy: Record<string, ServiceCopy> = {
         "Our website maintenance services at Ink Pixel Studios ensure your website remains secure, reliable, and functioning smoothly, keeping your business online. Our experts take care of your website's normal software updates, bug fixes, security monitoring, performance optimization and troubleshooting to help ensure that it continues to meet your business requirements. Our website maintenance services are devoted to reducing disruptions, optimizing functionality and ensuring a smooth user experience.",
       ],
     },
-    // The PDF has no steps here; these are the page's own (content document, 23 Oct 2026).
     whyChooseUs: {
       title: "Why Choose Ink Pixel Studios for Website Maintenance Services?",
       text: "In order to offer your customers a functional website, it is necessary to keep your website maintained at all times. By availing our website maintenance services, we assure you that your website remains secure and runs smoothly 24/7. We keep your website updated and free from technical issues so that you don't have to manage everything yourself. Whether you are in search of regular maintenance for your website or you need occasional improvements, our website maintenance services are all you need to keep your website functional.",
+      // Six steps from the content writer (3 Dec 2026), small fixes.
       steps: [
         {
-          title: "Website Assessment",
-          text: "We check the condition, function, performance and maintenance needs of your website.",
+          title: "Proactive Website Monitoring",
+          text: "We continuously monitor your website to keep track of performance issues, broken links, errors, and other technical problems. This helps us detect potential concerns early and keep your website performing smoothly.",
         },
         {
-          title: "Maintenance Planning",
-          text: "We create a customized maintenance plan including updates, backup, security checks, and support priorities.",
+          title: "Regular Security Checks",
+          text: "We keep your website's CMS, plugins, themes, and other components up to date, and run regular security checks to reduce vulnerabilities and help protect your website and its data.",
         },
         {
-          title: "Updates & Improvements",
-          text: "We make website updates for reliability, fix bugs and technical issues.",
+          title: "Website Speed and Performance",
+          text: "We keep a check on loading times, responsiveness, and overall website performance. By finding slow pages, optimizing resources, and improving technical elements, we help create a smoother browsing experience for your users.",
         },
         {
-          title: "Testing & Monitoring",
-          text: "We test the website for its performance, security, responsiveness and important features to find potential issues.",
+          title: "Reliable Backups and Data Protection",
+          text: "We keep regular backups of your website to help protect important files, content, and data. If something goes wrong, these backups help with faster recovery and minimize potential disruption.",
         },
         {
-          title: "Ongoing Support",
-          text: "We provide technical support and maintenance agreed upon with you to help your website to keep running, safe and updated.",
+          title: "Technical Support",
+          text: "From functionality errors and display problems to plugin conflicts and broken features, we help resolve technical issues that affect your website. Our aim is to restore functionality and keep your website accessible.",
+        },
+        {
+          title: "Continuous Improvements",
+          text: "As your business evolves, your website needs to evolve with it. That is why we help implement necessary updates, improve existing features, and maintain compatibility. Our ongoing website maintenance services help keep your website secure and updated at all times.",
         },
       ],
     },

@@ -2,7 +2,7 @@
 
 **Website:** inkpixelstudios.com
 **Date:** 2 December 2026
-**Source:** the per-page content PDFs sent by the SEO team (26 PDFs)
+**Source:** the per-page content PDFs sent by the SEO team (28 PDFs)
 
 This note lists the mistakes found in the content PDFs, where each one is, and what was done about it on the website. Please use it to correct the PDFs, so the next round of content doesn't repeat them.
 
@@ -10,6 +10,8 @@ This note lists the mistakes found in the content PDFs, where each one is, and w
 
 | Page | Status on the website |
 |---|---|
+| Home | Checked: text already on the site; a few mistakes from the PDF are **live** (see below) |
+| About | Checked: text already on the site; six run-together words **fixed** |
 | Brand Identity / Logo Design | Updated, **obvious mistakes fixed** (intro and "Why choose" only; the rest already matched) |
 | Brand Guidelines / Brand Book | Updated, **obvious mistakes fixed** (3 Dec; first used word for word) |
 | Brand Launch & Implementation | Updated, **obvious mistakes fixed** (3 Dec; first used word for word) |
@@ -153,6 +155,39 @@ This PDF came later than the other branding pages (3 December). Most of it match
 | Why-choose steps 1 and 4 | "We **know** your business…"; "**This is where we take the feedback from you and make the chosen concept more refined in order to** make it fit your needs" – wordy | "We **learn about** your business…"; "We refine the chosen concept based on your feedback to fit your needs" | Live |
 | FAQs 1 and 3 | "What makes **you guys**…", "How do **you guys**…" – too informal | "What makes Ink Pixel Studios…", "How do you…" | Not used |
 | FAQ 4 | "a consistent **and a** reliable brand identity … Each element **provides a brand its trait or a characteristic**" | "a consistent, reliable brand identity … Each element gives the brand a distinct characteristic" | Not used |
+
+---
+
+## Home and About pages (checked against their PDFs)
+
+These two pages had already been updated before their PDFs reached us. On 3 December we checked them against the PDFs.
+
+### About
+
+| Section | Mistake in PDF | Changed on website to | Status |
+|---|---|---|---|
+| What Drives Us Forward (Mission, Vision, Values) | Words joined to "and": "practical, **reliableand** scalable", "strong **engineeringand** strategic", "dependable **solutionsand** lasting", "**recommendationsand** decisions", "**challengesand** delivering", "**improvementsand** new opportunities" (also in the hero: "smart **technologyand**", "**user-friendlyand**", "target **audienceand**") | Spaces added: "reliable and", "engineering and", and so on. The hero was already correct on the site. | Fixed |
+| Values (Partnership) | The text is cut off: "…as their businesses and digital requirements **evol**" | "…digital requirements **evolve.**" | Fixed |
+| Meta description | "Ink Pixel Studio a website design company in Karachi…" – old name and a missing comma | "Ink Pixel Studios, a website design company in Karachi…" (set in Contentful) | Live |
+| Values | The four values (Clarity, Craft, Ownership, Partnership) are written as one long paragraph | One line for each value | Live |
+| FAQ 4 | "What services do **you guys** offer?" – informal | "What services do you offer?" | Live |
+
+### Home
+
+| Section | Mistake in PDF | Suggested fix | Status |
+|---|---|---|---|
+| Hero | "we are committed **to turn** your ideas…" | "committed **to turning** your ideas…" | Live |
+| Hero | "Being one of the adept Digital Marketing **Agency** in Karachi" | "As one of the leading Digital Marketing **Agencies** in Karachi" | Live |
+| Hero | "impactful digital experiences that create unforgettable **experiences**" – "experiences" twice | "…that leave a lasting impression on your audience" | Live |
+| "Your Trusted…" intro | "Whether **its** mobile app development…" | "Whether **it's** mobile app development…" | Live |
+| "Your Trusted…" intro | "**look no more** because we are here to **solve all your queries!**" – informal, and "queries" is the wrong word | "…we have the right solution for you." | Live |
+| Services list | "We help you **in establishing**", "help you **in creating**", "help your brand **in creating**", "help you **in managing**", "help you **in turning**", "helps you **in expanding**", "help you **in keeping**" | Drop "in": "help you establish", "help you create", and so on | Not used (the home list shows short lines) |
+| Services list | "our customized eCommerce website development **agency**" – an agency isn't a service | "our customized eCommerce website development **services**" | Not used |
+| Services list | "inventory **softwares**" | "inventory **software**" | Not used |
+| Services list | "**frontend and** backend development" under **Backend & API** | "backend development" | Not used |
+| Services list | "email and **whatsapp** marketing solutions **,**" | "email and **WhatsApp** marketing solutions," | Not used |
+| Services list | "Our team of experts **create**" | "Our team of experts **creates**" | Not used |
+| Industries intro | "Being one of the renowned digital marketing agencies…" – the site still shows the older intro | "As one of the renowned digital marketing agencies…" | Not used |
 
 ---
 
@@ -457,7 +492,7 @@ This page was **at first left unchanged** because the PDF has the problems liste
 | SEO, hero, intro, "Why choose" heading and text | Taken from the PDF | Fixed |
 | Hero | "…keeps crashing **because of** extra load! … a solution to this **query**!" → "…keeps crashing **under** extra load! … a solution to this **problem**!" | Fixed |
 | Intro | "Our website maintenance **Services**" → "…website maintenance **services**" | Fixed |
-| "Why choose" steps | The PDF has none, so the page keeps its existing five steps (Website Assessment, Maintenance Planning, Updates & Improvements, Testing & Monitoring, Ongoing Support) | Fixed |
+| "Why choose" steps | The PDF has none. On 3 December the content writer sent six steps (Proactive Website Monitoring, Regular Security Checks, Website Speed and Performance, Reliable Backups and Data Protection, Technical Support, Continuous Improvements), and they are now on the page. Small fixes: "helps us **in detecting**" → "helps us **detect**"; "We keep **check of**" → "We keep **a check on**"; "help **in** faster recovery" → "help **with** faster recovery"; "**Be it** functionality errors **or** display problems **to** plugin conflicts" → "**From** functionality errors **and** display problems **to** plugin conflicts"; "your website needs to be updated accordingly as well" → "your website needs to evolve with it" | Fixed |
 | Process | The PDF's process is Backend's. We kept its six-step shape and rewrote each step for maintenance: **Understanding Your Website, Planning, Updates & Bug Fixes, Security & Backups, Testing & Fixing Issues, Ongoing Support**, under the heading "Our Systematic Website **Maintenance** Workflow". **Please review this text: it was written by us, not the content writer.** | Fixed |
 | "Broaden…" heading and text | The PDF's version is about **backend** services, so the page keeps "Broaden Your Businesses with Our Different Services" and its existing text | Fixed |
 | "runs smoothly **24/7**" and "**one of the best**" | Kept as written. Please confirm both (see point 5 below). | Live |
@@ -473,4 +508,4 @@ The problems in the PDF:
    - "runs smoothly **24/7**" – do we actually offer 24/7 support?
    - "**one of the best** website maintenance services" – can we back that up?
 
-**Still needed in the PDF:** 5 "Why choose" steps, a website-maintenance process to replace ours (or approval of ours), and a corrected "Broaden…" heading and text.
+**Still needed in the PDF:** a website-maintenance process to replace ours (or approval of ours), and a corrected "Broaden…" heading and text. The "Why choose" steps were sent separately on 3 December and are now on the page.
