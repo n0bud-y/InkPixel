@@ -22,7 +22,7 @@ The code changes go live with the **next deployment**. The Home and About titles
 
 | Area | Pages | How the PDF text was used |
 |---|---|---|
-| Branding | Brand Guidelines / Brand Book, Brand Launch & Implementation, Stationery Design, Website & Digital Branding, Social Media Branding | **Word for word**, as requested at the time. Their mistakes are still on the website (see Content Mistakes.md). |
+| Branding | Brand Guidelines / Brand Book, Brand Launch & Implementation, Stationery Design, Website & Digital Branding, Social Media Branding | First used **word for word**. On 3 Dec the same PDFs were sent again and their obvious mistakes were fixed, keywords kept. |
 | Branding | Brand Identity / Logo Design (PDF received 3 Dec) | Obvious mistakes fixed. Only the intro and "Why Choose" were new; the rest already matched. |
 | Development | Web Development, CMS Development, Backend & API, E-commerce, Front End, Website Maintenance & Support | Obvious mistakes fixed, keywords kept |
 | Digital Marketing | Social Media Marketing, Paid Advertising, Email & WhatsApp, SEO, Content Marketing, Analytics & Growth Strategy | Obvious mistakes fixed, keywords kept |
@@ -53,8 +53,8 @@ In several PDFs, a whole section was copied from a different service and didn't 
 | Content Marketing | Four of the six process steps were from **Paid Advertising** (ad budgets, bidding, cost per lead) | Rewritten for content |
 | Web Applications & PWAs | The process was copied from **Custom Software** ("the software", "business management platform") | Rewritten for web applications |
 | Website Maintenance & Support | The process was **Backend's**, word for word, and the "other services" heading said "Backend Development Services" | Process rewritten for maintenance; the page keeps its own heading and steps. **This text is ours: please have the content writer review it.** |
+| Social Media Branding | The "Why Choose" steps and the process were copied from **Logo Design** ("logo design process", "final logo") | Steps and process rewritten for social media branding |
 
-One more page has this problem but was **left as written**, because its text was used word for word: on **Social Media Branding**, the process and steps still talk about "logo design".
 
 ### Wording errors fixed
 
@@ -79,7 +79,7 @@ These are the kinds of mistakes we corrected (the full list is in Content Mistak
 |---|---|
 | Company name in page text | **"Ink Pixel Studios"** everywhere: all service pages, Home (including the main headline), About, the FAQ and the testimonials |
 | Company name in meta titles | **"InkPixel Studios"** (one word "InkPixel"), as most of the SEO list has it |
-| Branding pages | First batch used word for word. All later batches had obvious mistakes fixed. |
+| Branding pages | First batch used word for word; on 3 Dec its mistakes were fixed too, so every page now follows the same rule (obvious mistakes fixed, keywords kept). |
 | FAQs | Not added yet (section 6) |
 | Pages without a meta title in the SEO list | They keep the meta title from their content PDF |
 

@@ -10,7 +10,9 @@
 //
 // Brand Guidelines, Brand Launch, Stationery, Website & Digital Branding, and Social Media
 // Branding: SEO, hero, intro, "Why choose us", and process are from the per-page content PDFs
-// (2 Dec 2026), used verbatim at the project head's request (their FAQs are not used yet).
+// (2 Dec 2026), first used verbatim; on 3 Dec 2026 their obvious mistakes were fixed and Social
+// Media Branding's steps and process (copied from Logo Design) rewritten (project head). FAQs not
+// used yet.
 // Web Development, CMS Development, Backend & API, E-Commerce, and Front End Development: the
 // same sections from their PDFs (2 Dec 2026), with obvious typos fixed (e.g. "improvised" →
 // "improved") at the project head's request; FAQs not used. Website Maintenance: the PDF's SEO,
@@ -161,17 +163,17 @@ export const serviceCopy: Record<string, ServiceCopy> = {
       title: "Custom Stationery Design Services for Your Business",
       subheading: "Professional Stationery Design for a Consistent Brand Identity",
       descriptionTitle: "Business Card Design",
-      text: "Want to make your every business interaction more memorable with thoughtful stationery design that reflects your brand's identity. We at Ink Pixel Studios create custom stationery design solutions that bring consistency to your everyday business materials, from business cards and letterheads to envelopes, folders, email signatures, and branded templates.",
+      text: "Want to make every business interaction more memorable with thoughtful stationery design that reflects your brand's identity? We at Ink Pixel Studios create custom stationery design solutions that bring consistency to your everyday business materials, from business cards and letterheads to envelopes, folders, email signatures, and branded templates.",
     },
     intro: {
       title: "Custom Stationery Design That Reflects Your Brand",
       text: [
-        "At Ink Pixel Studios, we will help you get the custom stationery design that can make a lasting impression and make it appear as if your business logo is on it. Whether you're looking for business cards, letterheads, envelopes, custom folders, or even branded company stationery, our custom stationery design services will ensure that all of your elements are in harmony with your business image. We meet the needs of creativity, consistency, and functionality to generate stationery with credibility and professionalism.",
+        "At Ink Pixel Studios, we will help you get the custom stationery design that can make a lasting impression and carry your brand on every item. Whether you're looking for business cards, letterheads, envelopes, custom folders, or even branded company stationery, our custom stationery design services will ensure that all of your elements are in harmony with your business image. We meet the needs of creativity, consistency, and functionality to generate stationery with credibility and professionalism.",
       ],
     },
     whyChooseUs: {
       title: "Why Choose Ink Pixel Studios for Stationery Design?",
-      text: "Each design is customized to your brand, audience, and business goals. The difference is our sensitivity and dedication to uniformity of visuals throughout all your branded products. From establishing a brand-new business to refreshing the identity of your current company, our team can help you create stationery that's a real branding touch for increased recognition and trust in your clients.",
+      text: "Each design is customized to your brand, audience, and business goals. The difference is our sensitivity and dedication to uniformity of visuals throughout all your branded products. From establishing a brand-new business to refreshing the identity of your current company, our team can help you create stationery that's a real branding touch for increased recognition and trust with your clients.",
       steps: [
         {
           title: "Discovery & Strategy",
@@ -267,7 +269,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
     },
     whyChooseUs: {
       title: "Why Choose Ink Pixel Studios as Your Digital Branding Company?",
-      text: "With our creative design, you get a unique and engaging online identity that your customers will recognize your business by. We are different because we are highly personalized, we ensure a visual consistency and because we aim to create digital experiences that convey your brand's values, not just chasing design trends. We help you make a splash, establish and reinforce brand identity and foster meaningful relationships with your audience, whether you are building a new site or refreshing your digital presence.",
+      text: "With our creative design, you get a unique and engaging online identity that your customers will recognize your business by. We are different because we are highly personalized, we ensure visual consistency and because we aim to create digital experiences that convey your brand's values, not just chasing design trends. We help you make a splash, establish and reinforce brand identity and foster meaningful relationships with your audience, whether you are building a new site or refreshing your digital presence.",
       steps: [
         {
           title: "Discovery & Consultation",
@@ -275,10 +277,10 @@ export const serviceCopy: Record<string, ServiceCopy> = {
         },
         {
           title: "Research & Brand Strategy",
-          text: "Analyze your industry and competitors and set your digital branding direction.",
+          text: "We analyze your industry and competitors and set your digital branding direction.",
         },
         {
-          title: "Visual concept development",
+          title: "Visual Concept Development",
           text: "We create website branding elements such as color palette, typography, graphics, and digital assets that align with your brand.",
         },
         {
@@ -353,17 +355,17 @@ export const serviceCopy: Record<string, ServiceCopy> = {
       title: "Brand Guidelines Design for a Consistent Brand Identity",
       subheading: "Custom Brand Guidelines Design Services",
       descriptionTitle: "Logo Usage and Placement Guidelines",
-      text: "Want to build a brand identity with thoughtful brand guideline designs that keeps every element of your business consistent? We at Ink Pixel Studios create practical brand guidelines that explains very simply how to use your logo, typography, imagery and other elements across different platforms.",
+      text: "Want to build a brand identity with thoughtful brand guideline designs that keep every element of your business consistent? We at Ink Pixel Studios create practical brand guidelines that clearly explain how to use your logo, typography, imagery and other elements across different platforms.",
     },
     intro: {
       title: "Create a Brand Guidelines Template That Fits Your Business",
       text: [
-        "Businesses need to be consistent and recognizable and at Ink Pixel Studios, we can help you with brand guidelines designs and a brand book that will guide you to that. Brand style guides outline usage of your logo, font, color scheme, photography and graphics in your marketing and digital communications. We develop bespoke branding guidelines, aligning your brand with your values and maintaining brand consistency at all customer interactions.",
+        "Businesses need to be consistent and recognizable, and at Ink Pixel Studios, we can help you with brand guidelines design and a brand book that will guide you there. Brand style guides outline usage of your logo, font, color scheme, photography and graphics in your marketing and digital communications. We develop bespoke branding guidelines, aligning your brand with your values and maintaining brand consistency at all customer interactions.",
       ],
     },
     whyChooseUs: {
       title: "Why Choose Ink Pixel Studios for Brand Guidelines Design?",
-      text: "We translate your brand vision into a long-term brand recognizable visual framework that's easy to follow. Our difference is working with you on individual basis, paying attention to detail and designing guidelines that are esthetically pleasing and functional.",
+      text: "We translate your brand vision into a long-term, recognizable visual framework that's easy to follow. Our difference is working with you on an individual basis, paying attention to detail and designing guidelines that are aesthetically pleasing and functional.",
       steps: [
         {
           title: "Brand Discovery",
@@ -388,7 +390,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
       ],
     },
     workflow: {
-      title: "Our Simple Frictionless Brand Guideline Design Process",
+      title: "Our Simple, Frictionless Brand Guideline Design Process",
       steps: [
         {
           title: "Understanding Your Brand",
@@ -396,7 +398,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
         },
         {
           title: "Reviewing Your Existing Brand Identity",
-          text: "We review your current logo, colors, typography, imagery, and other visual elements. This helps us identify what is already working, where improvements are needed.",
+          text: "We review your current logo, colors, typography, imagery, and other visual elements. This helps us identify what is already working and where improvements are needed.",
         },
         {
           title: "Defining Your Visual Brand Standards",
@@ -408,7 +410,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
         },
         {
           title: "Reviewing and Refining the Guidelines",
-          text: "Lastly, we share the draft with you for feedback and review. Based on your input, we make the necessary adjustments to ensure the guidelines accurately represent your brand and provide practical direction for everyday use.",
+          text: "We share the draft with you for feedback and review. Based on your input, we make the necessary adjustments to ensure the guidelines accurately represent your brand and provide practical direction for everyday use.",
         },
         {
           title: "Finalizing and Delivering Your Brand Book",
@@ -450,7 +452,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
       subheading:
         "Social Media Branding That Connects Your Business with the Right Audience",
       descriptionTitle: "Building a Consistent Brand Identity Across Social Platforms",
-      text: "At Ink Pixel Studios we help businesses in building a strong and recognizable online presence through creative and impactful social media branding, strategic planning and effective social media marketing and advertising. We work by combining smart technology, engaging content and thoughtful design, we create digital experiences that help the brands to connect with their target audiences, strengthen their identity and support long-term business growth. Our focus is on making your brand stand out in a competitive digital landscape while creating meaningful connections across social platforms.",
+      text: "At Ink Pixel Studios, we help businesses build a strong and recognizable online presence through creative and impactful social media branding, strategic planning and effective social media marketing and advertising. By combining smart technology, engaging content and thoughtful design, we create digital experiences that help brands connect with their target audiences, strengthen their identity and support long-term business growth. Our focus is on making your brand stand out in a competitive digital landscape while creating meaningful connections across social platforms.",
       readMore: true,
     },
     intro: {
@@ -458,38 +460,40 @@ export const serviceCopy: Record<string, ServiceCopy> = {
       text: [
         "At Ink Pixel Studios, we provide strategic social media branding services that help businesses establish a recognizable and consistent online presence. Our approach merges creative design and effective social media marketing and advertising strategies to make sure that your brand communicates a clear and unique identity across different platforms.",
         "We create customized visuals that reflect your brand's personality, values and communication style. These include customized post templates, profile graphics, story designs, cover images and platform-specific visuals that maintain consistency throughout your social media channels. Every design is developed to make your content visually appealing while helping audiences recognize and connect with your brand.",
-        "Our social media brand identity services are different for platforms such as Facebook, Instagram, LinkedIn and other relevant social networks. Whether you are building a new brand or want to refresh your existing online presence, we help you in creating cohesive social media visuals that support your marketing goals, strengthen brand recognition and provide a consistent experience for your audience.",
+        "Our social media brand identity services are tailored to platforms such as Facebook, Instagram, LinkedIn and other relevant social networks. Whether you are building a new brand or want to refresh your existing online presence, we help you create cohesive social media visuals that support your marketing goals, strengthen brand recognition and provide a consistent experience for your audience.",
       ],
     },
     whyChooseUs: {
       title: "Why Choose Ink Pixel Studios for Social Media Marketing and Advertising?",
-      text: "At Ink Pixel Studios, we believe effective social media identity is what reflects the entire personality of a brand. It's about building a strong and recognizable brand identity that communicates your business message, strengthens brand recognition and creates a consistent experience across digital and print platforms. As a social media marketing and advertising company, we combine creative thinking, strategic research and attention to detail to develop designs that reflect your brand's personality and business objectives.",
+      text: "At Ink Pixel Studios, we believe effective social media identity is what reflects the entire personality of a brand. It's about building a strong and recognizable brand identity that communicates your business message, strengthens brand recognition and creates a consistent experience across all your social platforms. As a social media marketing and advertising company, we combine creative thinking, strategic research and attention to detail to develop designs that reflect your brand's personality and business objectives.",
       steps: [
+        // The PDF's steps (and the process below) were copied from the Logo Design page; they are
+        // rewritten for social media branding here (project head, 3 Dec 2026).
         {
           title: "Discovery & Consultation",
-          text: "We get to know your business, audience, objectives and brand vision.",
+          text: "We get to know your business, audience, objectives and the social media platforms you use.",
         },
         {
           title: "Research & Strategy",
-          text: "We conduct research on your industry, competition and market trends to establish your brand's visual direction.",
+          text: "We research your industry, competitors and audience on social media to establish your brand's visual direction across platforms.",
         },
         {
           title: "Concept Development",
-          text: "We develop initial brand identity, focusing on color schemes, symbols and design styles that are appropriate to your brand.",
+          text: "We develop initial social media visuals, such as profile graphics, cover images, and post and story templates, in color schemes and design styles that suit your brand.",
         },
         {
           title: "Refinement & Feedback",
-          text: "This is where we take the feedback from you and make the chosen concept more refined in order to make it fit your needs.",
+          text: "We refine the chosen concepts based on your feedback so they fit your needs and each platform.",
         },
         {
           title: "Finalization & Delivery",
-          text: "You agreed upon your finalized brand identity elements that can be used across your website, social media, marketing materials, etc.",
+          text: "We deliver your finalized social media branding assets in platform-ready formats, ready to use across Facebook, Instagram, LinkedIn and your other channels.",
         },
       ],
     },
     workflow: {
       title: "Our Simple, Frictionless Social Media Marketing and Advertising Workflow",
-      text: "At Ink Pixel Studios, we follow a structured and collaborative branding workflow designed to make the logo design process straightforward and efficient. As a logo design services company, we combine creative thinking, market research and strategic planning to develop visual identities that reflect your business goals.",
+      text: "At Ink Pixel Studios, we follow a structured and collaborative branding workflow designed to make the social media branding process straightforward and efficient. As a social media marketing and advertising company, we combine creative thinking, market research and strategic planning to develop social media identities that reflect your business goals.",
       steps: [
         {
           title: "Your Project Idea",
@@ -505,15 +509,15 @@ export const serviceCopy: Record<string, ServiceCopy> = {
         },
         {
           title: "Refinement & Finalization",
-          text: "After presenting the initial concepts, we gather your feedback and refine the selected design. We make adjustments to the visual elements, proportions, typography and color combinations to ensure the final logo meets your expectations.",
+          text: "After presenting the initial concepts, we gather your feedback and refine the selected design. We make adjustments to the visual elements, proportions, typography and color combinations to ensure the final designs meet your expectations.",
         },
         {
           title: "Quality Review & Brand Consistency",
-          text: "Before delivery, we review the finalized version to ensure visual clarity, consistency and usability across different applications. We consider how the design appears on websites, social media profiles, business stationery, marketing materials and other brand touchpoints.",
+          text: "Before delivery, we review the finalized designs to ensure visual clarity, consistency and usability across different applications. We consider how the design appears on websites, social media profiles, business stationery, marketing materials and other brand touchpoints.",
         },
         {
           title: "Launch & Ongoing Brand Support",
-          text: "Once approved, we deliver your finalized version and agreed-upon brand identity assets in formats suitable for their intended applications. We can also assist with implementing your new visual identity across relevant platforms and marketing materials.",
+          text: "Once approved, we deliver your finalized designs and agreed-upon brand identity assets in formats suitable for their intended applications. We can also assist with implementing your new visual identity across relevant platforms and marketing materials.",
         },
       ],
     },
@@ -550,7 +554,7 @@ export const serviceCopy: Record<string, ServiceCopy> = {
       title: "Brand Launch Services to Introduce Your Business to the Market",
       subheading: "Complete Brand Launch and Implementation Services",
       descriptionTitle: "Brand Launch Strategy and Planning",
-      text: "Planning a brand launch requires more than introducing a new logo or announcing your business. It takes a clear strategy, consistent visuals, and the right preparation to introduce your brand to the market. Being a brand launching agency, Ink Pixel Studios help businesses bring their identities to life through organized brand launch planning and implementation.",
+      text: "Planning a brand launch requires more than introducing a new logo or announcing your business. It takes a clear strategy, consistent visuals, and the right preparation to introduce your brand to the market. As a brand launching agency, Ink Pixel Studios helps businesses bring their identities to life through organized brand launch planning and implementation.",
     },
     intro: {
       title: "Work With a Brand Launching Agency That Understands Your Vision",
@@ -559,12 +563,12 @@ export const serviceCopy: Record<string, ServiceCopy> = {
       ],
     },
     whyChooseUs: {
-      title: "Why choose Ink Pixel Studios as Your Brand Launching Agency?",
-      text: "We take an innovative, organized and customized approach on each brand launch. The things that make us so special is that we are not just about launch day; it's about keeping your brand consistent as you grow. Taking either a start-up or a rebranded business to market, our brand launch solutions ensure that your value is communicated, your brand is recognized and you lay a solid foundation for future success.",
+      title: "Why Choose Ink Pixel Studios as Your Brand Launching Agency?",
+      text: "We take an innovative, organized and customized approach to each brand launch. What makes us special is that we are not just about launch day; it's about keeping your brand consistent as you grow. Taking either a start-up or a rebranded business to market, our brand launch solutions ensure that your value is communicated, your brand is recognized and you lay a solid foundation for future success.",
       steps: [
         {
-          title: "Design & Consultation",
-          text: "We get to know what you are looking to achieve, where you are targeting your audience, what you want to achieve upon launch, and how you want your brand positioned.",
+          title: "Discovery & Consultation",
+          text: "We get to know your goals for the launch, the audience you are targeting, and how you want your brand positioned.",
         },
         {
           title: "Strategy Development",
@@ -576,11 +580,11 @@ export const serviceCopy: Record<string, ServiceCopy> = {
         },
         {
           title: "Brand Implementation",
-          text: "We are consistent with your approved identity, across the agreed digital and marketing touch points.",
+          text: "We apply your approved identity consistently across the agreed digital and marketing touchpoints.",
         },
         {
           title: "Review & Optimization",
-          text: "Brand Consistency review, feedback and opportunities to enhance your brand's market presence.",
+          text: "We review brand consistency, gather feedback and find opportunities to enhance your brand's market presence.",
         },
       ],
     },

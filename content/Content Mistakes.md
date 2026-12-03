@@ -11,11 +11,11 @@ This note lists the mistakes found in the content PDFs, where each one is, and w
 | Page | Status on the website |
 |---|---|
 | Brand Identity / Logo Design | Updated, **obvious mistakes fixed** (intro and "Why choose" only; the rest already matched) |
-| Brand Guidelines / Brand Book | Updated, **text used exactly as written** (mistakes still live) |
-| Brand Launch & Implementation | Updated, **text used exactly as written** (mistakes still live) |
-| Stationery Design | Updated, **text used exactly as written** (mistakes still live) |
-| Website & Digital Branding | Updated, **text used exactly as written** (mistakes still live) |
-| Social Media Branding | Updated, **text used exactly as written** (mistakes still live) |
+| Brand Guidelines / Brand Book | Updated, **obvious mistakes fixed** (3 Dec; first used word for word) |
+| Brand Launch & Implementation | Updated, **obvious mistakes fixed** (3 Dec; first used word for word) |
+| Stationery Design | Updated, **obvious mistakes fixed** (3 Dec; first used word for word) |
+| Website & Digital Branding | Updated, **obvious mistakes fixed** (3 Dec; first used word for word) |
+| Social Media Branding | Updated, **mistakes fixed and copied wording corrected** (3 Dec; first used word for word) |
 | Web Development | Updated, **obvious mistakes fixed** |
 | CMS Development | Updated, **obvious mistakes fixed** |
 | Backend & API Development | Updated, **obvious mistakes fixed** |
@@ -72,42 +72,42 @@ This note lists the mistakes found in the content PDFs, where each one is, and w
 
 ---
 
-## Branding pages (text used exactly as written)
+## Branding pages (first used word for word, mistakes fixed on 3 December)
 
-At the time, we were asked to use these PDFs **word for word**, so the mistakes below are **live on the website**. Please send corrected text.
+These PDFs were first used **word for word**, as requested at the time. On 3 December the same PDFs were sent again, and their mistakes are now **fixed on the website** as shown. Please correct the PDFs to match.
 
 ### Brand Guidelines / Brand Book
 
 | Section | Mistake | Suggested fix | Status |
 |---|---|---|---|
-| Hero | "brand guideline designs that **keeps** every element…" | "…that **keep** every element…" | Live |
-| Hero | "practical brand guidelines that **explains very simply** how to use…" | "…that **clearly explain** how to use…" | Live |
-| Why choose us | "working with you on individual basis" | "working with you on **an** individual basis" | Live |
-| Process, step 2 | "identify what is already working, where improvements are needed." | "…what is already working **and** where improvements are needed." | Live |
-| Process, step 5 (of 6) | Starts with "**Lastly**, we share the draft…", but there is a step 6 after it | Remove "Lastly" | Live |
-| Process heading | "Our Simple Frictionless Brand Guideline Design Process" | "Our Simple, Frictionless…" (comma) | Live |
+| Hero | "brand guideline designs that **keeps** every element…" | "…that **keep** every element…" | Fixed |
+| Hero | "practical brand guidelines that **explains very simply** how to use…" | "…that **clearly explain** how to use…" | Fixed |
+| Why choose us | "working with you on individual basis" | "working with you on **an** individual basis" | Fixed |
+| Process, step 2 | "identify what is already working, where improvements are needed." | "…what is already working **and** where improvements are needed." | Fixed |
+| Process, step 5 (of 6) | Starts with "**Lastly**, we share the draft…", but there is a step 6 after it | Remove "Lastly" | Fixed |
+| Process heading | "Our Simple Frictionless Brand Guideline Design Process" | "Our Simple, Frictionless…" (comma) | Fixed |
 | FAQ 1 | "A **Brand** guidelines design includes…" | "**Brand** guidelines design includes…" (no "A", lower-case) | Not used |
 
 ### Brand Launch & Implementation
 
 | Section | Mistake | Suggested fix | Status |
 |---|---|---|---|
-| Hero | "Ink Pixel Studio **help** businesses" | "Ink Pixel Studio **helps** businesses" | Live |
-| Why choose us heading | "Why **choose**…" (lower-case c; other pages say "Choose") | "Why **Choose**…" | Live |
-| Why choose us | "approach **on** each brand launch" | "approach **to** each brand launch" | Live |
-| Why choose us | "The things that make us so special **is** that…" | "What makes us special is that…" | Live |
-| Step 1 | Titled "**Design** & Consultation", but it describes discovery and consultation, not design | "**Discovery** & Consultation" | Live |
-| Step 1 | "what you are looking to achieve … what you want to achieve upon launch" – says the same thing twice | Keep one of them | Live |
-| Step 4 | "**We are consistent with** your approved identity, across the agreed … touch points." – unclear | "We **apply** your approved identity **consistently** across the agreed digital and marketing touchpoints." | Live |
-| Step 5 | "Brand Consistency review, feedback and opportunities…" – not a sentence | "We review brand consistency, gather feedback and find opportunities to…" | Live |
+| Hero | "Ink Pixel Studio **help** businesses" | "Ink Pixel Studio **helps** businesses" | Fixed |
+| Why choose us heading | "Why **choose**…" (lower-case c; other pages say "Choose") | "Why **Choose**…" | Fixed |
+| Why choose us | "approach **on** each brand launch" | "approach **to** each brand launch" | Fixed |
+| Why choose us | "The things that make us so special **is** that…" | "What makes us special is that…" | Fixed |
+| Step 1 | Titled "**Design** & Consultation", but it describes discovery and consultation, not design | "**Discovery** & Consultation" | Fixed |
+| Step 1 | "what you are looking to achieve … what you want to achieve upon launch" – says the same thing twice | Keep one of them | Fixed |
+| Step 4 | "**We are consistent with** your approved identity, across the agreed … touch points." – unclear | "We **apply** your approved identity **consistently** across the agreed digital and marketing touchpoints." | Fixed |
+| Step 5 | "Brand Consistency review, feedback and opportunities…" – not a sentence | "We review brand consistency, gather feedback and find opportunities to…" | Fixed |
 
 ### Stationery Design
 
 | Section | Mistake | Suggested fix | Status |
 |---|---|---|---|
-| Hero | "Want to make **your every** business interaction more memorable … identity**.**" – a question ending in a full stop | "Want to make **every** business interaction more memorable … identity**?**" | Live |
-| Intro | "make a lasting impression and **make it appear as if your business logo is on it**" – unclear meaning | Rewrite, e.g. "…and carries your brand on every item" | Live |
-| Why choose us | "trust **in** your clients" | "trust **with** your clients" | Live |
+| Hero | "Want to make **your every** business interaction more memorable … identity**.**" – a question ending in a full stop | "Want to make **every** business interaction more memorable … identity**?**" | Fixed |
+| Intro | "make a lasting impression and **make it appear as if your business logo is on it**" – unclear meaning | Rewrite, e.g. "…and carries your brand on every item" | Fixed |
+| Why choose us | "trust **in** your clients" | "trust **with** your clients" | Fixed |
 | FAQ 4 | Question: "Will I receive **print-ready** files?" The answer only talks about **digital** versions and never answers the question | "Yes. Once you approve the designs, we provide print-ready files, plus digital versions for email signatures and electronic documents where needed." | Not used |
 | FAQ 4 | "once you **approved** the designs" | "once you **approve** the designs" | Not used |
 
@@ -115,22 +115,22 @@ At the time, we were asked to use these PDFs **word for word**, so the mistakes 
 
 | Section | Mistake | Suggested fix | Status |
 |---|---|---|---|
-| Step 2 | "**Analyze** your industry and competitors…" – missing "We" | "**We analyze** your industry and competitors…" | Live |
+| Step 2 | "**Analyze** your industry and competitors…" – missing "We" | "**We analyze** your industry and competitors…" | Fixed |
 | FAQ 2 | "Digital branding services **included**…" | "…services **include**…" | Not used |
 
 ### Social Media Branding
 
-The biggest problem here is that parts of this page were **copied from the Logo Design page** and still talk about logos.
+The biggest problem here was that parts of this page were **copied from the Logo Design page** and talked about logos. The steps and the process are now rewritten for social media branding.
 
 | Section | Mistake | Suggested fix | Status |
 |---|---|---|---|
-| Process intro | "designed to make the **logo design process** straightforward … As a **logo design services company**…" | "…make the **social media branding** process straightforward … As a **social media marketing and advertising company**…" | Live |
-| Process, step 4 | "ensure the **final logo** meets your expectations" | "ensure the **final designs** meet your expectations" | Live |
-| Why-choose steps | All five steps are the **Logo Design page's steps**, e.g. "Concept Development: We develop initial **brand identity**, focusing on color schemes, **symbols**…" | Write steps about social media (profile graphics, post templates, platforms) | Live |
-| Why-choose step 5 | "**You agreed upon your** finalized brand identity elements that can be used…" – garbled | "We deliver your agreed, finalized brand elements for use across…" | Live |
-| Why choose us | "consistent experience across digital and **print** platforms" – print doesn't fit a social media page | "…across **all your social** platforms" | Live |
-| Hero | "We work by combining smart technology … design, we create digital experiences…" – two sentences joined with a comma | "By combining smart technology … design, we create digital experiences…" | Live |
-| Intro, paragraph 3 | "Our social media brand identity services **are different for** platforms such as Facebook…" – unclear | "…are **tailored to** platforms such as Facebook…" | Live |
+| Process intro | "designed to make the **logo design process** straightforward … As a **logo design services company**…" | "…make the **social media branding** process straightforward … As a **social media marketing and advertising company**…" | Fixed |
+| Process, step 4 | "ensure the **final logo** meets your expectations" | "ensure the **final designs** meet your expectations" | Fixed |
+| Why-choose steps | All five steps are the **Logo Design page's steps**, e.g. "Concept Development: We develop initial **brand identity**, focusing on color schemes, **symbols**…" | Write steps about social media (profile graphics, post templates, platforms) | Fixed |
+| Why-choose step 5 | "**You agreed upon your** finalized brand identity elements that can be used…" – garbled | "We deliver your agreed, finalized brand elements for use across…" | Fixed |
+| Why choose us | "consistent experience across digital and **print** platforms" – print doesn't fit a social media page | "…across **all your social** platforms" | Fixed |
+| Hero | "We work by combining smart technology … design, we create digital experiences…" – two sentences joined with a comma | "By combining smart technology … design, we create digital experiences…" | Fixed |
+| Intro, paragraph 3 | "Our social media brand identity services **are different for** platforms such as Facebook…" – unclear | "…are **tailored to** platforms such as Facebook…" | Fixed |
 | FAQ 1 | "From **content content** planning…" – word repeated | "From content planning…" | Not used |
 | FAQ 4 | "regular content **,** brand communication" – extra space before the comma | "regular content, brand communication" | Not used |
 
