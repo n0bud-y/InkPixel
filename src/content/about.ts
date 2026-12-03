@@ -40,7 +40,7 @@ import wajiHussain from "@/assets/images/about/team/waji-hussain.webp";
 import wali from "@/assets/images/about/team/wali.webp";
 
 export const aboutHero = {
-  title: "About InkPixel Studios A Creative Website Design Company in Karachi",
+  title: "InkPixel Studios A Creative Website Design Company in Karachi",
   paragraphs: [
     "At Ink Pixel Studios, our goal is to combine creativity and technology in such a way that we give rise to powerful digital experiences that not only help businesses grow but also to stand out in a world filled with competition.",
     "As a website design company, we aim to create innovative designs, build smart technology and incorporate strategic thinking to develop digital solutions that reflect each business's identity and objectives.",
@@ -83,7 +83,7 @@ export type AboutStat = {
 // project head (9 Oct 2026). "500+ Professionals" was removed in the site review (20 Nov 2026,
 // project head): it contradicted the studio's size and the other figures.
 export const whoWeAre = {
-  title: "Our Website Design in Karachi: Turning Ideas into Digital Experiences",
+  title: "Our Website Design in Karachi Company Turning Ideas into Digital Experiences",
   paragraphs: [
     "Ink Pixel Studios is a software and digital solutions company in Pakistan that merges creativity, technical expertise and business strategy to help businesses establish and strengthen their digital presence. As a website design company, we focus on creating meaningful digital experiences that combine attractive visuals, practical functionality and user-friendly designs.",
     "Our expertise extends across website design in Karachi, web and mobile application development, custom software solutions, branding and digital marketing. We approach every project with a clear understanding of the client's requirements, ensuring that the final solution reflects their brand identity and business goals.",
