@@ -162,21 +162,21 @@ export const drivesUs = {
     {
       question: "Our Mission",
       answer: [
-        "Our mission is to transform our clients' ideas into practical, reliableand scalable digital products. We bring thoughtful design, strong engineeringand strategic marketing together to create solutions that address real business challenges.",
+        "Our mission is to transform our clients' ideas into practical, reliable and scalable digital products. We bring thoughtful design, strong engineering and strategic marketing together to create solutions that address real business challenges.",
       ],
       icon: missionIcon,
     },
     {
       question: "Our Vision",
       answer: [
-        "Our vision is to become a trusted technology partner for businesses in Pakistan and around the world. We strive to build a reputation through honest guidance, innovative thinking, dependable solutionsand lasting client relationships.",
+        "Our vision is to become a trusted technology partner for businesses in Pakistan and around the world. We strive to build a reputation through honest guidance, innovative thinking, dependable solutions and lasting client relationships.",
       ],
       icon: visionIcon,
     },
     {
       question: "Our Values",
       answer: [
-        "Clarity: We believe in transparent communication. We explain our processes, recommendationsand decisions so our clients understand what we're doing and why it matters to their projects. Craft: We pay attention to the details that make a difference. From website design and user experience to software functionality and technical performance, we approach every project with care and a commitment to quality. Ownership: We take responsibility for our work and treat every project with the same dedication we would give to our own. We focus on understanding requirements, addressing challengesand delivering solutions that align with our clients' objectives. Partnership: We believe meaningful business relationships extend beyond project completion. We remain available for ongoing support, improvementsand new opportunities, growing alongside our clients as their businesses and digital requirements evol ",
+        "Clarity: We believe in transparent communication. We explain our processes, recommendations and decisions so our clients understand what we're doing and why it matters to their projects. Craft: We pay attention to the details that make a difference. From website design and user experience to software functionality and technical performance, we approach every project with care and a commitment to quality. Ownership: We take responsibility for our work and treat every project with the same dedication we would give to our own. We focus on understanding requirements, addressing challenges and delivering solutions that align with our clients' objectives. Partnership: We believe meaningful business relationships extend beyond project completion. We remain available for ongoing support, improvements and new opportunities, growing alongside our clients as their businesses and digital requirements evolve.",
       ],
       icon: valuesIcon,
     },
