@@ -4,13 +4,14 @@ import { redirect } from "next/navigation";
 import logo from "@/assets/images/logo.png";
 import { LoginForm } from "@/components/admin/client";
 import { env } from "@/env";
-import { currentAdmin } from "@/lib/admin/session";
+import { currentAdmin, safeReturnPath } from "@/lib/admin/session";
 import { read } from "@/lib/admin/store";
 
 export const metadata: Metadata = { title: "Sign in" };
 
-export default async function LoginPage() {
-  if (await currentAdmin()) redirect("/admin");
+export default async function LoginPage(props: PageProps<"/admin/login">) {
+  const next = safeReturnPath((await props.searchParams).next);
+  if (await currentAdmin()) redirect(next ?? "/admin");
   const { admins } = await read();
   const notSetUp = admins.length === 0 && !(env.ADMIN_EMAIL && env.ADMIN_PASSWORD);
 
@@ -29,7 +30,7 @@ export default async function LoginPage() {
             </p>
           ) : (
             <div className="mt-6">
-              <LoginForm />
+              <LoginForm next={next ?? undefined} />
             </div>
           )}
         </div>

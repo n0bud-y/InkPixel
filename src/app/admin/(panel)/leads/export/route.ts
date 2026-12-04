@@ -7,6 +7,9 @@ import { formatPassNo, read } from "@/lib/admin/store";
 const columns: [string, (row: Row) => string][] = [
   ["Pass no.", (row) => formatPassNo(row.passNo)],
   ["Submitted", (row) => row.createdAt],
+  ["Entered", (row) => (row.enteredAt ? "Yes" : "No")],
+  ["Entered at", (row) => row.enteredAt ?? ""],
+  ["Entered by", (row) => row.enteredBy ?? ""],
   ["Link for", (row) => row.label],
   ["Owner", (row) => row.entry.candidate.ownerName],
   ["Mobile", (row) => row.entry.candidate.ownerMobile],

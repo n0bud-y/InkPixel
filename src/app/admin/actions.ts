@@ -6,7 +6,7 @@ import { redirect } from "next/navigation";
 import * as z from "zod";
 import { env } from "@/env";
 import { hashPassword, verifyPassword } from "@/lib/admin/password";
-import { endSession, requireAdmin, startSession } from "@/lib/admin/session";
+import { endSession, requireAdmin, safeReturnPath, startSession } from "@/lib/admin/session";
 import { read, update, type Admin } from "@/lib/admin/store";
 
 // The admin dashboard's server functions. Every one except login checks the admin first.
@@ -60,7 +60,7 @@ export async function login(_: FormState, data: FormData): Promise<FormState> {
   }
   failures.delete(email.data);
   await startSession(admin.id);
-  redirect("/admin");
+  redirect(safeReturnPath(field(data, "next")) ?? "/admin");
 }
 
 export async function logout() {
@@ -121,6 +121,35 @@ export async function deleteLead(data: FormData) {
   });
   revalidatePath("/admin", "layout");
   redirect("/admin/leads");
+}
+
+/** Marks a lead as entered at the show (scanned at the gate), with who and when. Marking an
+ *  entered lead again changes nothing, so the first time is kept. */
+export async function markEntered(data: FormData) {
+  const admin = await requireAdmin();
+  const id = field(data, "id");
+  await update((store) => {
+    const lead = store.leads.find((item) => item.id === id);
+    if (lead && !lead.enteredAt) {
+      lead.enteredAt = new Date().toISOString();
+      lead.enteredBy = admin.name;
+    }
+  });
+  revalidatePath("/admin", "layout");
+}
+
+/** Undoes "entered" (marked by mistake). */
+export async function undoEntered(data: FormData) {
+  await requireAdmin();
+  const id = field(data, "id");
+  await update((store) => {
+    const lead = store.leads.find((item) => item.id === id);
+    if (lead) {
+      lead.enteredAt = null;
+      lead.enteredBy = null;
+    }
+  });
+  revalidatePath("/admin", "layout");
 }
 
 // Admins -----------------------------------------------------------------------------------------
