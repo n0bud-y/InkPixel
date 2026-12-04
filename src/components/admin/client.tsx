@@ -101,10 +101,11 @@ function Message({ state }: { state: FormState }) {
   );
 }
 
-export function LoginForm() {
+export function LoginForm({ next }: { next?: string }) {
   const [state, action, pending] = useActionState(login, null);
   return (
     <form action={action} className="space-y-4">
+      {next && <input type="hidden" name="next" value={next} />}
       <label className="block">
         <span className="text-[13px] font-semibold text-primary/80">Email</span>
         <input name="email" type="email" autoComplete="username" required className={inputClass} />

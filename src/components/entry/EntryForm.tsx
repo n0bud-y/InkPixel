@@ -6,13 +6,14 @@ import {
   ageInMonths,
   candidateSchema,
   classForDob,
+  classLabel,
   dogSchema,
   showClasses,
   type CandidateInfo,
   type DogInfo,
 } from "@/lib/admin/entry-schema";
 import { submitEntry } from "@/lib/admin/submit-entry";
-import { EntryNotice } from "./EntryNotice";
+import { EntryNotice, type EntryPass } from "./EntryNotice";
 
 type Errors = Record<string, string | undefined>;
 type DogDraft = Omit<DogInfo, "gender" | "showClass" | "agree"> & { gender: string; showClass: string; agree: boolean };
@@ -59,7 +60,7 @@ export function EntryForm({ token }: { token: string }) {
   const [errors, setErrors] = useState<Errors>({});
   const [sending, setSending] = useState(false);
   const [result, setResult] = useState<"sent" | "used" | "missing" | "failed" | null>(null);
-  const [passNo, setPassNo] = useState("");
+  const [pass, setPass] = useState<EntryPass>();
 
   if (result === "sent")
     return (
@@ -67,7 +68,7 @@ export function EntryForm({ token }: { token: string }) {
         tone="success"
         title="Thank you, your entry is in!"
         text="We've received your entry form. Our team will contact you on WhatsApp with the next steps."
-        passNo={passNo}
+        pass={pass}
       />
     );
   if (result === "used") return <EntryNotice tone="info" title="This form was already submitted" text="An entry has already been sent with this link. Contact us if you need to change anything." />;
@@ -127,7 +128,17 @@ export function EntryForm({ token }: { token: string }) {
     setSending(false);
     if (!response) return setResult("failed");
     if (response.ok) {
-      setPassNo(response.passNo);
+      const sent = { candidate: candidateParsed.data, dog: dogParsed.data };
+      setPass({
+        leadId: response.leadId,
+        details: {
+          passNo: response.passNo,
+          dogName: sent.dog.dogName,
+          breed: sent.dog.breed,
+          showClass: classLabel(sent.dog.showClass),
+          owner: sent.candidate.handlerName ? `${sent.candidate.ownerName} / ${sent.candidate.handlerName}` : sent.candidate.ownerName,
+        },
+      });
       return setResult("sent");
     }
     setResult(response.reason === "used" ? "used" : response.reason === "missing" ? "missing" : "failed");

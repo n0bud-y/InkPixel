@@ -39,12 +39,16 @@ export type FormLink = {
 
 export type Lead = {
   id: string;
-  /** The entry's pass number: 1, 2, 3… in the order leads came in, never reused (shown as 0001). */
+  /** The entry's pass number: 101, 102, 103… in the order leads came in, never reused (shown as 0101). */
   passNo: number;
   linkId: string;
   createdAt: string;
   entry: DogShowEntry;
   ip: string;
+  /** When staff marked the entrant as entered at the show (4 Dec 2026); null/missing = not yet. */
+  enteredAt?: string | null;
+  /** The admin who marked it. */
+  enteredBy?: string | null;
 };
 
 type Data = {
@@ -55,14 +59,22 @@ type Data = {
   nextPassNo: number;
 };
 
-const empty = (): Data => ({ admins: [], links: [], leads: [], nextPassNo: 1 });
+/** The first pass number (4 Dec 2026): passes run 0101, 0102, … */
+const FIRST_PASS_NO = 101;
 
-/** A pass number as shown: 0001, 0002, … (more digits past 9999). */
+const empty = (): Data => ({ admins: [], links: [], leads: [], nextPassNo: FIRST_PASS_NO });
+
+/** A pass number as shown: 0101, 0102, … (more digits past 9999). */
 export const formatPassNo = (passNo: number) => String(passNo).padStart(4, "0");
 
-// Leads saved before pass numbers (30 Nov 2026) get theirs in the order they came in.
+// Leads saved before pass numbers (30 Nov 2026) get theirs in the order they came in. Leads
+// numbered before passes started at 0101 (4 Dec 2026) move up by 100 (0001 → 0101); once moved,
+// every number is 101 or more, so this happens only once.
 function withPassNumbers(data: Data): Data {
-  let next = Math.max(data.nextPassNo || 1, ...data.leads.map((lead) => (lead.passNo ?? 0) + 1));
+  for (const lead of data.leads) {
+    if (lead.passNo && lead.passNo < FIRST_PASS_NO) lead.passNo += FIRST_PASS_NO - 1;
+  }
+  let next = Math.max(data.nextPassNo || FIRST_PASS_NO, FIRST_PASS_NO, ...data.leads.map((lead) => (lead.passNo ?? 0) + 1));
   const missing = data.leads.filter((lead) => !lead.passNo).sort((a, b) => a.createdAt.localeCompare(b.createdAt));
   for (const lead of missing) lead.passNo = next++;
   data.nextPassNo = next;
@@ -74,7 +86,7 @@ const file = path.join(env.DATA_DIR ?? path.join(process.cwd(), "data"), "admin.
 async function load(): Promise<Data> {
   try {
     const data = JSON.parse(await readFile(file, "utf8")) as Partial<Data>;
-    return withPassNumbers({ admins: data.admins ?? [], links: data.links ?? [], leads: data.leads ?? [], nextPassNo: data.nextPassNo ?? 1 });
+    return withPassNumbers({ admins: data.admins ?? [], links: data.links ?? [], leads: data.leads ?? [], nextPassNo: data.nextPassNo ?? FIRST_PASS_NO });
   } catch (error) {
     if ((error as NodeJS.ErrnoException).code === "ENOENT") return empty();
     throw error;

@@ -5,7 +5,7 @@ import { headers } from "next/headers";
 import { entrySchema, type DogShowEntry } from "@/lib/admin/entry-schema";
 import { formatPassNo, update } from "@/lib/admin/store";
 
-export type SubmitResult = { ok: true; passNo: string } | { ok: false; reason: "invalid" | "used" | "missing" | "unavailable" };
+export type SubmitResult = { ok: true; passNo: string; leadId: string } | { ok: false; reason: "invalid" | "used" | "missing" | "unavailable" };
 
 // The dog-show entry form's server function (src/components/entry/EntryForm.tsx): checks every
 // field again, then saves the lead and marks its link as submitted, in one change, so a link
@@ -29,7 +29,7 @@ export async function submitEntry(token: string, input: DogShowEntry): Promise<S
       link.status = "submitted";
       link.submittedAt = now;
       link.leadId = id;
-      return { ok: true, passNo: formatPassNo(passNo) };
+      return { ok: true, passNo: formatPassNo(passNo), leadId: id };
     });
   } catch (error) {
     console.error("Dog-show entry not saved.", error);

@@ -19,13 +19,14 @@ export default async function OverviewPage() {
     { label: "Waiting for the client", value: links.filter((link) => link.status === "pending").length },
     { label: "Leads (forms submitted)", value: leads.length },
     { label: "Last 7 days", value: leads.filter((lead) => isRecent(lead.createdAt)).length },
+    { label: "Entered at the show", value: leads.filter((lead) => lead.enteredAt).length },
   ];
 
   return (
     <>
       <PageHeader eyebrow="Overview" title={`Welcome, ${admin.name}`} text="All Breed International CACIB Dog Show – Karachi 2026 entry forms." />
 
-      <div className="grid grid-cols-2 gap-3 sm:gap-4 xl:grid-cols-4">
+      <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-3 2xl:grid-cols-5">
         {stats.map((stat, index) => (
           <div
             key={stat.label}

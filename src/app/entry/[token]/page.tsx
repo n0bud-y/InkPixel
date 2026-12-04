@@ -6,6 +6,7 @@ import logo from "@/assets/images/logo.png";
 import { EntryForm } from "@/components/entry/EntryForm";
 import { EntryNotice } from "@/components/entry/EntryNotice";
 import { eventWhen, getEvent } from "@/content/events";
+import { classLabel } from "@/lib/admin/entry-schema";
 import { formatPassNo, read } from "@/lib/admin/store";
 
 // A client's dog-show entry form, behind a one-time link made in the dashboard (/admin/links):
@@ -68,7 +69,20 @@ export default async function EntryPage(props: PageProps<"/entry/[token]">) {
               tone="success"
               title="Your form is already submitted"
               text="We've received your entry with this link. Our team will contact you with the next steps. If you need to change something, contact us."
-              passNo={lead ? formatPassNo(lead.passNo) : undefined}
+              pass={
+                lead && {
+                  leadId: lead.id,
+                  details: {
+                    passNo: formatPassNo(lead.passNo),
+                    dogName: lead.entry.dog.dogName,
+                    breed: lead.entry.dog.breed,
+                    showClass: classLabel(lead.entry.dog.showClass),
+                    owner: lead.entry.candidate.handlerName
+                      ? `${lead.entry.candidate.ownerName} / ${lead.entry.candidate.handlerName}`
+                      : lead.entry.candidate.ownerName,
+                  },
+                }
+              }
             />
           ) : (
             <EntryForm token={token} />

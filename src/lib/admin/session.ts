@@ -54,9 +54,18 @@ export async function currentAdmin(): Promise<Admin | null> {
   }
 }
 
-/** The signed-in admin; anyone else is sent to the login page. */
-export async function requireAdmin() {
+/** A dashboard path to go back to after signing in, or null for anything else (no other sites). */
+export function safeReturnPath(value: unknown): string | null {
+  return typeof value === "string" && /^\/admin\/[A-Za-z0-9\-_/%]*$/.test(value) && !value.startsWith("/admin/login") ? value : null;
+}
+
+/** The signed-in admin; anyone else is sent to the login page (and, with `returnTo`, back to
+ *  that dashboard page once signed in, e.g. a lead opened from its QR code). */
+export async function requireAdmin(returnTo?: string) {
   const admin = await currentAdmin();
-  if (!admin) redirect("/admin/login");
+  if (!admin) {
+    const next = safeReturnPath(returnTo);
+    redirect(next ? `/admin/login?next=${encodeURIComponent(next)}` : "/admin/login");
+  }
   return admin;
 }

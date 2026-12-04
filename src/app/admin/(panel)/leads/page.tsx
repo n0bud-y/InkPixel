@@ -64,11 +64,12 @@ export default async function LeadsPage(props: PageProps<"/admin/leads">) {
                   <th>Gender / DOB</th>
                   <th>Class</th>
                   <th>Link</th>
+                  <th>Status</th>
                   <th>Submitted</th>
                 </tr>
               </thead>
               <tbody>
-                {shown.map(({ id, passNo, linkId, createdAt, entry: { candidate, dog } }) => (
+                {shown.map(({ id, passNo, linkId, createdAt, enteredAt, entry: { candidate, dog } }) => (
                   <tr key={id}>
                     <td>
                       <span className="font-mono text-[13px] font-semibold text-crimson">#{formatPassNo(passNo)}</span>
@@ -91,6 +92,9 @@ export default async function LeadsPage(props: PageProps<"/admin/leads">) {
                     </td>
                     <td className="text-primary/70">{classLabel(dog.showClass)}</td>
                     <td className="max-w-[12rem] truncate text-primary/60">{labelOf(linkId)}</td>
+                    <td>
+                      <EnteredBadge enteredAt={enteredAt} />
+                    </td>
                     <td className="whitespace-nowrap text-primary/60">{formatDate(createdAt)}</td>
                   </tr>
                 ))}
@@ -100,5 +104,16 @@ export default async function LeadsPage(props: PageProps<"/admin/leads">) {
         )}
       </Card>
     </>
+  );
+}
+
+/** Whether the exhibitor has been marked as entered at the show (on the lead page). */
+function EnteredBadge({ enteredAt }: { enteredAt?: string | null }) {
+  return enteredAt ? (
+    <span className="inline-flex rounded-full bg-emerald-50 px-2.5 py-1 text-[12px] font-semibold whitespace-nowrap text-emerald-700 ring-1 ring-emerald-500/25" title={formatDate(enteredAt)}>
+      ✓ Entered
+    </span>
+  ) : (
+    <span className="inline-flex rounded-full bg-primary/[0.05] px-2.5 py-1 text-[12px] font-semibold whitespace-nowrap text-primary/50 ring-1 ring-primary/15">Not yet</span>
   );
 }
