@@ -117,12 +117,15 @@ const postalAddress = {
   addressCountry: siteConfig.office.addressCountry,
 } as const;
 
-// The studio and the website: on every page (PageSchema). The studio is both an Organization and
-// a ProfessionalService (a business with an office), with its Karachi office's address and
-// position, what it works on (the core services), and its social profiles.
+// The studio and the website: on every page (PageSchema). The studio is an Organization, a
+// Corporation, and a ProfessionalService (a business with an office), with its Karachi office's
+// address, position, and opening hours, what it works on (the core services), and its social
+// profiles. The SEO team's schema (11 Dec 2026) is merged in here: their EmploymentAgency type,
+// page-URL image and logo, and empty @id were not used.
 export function siteSchema(): Thing[] {
+  const sameAs = [...siteConfig.socialProfiles, ...siteConfig.schemaProfiles];
   const organization = {
-    "@type": ["Organization", "ProfessionalService"],
+    "@type": ["Organization", "Corporation", "ProfessionalService"],
     "@id": organizationId,
     name: siteConfig.name,
     url: absoluteUrl("/"),
@@ -133,6 +136,12 @@ export function siteSchema(): Thing[] {
     telephone: siteConfig.phone.schema,
     address: postalAddress,
     geo: { "@type": "GeoCoordinates", latitude: siteConfig.office.latitude, longitude: siteConfig.office.longitude },
+    openingHoursSpecification: {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: siteConfig.openingHours.days,
+      opens: siteConfig.openingHours.opens,
+      closes: siteConfig.openingHours.closes,
+    },
     areaServed: "Worldwide",
     knowsAbout: serviceCategories.map(({ label }) => label),
     contactPoint: [
@@ -145,7 +154,7 @@ export function siteSchema(): Thing[] {
         areaServed: "Worldwide",
       },
     ],
-    ...(siteConfig.socialProfiles.length > 0 && { sameAs: siteConfig.socialProfiles }),
+    ...(sameAs.length > 0 && { sameAs }),
   } as unknown as Organization;
   const website: WebSite = {
     "@type": "WebSite",

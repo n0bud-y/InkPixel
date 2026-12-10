@@ -36,6 +36,18 @@ export const siteConfig = {
     // The studio's Google profile (share link, 17 Nov 2026).
     "https://share.google/lPsyJZ0wuWoJVJ2gz",
   ] as string[],
+  /** More addresses of the same profiles, for structured data only (`sameAs`), not shown as icons
+   *  (SEO team's schema, 11 Dec 2026). */
+  schemaProfiles: [
+    "https://pk.linkedin.com/company/ink-pixel-studios",
+    "https://www.youtube.com/channel/UC4rOXZZONT0PlfQR9iFREcw",
+  ] as string[],
+  /** Opening hours in the structured data: every day, all day (SEO team's schema, 11 Dec 2026). */
+  openingHours: {
+    days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+    opens: "00:00",
+    closes: "23:59",
+  },
 };
 
 /** Parts of the site that can be switched off until they are ready. */
