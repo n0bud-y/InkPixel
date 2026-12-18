@@ -22,7 +22,7 @@ export function RelatedPosts({ current, posts }: { current: { slug: string; cate
         <Reveal className="flex flex-col items-start gap-6 sm:flex-row sm:items-end sm:justify-between">
           <SectionHeading id="related-title" title={blog.related.title} />
           <div data-reveal>
-            <Button href="/blog" variant="secondary">
+            <Button href="/blogs" variant="secondary">
               All articles
               <ArrowUpRightIcon className="size-[1em] transition-transform duration-200 ease-out motion-safe:group-hover:translate-x-0.5 motion-safe:group-hover:-translate-y-0.5" />
             </Button>

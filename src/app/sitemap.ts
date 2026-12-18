@@ -30,7 +30,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   } catch (error) {
     console.error("Sitemap: could not load the products.", error);
   }
-  // Left out while the blog is switched off (features.blog).
+  // Left out while the blog pages are switched off (features.blog).
   if (features.blog) {
     try {
       [posts, categories] = await Promise.all([getPosts(), getCategories()]);
@@ -51,6 +51,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...caseStudies.map(({ href, updatedAt }) => ({ url: absoluteUrl(href), lastModified: updatedAt })),
     ...products.map(({ href, updatedAt }) => ({ url: absoluteUrl(href), lastModified: updatedAt })),
     ...events.map(({ slug }) => ({ url: absoluteUrl(`/events/${slug}`) })),
+    // The blog listing, when it's open but not in the menu (features.blogLinks off).
+    ...(features.blog && !mainNav.some(({ href }) => href === "/blogs") ? [{ url: absoluteUrl("/blogs") }] : []),
     ...posts.map(({ href, publishedDate, updatedDate }) => ({ url: absoluteUrl(href), lastModified: updatedDate ?? publishedDate })),
     ...categories.map(({ href }) => ({ url: absoluteUrl(href) })),
   ];

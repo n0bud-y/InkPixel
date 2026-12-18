@@ -40,7 +40,7 @@ export async function Insights({ eyebrow = "09 · Insights" }: { eyebrow?: strin
             />
           </div>
           <div data-reveal>
-            <Button href="/blog" variant="secondary">
+            <Button href="/blogs" variant="secondary">
               All articles
               <ArrowUpRightIcon className="size-[1em] transition-transform duration-200 ease-out motion-safe:group-hover:translate-x-0.5 motion-safe:group-hover:-translate-y-0.5" />
             </Button>

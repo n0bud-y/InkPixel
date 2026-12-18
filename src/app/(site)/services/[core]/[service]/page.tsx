@@ -100,8 +100,8 @@ export default async function ServicePage(props: PageProps<"/services/[core]/[se
       <ServiceWorkflow page={page} />
       <ServiceStats page={page} />
       <DomainDiversity />
-      {features.blog && <Insights eyebrow="08 · Insights" />}
-      <Faq eyebrow={features.blog ? "09 · FAQ" : "08 · FAQ"} />
+      {features.blog && features.blogLinks && <Insights eyebrow="08 · Insights" />}
+      <Faq eyebrow={features.blog && features.blogLinks ? "09 · FAQ" : "08 · FAQ"} />
       <VisitUs />
       <ContactCta />
     </>

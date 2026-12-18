@@ -18,7 +18,7 @@ export async function generateStaticParams() {
   return pages.flat();
 }
 
-export async function generateMetadata(props: PageProps<"/blog/category/[slug]/page/[page]">): Promise<Metadata> {
+export async function generateMetadata(props: PageProps<"/blogs/category/[slug]/page/[page]">): Promise<Metadata> {
   const { slug, page: value } = await props.params;
   const [category, posts] = await Promise.all([getCategory(slug), postsIn(slug)]);
   const page = laterPage(value, posts.length);
@@ -30,8 +30,8 @@ export async function generateMetadata(props: PageProps<"/blog/category/[slug]/p
   });
 }
 
-// Page 2 onwards of a category (page 1 is /blog/category/<slug>).
-export default async function CategoryPageNumber(props: PageProps<"/blog/category/[slug]/page/[page]">) {
+// Page 2 onwards of a category (page 1 is /blogs/category/<slug>).
+export default async function CategoryPageNumber(props: PageProps<"/blogs/category/[slug]/page/[page]">) {
   const { slug, page: value } = await props.params;
   const [category, posts, categories] = await Promise.all([getCategory(slug), postsIn(slug), getCategories()]);
   const page = laterPage(value, posts.length);
@@ -43,7 +43,7 @@ export default async function CategoryPageNumber(props: PageProps<"/blog/categor
         path={`${category.href}/page/${page}`}
         items={[
           breadcrumbSchema([
-            { name: blog.title, path: "/blog" },
+            { name: blog.title, path: "/blogs" },
             { name: category.title, path: category.href },
             { name: `Page ${page}`, path: `${category.href}/page/${page}` },
           ]),

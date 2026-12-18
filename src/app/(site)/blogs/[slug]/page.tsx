@@ -5,21 +5,26 @@ import { AuthorCard } from "@/components/blog/AuthorCard";
 import { RelatedPosts } from "@/components/blog/RelatedPosts";
 import { ShareButtons } from "@/components/blog/ShareButtons";
 import { TableOfContents } from "@/components/blog/TableOfContents";
+import { Faq } from "@/components/sections/home/Faq";
 import { PageSchema } from "@/components/seo/PageSchema";
 import { blog } from "@/content/blog";
 import { getPost, getPosts, type Post } from "@/contentful/queries/posts";
 import { ArticleBody, articleHeadings } from "@/contentful/rich-text";
-import { absoluteUrl, blogPostingSchema, breadcrumbSchema, pageMetadata, toShareImage } from "@/lib/seo";
+import { absoluteUrl, blogPostingSchema, breadcrumbSchema, faqSchema, pageMetadata, toShareImage } from "@/lib/seo";
 
-// Meta title, description, canonical URL, and share image: the post's SEO entry in Contentful
-// (its title used as typed), or the post's title, excerpt, address, and cover image.
+// Meta title and description: the post's own (Contentful), else its SEO entry's (titles used as
+// typed), else the post's title and excerpt. Canonical URL, share image, and keywords: the SEO
+// entry, or the post's address and cover image.
 function seoOf(post: Post) {
+  const metaTitle = post.meta.title ?? post.seo.title;
   return {
-    title: post.seo.title ? { absolute: post.seo.title } : post.title,
-    description: post.seo.description ?? post.excerpt ?? `${post.title}: an article from the Ink Pixel Studios blog.`,
+    title: metaTitle ? { absolute: metaTitle } : post.title,
+    description:
+      post.meta.description ?? post.seo.description ?? post.excerpt ?? `${post.title}: an article from the Ink Pixel Studios blog.`,
     path: post.href,
     canonical: post.seo.canonical,
     image: post.seo.image ?? post.coverImage,
+    keywords: post.seo.keywords,
   };
 }
 
@@ -29,7 +34,7 @@ export async function generateStaticParams() {
   return (await getPosts()).map(({ slug }) => ({ slug }));
 }
 
-export async function generateMetadata(props: PageProps<"/blog/[slug]">): Promise<Metadata> {
+export async function generateMetadata(props: PageProps<"/blogs/[slug]">): Promise<Metadata> {
   const { slug } = await props.params;
   const post = await getPost(slug);
   if (!post) return {};
@@ -43,9 +48,9 @@ export async function generateMetadata(props: PageProps<"/blog/[slug]">): Promis
 }
 
 // A blog post from Contentful: the header and cover on navy; on white, the table of contents
-// (when the post has headings) beside the text, then the share buttons and the author; then more
-// posts.
-export default async function ArticlePage(props: PageProps<"/blog/[slug]">) {
+// (when the post has headings) beside the text, then the share buttons and the author; then the
+// post's own FAQ section (when it has FAQs), then more posts.
+export default async function ArticlePage(props: PageProps<"/blogs/[slug]">) {
   const { slug } = await props.params;
   const [post, posts] = await Promise.all([getPost(slug), getPosts()]);
   if (!post) notFound();
@@ -60,8 +65,8 @@ export default async function ArticlePage(props: PageProps<"/blog/[slug]">) {
         custom={post.seo.jsonLd}
         items={[
           breadcrumbSchema([
-            { name: blog.title, path: "/blog" },
-            { name: post.category, path: `/blog/category/${post.categorySlug}` },
+            { name: blog.title, path: "/blogs" },
+            { name: post.category, path: `/blogs/category/${post.categorySlug}` },
             { name: post.title, path: post.href },
           ]),
           blogPostingSchema({
@@ -73,7 +78,9 @@ export default async function ArticlePage(props: PageProps<"/blog/[slug]">) {
             modifiedTime: post.updatedDate ?? post.publishedDate,
             category: post.category,
             author: post.author,
+            keywords: seo.keywords,
           }),
+          ...(post.faqs.length > 0 ? [faqSchema(post.faqs, post.href)] : []),
         ]}
       />
       <article>
@@ -98,6 +105,9 @@ export default async function ArticlePage(props: PageProps<"/blog/[slug]">) {
           </div>
         </div>
       </article>
+      {post.faqs.length > 0 && (
+        <Faq eyebrow="FAQ" items={post.faqs} intro="Quick answers to common questions about this topic, from the Ink Pixel Studios team." />
+      )}
       <RelatedPosts current={post} posts={posts} />
     </>
   );

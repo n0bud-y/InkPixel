@@ -52,10 +52,13 @@ export const siteConfig = {
 
 /** Parts of the site that can be switched off until they are ready. */
 export const features = {
-  /** The blog ("Insights"): off until launch posts are written (project head, 23 Oct 2026). Off,
-   *  /blog pages show 404 and leave the sitemap, and the menu link and the Insights sections on
-   *  Home, About, and the service pages are hidden. Set to true to bring it all back. */
-  blog: false,
+  /** The blog pages ("Insights"): /blogs, the posts, and the categories, and their place in the
+   *  sitemap. Off, they show 404 (project head, 23 Oct 2026). On since 18 Dec 2026 (project head). */
+  blog: true,
+  /** Links to the blog: the "Insights" menu link and the Insights sections on Home, About, and the
+   *  service pages. Off: the blog is open by its URL only, with no link to it (project head,
+   *  18 Dec 2026). Set to true to show them. */
+  blogLinks: false,
 };
 
 // "Insights" is the blog and "Our Work" the case studies; the URLs stay descriptive for SEO.
@@ -65,12 +68,12 @@ export const mainNav = [
   { href: "/services", label: "Services" },
   { href: "/industries", label: "Industries" },
   { href: "/technologies", label: "Technologies" },
-  { href: "/blog", label: "Insights" },
+  { href: "/blogs", label: "Insights" },
   { href: "/products", label: "Products" },
   // Events (28 Nov 2026, project head).
   { href: "/events", label: "Events" },
   { href: "/case-studies", label: "Our Work" },
-].filter(({ href }) => features.blog || href !== "/blog");
+].filter(({ href }) => (features.blog && features.blogLinks) || href !== "/blogs");
 
 export const contactCta = { href: "/contact", label: "Get in touch" } as const;
 

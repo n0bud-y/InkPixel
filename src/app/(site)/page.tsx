@@ -45,7 +45,7 @@ export default function HomePage() {
       <Process />
       <Industries />
       <Faq />
-      {features.blog && <Insights />}
+      {features.blog && features.blogLinks && <Insights />}
       <ContactCta />
     </>
   );

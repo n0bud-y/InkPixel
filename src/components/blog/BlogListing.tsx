@@ -9,8 +9,8 @@ import type { Category, PostSummary } from "@/contentful/queries/posts";
 
 // --- Pages ---------------------------------------------------------------------------------------
 // The first page shows the newest post as the featured post, then a grid of `perPage`; every
-// later page a grid of `perPage`. Page 1 is the listing's own address (/blog,
-// /blog/category/<slug>), later pages add /page/<n>.
+// later page a grid of `perPage`. Page 1 is the listing's own address (/blogs,
+// /blogs/category/<slug>), later pages add /page/<n>.
 
 const firstPageSize = blog.perPage + 1;
 
@@ -53,10 +53,10 @@ type BlogListingProps = {
   page: number;
 };
 
-// The blog listing (/blog) and each category's (/blog/category/<slug>), and their later pages:
+// The blog listing (/blogs) and each category's (/blogs/category/<slug>), and their later pages:
 // the hero, the category pills, the featured post (first page), the grid, and the page numbers.
 export function BlogListing({ posts, categories, category, page }: BlogListingProps) {
-  const basePath = category?.href ?? "/blog";
+  const basePath = category?.href ?? "/blogs";
   const pages = pageCount(posts.length);
   const { featured, grid } = postsOnPage(posts, page);
 
@@ -119,7 +119,7 @@ export function BlogListing({ posts, categories, category, page }: BlogListingPr
 
 // All, then each category; the current one is filled. Phones: a sideways-scrolling row.
 function CategoryNav({ categories, active, page }: { categories: Category[]; active: string | null; page: number }) {
-  const pills = [{ title: "All", slug: null, href: "/blog" }, ...categories];
+  const pills = [{ title: "All", slug: null, href: "/blogs" }, ...categories];
   return (
     <nav aria-label="Categories" className="mt-[clamp(2rem,2.9vw,3.5rem)] motion-safe:animate-rise motion-safe:[animation-delay:150ms]">
       <ul className="-mx-5 flex gap-2.5 overflow-x-auto px-5 pb-1 [scrollbar-width:none] sm:-mx-8 sm:flex-wrap sm:justify-center sm:overflow-visible sm:px-8">

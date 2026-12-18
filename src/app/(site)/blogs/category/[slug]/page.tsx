@@ -12,7 +12,7 @@ export async function generateStaticParams() {
 }
 
 // A Page SEO entry in Contentful for this address takes over, if editors add one.
-export async function generateMetadata(props: PageProps<"/blog/category/[slug]">): Promise<Metadata> {
+export async function generateMetadata(props: PageProps<"/blogs/category/[slug]">): Promise<Metadata> {
   const { slug } = await props.params;
   const category = await getCategory(slug);
   if (!category) return {};
@@ -25,7 +25,7 @@ export async function generateMetadata(props: PageProps<"/blog/category/[slug]">
 
 // One category's posts, newest first (the newest featured), with the category pills and, past
 // ten posts, page numbers. A category that doesn't exist is a 404; one without posts says so.
-export default async function CategoryPage(props: PageProps<"/blog/category/[slug]">) {
+export default async function CategoryPage(props: PageProps<"/blogs/category/[slug]">) {
   const { slug } = await props.params;
   const [category, posts, categories] = await Promise.all([getCategory(slug), getPosts(), getCategories()]);
   if (!category) notFound();
@@ -36,7 +36,7 @@ export default async function CategoryPage(props: PageProps<"/blog/category/[slu
         path={category.href}
         items={[
           breadcrumbSchema([
-            { name: blog.title, path: "/blog" },
+            { name: blog.title, path: "/blogs" },
             { name: category.title, path: category.href },
           ]),
         ]}

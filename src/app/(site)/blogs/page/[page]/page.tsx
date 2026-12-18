@@ -12,15 +12,15 @@ export async function generateStaticParams() {
   return laterPages((await getPosts()).length);
 }
 
-export async function generateMetadata(props: PageProps<"/blog/page/[page]">): Promise<Metadata> {
+export async function generateMetadata(props: PageProps<"/blogs/page/[page]">): Promise<Metadata> {
   const { page: value } = await props.params;
   const page = laterPage(value, (await getPosts()).length);
   if (!page) return {};
-  return pageMetadata({ title: `Blog: page ${page}`, description: blog.description, path: `/blog/page/${page}` });
+  return pageMetadata({ title: `Blog: page ${page}`, description: blog.description, path: `/blogs/page/${page}` });
 }
 
-// Page 2 onwards of "Insights" (page 1 is /blog).
-export default async function BlogPageNumber(props: PageProps<"/blog/page/[page]">) {
+// Page 2 onwards of "Insights" (page 1 is /blogs).
+export default async function BlogPageNumber(props: PageProps<"/blogs/page/[page]">) {
   const { page: value } = await props.params;
   const [posts, categories] = await Promise.all([getPosts(), getCategories()]);
   const page = laterPage(value, posts.length);
@@ -29,11 +29,11 @@ export default async function BlogPageNumber(props: PageProps<"/blog/page/[page]
   return (
     <>
       <PageSchema
-        path={`/blog/page/${page}`}
+        path={`/blogs/page/${page}`}
         items={[
           breadcrumbSchema([
-            { name: blog.title, path: "/blog" },
-            { name: `Page ${page}`, path: `/blog/page/${page}` },
+            { name: blog.title, path: "/blogs" },
+            { name: `Page ${page}`, path: `/blogs/page/${page}` },
           ]),
         ]}
       />

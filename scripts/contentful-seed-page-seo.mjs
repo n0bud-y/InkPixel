@@ -115,7 +115,7 @@ const pages = [
   [
     "blog",
     "Blog",
-    "/blog",
+    "/blogs",
     "Blog | Ink Pixel Studios",
     "Articles from the Ink Pixel Studios team on design, development, product, and growth.",
   ],

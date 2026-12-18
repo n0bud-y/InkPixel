@@ -38,6 +38,7 @@ This note lists the mistakes found in the content PDFs, where each one is, and w
 | Cross-Platform App Development | Updated, **obvious mistakes fixed** |
 | UI/UX Design for Apps | Updated, **obvious mistakes fixed** |
 | App Maintenance & Scaling | Updated, **obvious mistakes fixed** |
+| Blog 1: Choose the Best Website Design Agency (19 Dec) | Published on /blogs, **obvious mistakes fixed**; cover image still needed (see the end) |
 
 **Status key**
 - **Fixed** – corrected on the website as shown.
@@ -509,3 +510,41 @@ The problems in the PDF:
    - "**one of the best** website maintenance services" – can we back that up?
 
 **Still needed in the PDF:** a website-maintenance process to replace ours (or approval of ours), and a corrected "Broaden…" heading and text. The "Why choose" steps were sent separately on 3 December and are now on the page.
+
+---
+
+## Blogs
+
+### Blog 1: Choose the Best Website Design Agency for Your Business in 2027 (19 December)
+
+Published at **/blogs/how-to-choose-the-best-website-design-agency**, with the PDF's five FAQs in the blog's FAQ section. The blog title, meta title ("Choose the Right Web Design Agency in 2027") and focus keyword ("Website Design Agency") were set by the project head; the meta description and the short summary (excerpt) were written by us. The three sample blog posts were removed.
+
+| Section | Mistake in PDF | Changed on website to | Status |
+|---|---|---|---|
+| Title | Numbered "**1.** How to Choose the Best…" | No number: "Choose the Best Website Design Agency for Your Business in 2027" (project head) | Fixed |
+| Whole blog | Links written as "(text= URL)" | Real links on the words | Fixed |
+| Intro | "is **the one** that suits your target objective, cost, timeline, **and has** the relevant experience **and offers** ongoing maintenance" | "is **one** that suits your target objective, cost and timeline, has the relevant experience, and offers ongoing maintenance" | Fixed |
+| Intro | "when selecting a Website Design Agency**;** their (portfolio…)" | A colon before the list | Fixed |
+| Services | "a clear and **an** attractive layout with user-friendly experience" | "a clear and attractive layout with **a** user-friendly experience" | Fixed |
+| Services | "connect with **InkPixel Studios**" | "Ink Pixel Studios" | Fixed |
+| How do you choose | "your **web site**" | "website" | Fixed |
+| How do you choose | "Review **testaments**" | "testimonials" | Fixed |
+| How do you choose | The "**web development**" link goes to the **iOS App Development** page | Links to the Web Development page | Fixed |
+| How do you choose | "**Check reviews and client results:**" – the text under it is about clear communication and research, not reviews or results, and repeats "Ask about the process" | Kept as written; please rewrite this point | Live |
+| How do you choose | "loading speed and CMS**;** and also basic SEO"; "bug and error resolution and enhancement" | "…and CMS, and also basic SEO"; "bug and error resolution, and enhancement" | Fixed |
+| Cost | "shortlisting the **number pages**" | "number **of** pages" | Fixed |
+| Cost | "A basic business site (5 to 6 pages) **at** PKR 35,000 to 60,000." – not a full sentence | "…**costs about** PKR 35,000 to 60,000." | Fixed |
+| Cost | "A Shopify or **an** e-commerce website" | "A Shopify or e-commerce website" | Fixed |
+| Cost | "**affordable website design in Karachi**" links to the **E-commerce Development** page | Kept; please confirm (the Web Development page may fit better) | Live |
+| SEO after launch | Semicolons used as commas: "created a website**;** the next…", "on a secluded road**;** without…", "or do it yourself**;** post launch, it is important to continue to use SEO as" | Commas; "…or do it yourself, it is important to continue to use SEO after launch, as:" | Fixed |
+| SEO after launch | "Many **of the** businesses see first results"; "when your budget **exhausts**" | "Many businesses"; "when your budget **runs out**" | Fixed |
+| SEO after launch | "(during product development) **then** no further action is required. This is one of the common mistakes many companies make." | "(during product development), no further action is required. This is one of the most common mistakes companies make." | Fixed |
+| SEO websites | "allows Google to easily read and show them"; "If you are **someone** located in Karachi"; "that's where **your website wants** to appear" | "read them and show them"; "If you are located in Karachi"; "that's where **you want your website** to appear" | Fixed |
+| SEO websites | "**SEO get** more visitors because these websites have…"; "the result takes time" | "**SEO websites get** more visitors because they have…"; "results take time" | Fixed |
+| Best agency in Karachi | "**But,** it is important to find a company **which** works for you" | "But it is important to find a company **that** works for you" | Fixed |
+| Affordable web development | "you are not searching for the cheapest quote but paying only for what business needs"; "before and during searching for" | "…not looking for the cheapest quote, but for paying only for what **your** business needs"; "before and during **your search** for" | Fixed |
+| Final thoughts | "Look at the case studies, in the case studies look for the solutions…" – a run-on sentence | "Look at the case studies, and in them, look for the solutions provided for the problem. Ask what is included…" | Fixed |
+| Final thoughts | "or **contact at** 0370 3440141" | "or **call** 0370 3440141" | Fixed |
+| FAQ 4 | "and if opting for website maintenance service then for that too" | "and for website maintenance if you opt for that service" | Fixed |
+| FAQ 5 | "Sometimes yes, you can. If it uses an easy admin panel such as WordPress." – the second sentence isn't complete | "Sometimes, yes: if it uses an easy admin panel such as WordPress." | Fixed |
+| Missing | No meta title, meta description, focus keyword, summary or **cover image** | Meta details added (see above). **No cover image yet: please send one, at least 1600 px wide.** It can be added in Contentful (Cover image). | Live |

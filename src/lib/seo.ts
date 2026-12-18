@@ -66,15 +66,18 @@ type PageSeo = {
   /** Case studies and articles: their dates, as ISO strings. */
   article?: { publishedTime: string; modifiedTime: string };
   noIndex?: boolean;
+  /** Blog posts: the focus keyword and other keywords from Contentful (<meta name="keywords">). */
+  keywords?: string[];
 };
 
 // A page's metadata. Open Graph is set in full on every page: a page's `openGraph` replaces the
 // layout's instead of merging with it.
-export function pageMetadata({ title, description, path, canonical, image, article, noIndex }: PageSeo): Metadata {
+export function pageMetadata({ title, description, path, canonical, image, article, noIndex, keywords }: PageSeo): Metadata {
   const url = canonical || path;
   return {
     title,
     description,
+    ...(keywords && keywords.length > 0 && { keywords }),
     alternates: { canonical: url },
     openGraph: {
       siteName: siteConfig.name,
@@ -387,11 +390,14 @@ export function blogPostingSchema(post: {
   modifiedTime: string;
   category: string;
   author: { name: string; role: string | null; links: string[] } | null;
+  /** The focus keyword first, then the other keywords (Contentful). */
+  keywords?: string[];
 }): BlogPosting {
   return {
     "@type": "BlogPosting",
     headline: post.title,
     description: post.description,
+    ...(post.keywords && post.keywords.length > 0 && { keywords: post.keywords.join(", ") }),
     url: absoluteUrl(post.path),
     mainEntityOfPage: absoluteUrl(post.path),
     ...(post.image && { image: post.image }),

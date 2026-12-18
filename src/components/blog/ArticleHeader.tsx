@@ -27,14 +27,14 @@ export function ArticleHeader({ post, shareUrl }: { post: Post; shareUrl: string
             <nav aria-label="Breadcrumb">
               <ol className="flex items-center justify-center gap-2 font-mono text-[clamp(0.6875rem,0.75vw,0.875rem)] tracking-[0.14em] text-light/55 uppercase">
                 <li>
-                  <Link href="/blog" className="transition-colors hover:text-white">
+                  <Link href="/blogs" className="transition-colors hover:text-white">
                     {blog.title}
                   </Link>
                 </li>
                 <li aria-hidden="true">›</li>
                 <li>
                   <Link
-                    href={`/blog/category/${post.categorySlug}`}
+                    href={`/blogs/category/${post.categorySlug}`}
                     className="rounded-full border border-white/10 bg-white/[0.04] px-3 py-2 text-light/85 transition-colors hover:border-white/30 hover:text-white"
                   >
                     {post.category}
