@@ -40,9 +40,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   }
 
   return [
-    ...[...mainNav, contactCta, ...footerNav.legal]
-      .filter(({ href }) => !unbuilt.includes(href))
-      .map(({ href }) => ({ url: absoluteUrl(href) })),
+    // The menu and footer pages (Products is in the footer only), each once.
+    ...[...new Set([...mainNav, ...footerNav.sitemap, contactCta, ...footerNav.legal].map(({ href }) => href))]
+      .filter((href) => !unbuilt.includes(href))
+      .map((href) => ({ url: absoluteUrl(href) })),
     ...servicePages.flatMap(({ slug }) => {
       const place = servicePlace(slug);
       return place ? [{ url: absoluteUrl(place.path) }] : [];
@@ -51,8 +52,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...caseStudies.map(({ href, updatedAt }) => ({ url: absoluteUrl(href), lastModified: updatedAt })),
     ...products.map(({ href, updatedAt }) => ({ url: absoluteUrl(href), lastModified: updatedAt })),
     ...events.map(({ slug }) => ({ url: absoluteUrl(`/events/${slug}`) })),
-    // The blog listing, when it's open but not in the menu (features.blogLinks off).
-    ...(features.blog && !mainNav.some(({ href }) => href === "/blogs") ? [{ url: absoluteUrl("/blogs") }] : []),
     ...posts.map(({ href, publishedDate, updatedDate }) => ({ url: absoluteUrl(href), lastModified: updatedDate ?? publishedDate })),
     ...categories.map(({ href }) => ({ url: absoluteUrl(href) })),
   ];

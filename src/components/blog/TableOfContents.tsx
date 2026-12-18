@@ -7,9 +7,14 @@ import { MOTION_OK, ScrollSmoother, ScrollTrigger, gsap, useGSAP } from "@/lib/g
 // Where a heading lands when scrolled to: below the fixed header.
 const OFFSET = 128;
 
+// Where the desktop column pins: a little below the fixed header, whose height changes with the
+// screen (97 px at 1366 wide, 129 px at 1920).
+const pinTop = () => (document.querySelector("header")?.getBoundingClientRect().height ?? 96) + 32;
+
 // "In this article": the article's headings (level 3 indented), each a link to its heading.
-// Desktop: a column beside the text that stays in view while the article is read (pinned with
-// GSAP: CSS sticky doesn't work inside the smooth scroller) and marks the heading being read; a
+// Desktop: a column beside the text that stays in view, 32 px below the header, while the article
+// is read (pinned with GSAP: CSS sticky doesn't work inside the smooth scroller) and marks the
+// heading being read; a
 // list taller than the screen scrolls inside itself, keeping the marked heading in view.
 // Phones and tablets: a box above the text that opens to the list. Also used by the legal pages,
 // with their own `label`.
@@ -38,12 +43,17 @@ export function TableOfContents({ headings, label = "In this article" }: { headi
       if (!column || !list) return;
       const mm = gsap.matchMedia();
       mm.add("(min-width: 64rem)", () => {
+        // The list's height limit follows the pin position (--toc-top), measured on every refresh.
+        const setTop = () => list.style.setProperty("--toc-top", `${pinTop()}px`);
+        setTop();
+        ScrollTrigger.addEventListener("refreshInit", setTop);
         ScrollTrigger.create({
           trigger: list,
-          start: `top ${OFFSET}px`,
+          start: () => `top ${pinTop()}px`,
           end: () => `+=${Math.max(0, column.offsetHeight - list.offsetHeight)}`,
           pin: true,
           pinSpacing: false,
+          invalidateOnRefresh: true,
         });
         headings.forEach(({ id }, index) => {
           const heading = document.getElementById(id);
@@ -55,6 +65,10 @@ export function TableOfContents({ headings, label = "In this article" }: { headi
             onLeaveBack: () => setActive(index - 1),
           });
         });
+        return () => {
+          ScrollTrigger.removeEventListener("refreshInit", setTop);
+          list.style.removeProperty("--toc-top");
+        };
       });
 
       // An address with a heading's #id: the smooth scroller takes over scrolling, so go there.
@@ -105,7 +119,14 @@ export function TableOfContents({ headings, label = "In this article" }: { headi
         <div className="mt-4">{list(-1)}</div>
       </details>
 
-      <nav ref={nav} aria-labelledby="toc-title" className="hidden max-h-[calc(100vh-10rem)] flex-col lg:flex">
+      {/* Its own layer (will-change): pinned inside the smooth scroller, which moves the page by
+          fractions of a pixel, the column would otherwise be redrawn snapped to whole pixels
+          each frame and shake. */}
+      <nav
+        ref={nav}
+        aria-labelledby="toc-title"
+        className="hidden max-h-[calc(100vh-var(--toc-top,8rem)-2rem)] flex-col will-change-transform lg:flex"
+      >
         <p id="toc-title" className="mb-4 font-mono text-[0.75rem] tracking-[0.14em] text-primary/55 uppercase">
           {label}
         </p>

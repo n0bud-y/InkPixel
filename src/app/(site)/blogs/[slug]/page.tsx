@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ArticleHeader } from "@/components/blog/ArticleHeader";
+import { ArticleMarquee } from "@/components/blog/ArticleMarquee";
 import { AuthorCard } from "@/components/blog/AuthorCard";
 import { RelatedPosts } from "@/components/blog/RelatedPosts";
 import { ShareButtons } from "@/components/blog/ShareButtons";
@@ -49,7 +50,7 @@ export async function generateMetadata(props: PageProps<"/blogs/[slug]">): Promi
 
 // A blog post from Contentful: the header and cover on navy; on white, the table of contents
 // (when the post has headings) beside the text, then the share buttons and the author; then the
-// post's own FAQ section (when it has FAQs), then more posts.
+// services marquee, the post's own FAQ section (when it has FAQs), then more posts.
 export default async function ArticlePage(props: PageProps<"/blogs/[slug]">) {
   const { slug } = await props.params;
   const [post, posts] = await Promise.all([getPost(slug), getPosts()]);
@@ -90,7 +91,7 @@ export default async function ArticlePage(props: PageProps<"/blogs/[slug]">) {
             className={[
               "container-site py-[clamp(3rem,5vw,6rem)]",
               headings.length > 0
-                ? "grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,15rem)_minmax(0,46rem)] lg:justify-center lg:gap-[clamp(3rem,5vw,6rem)]"
+                ? "grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,20rem)_minmax(0,46rem)] lg:justify-center lg:gap-[clamp(3rem,5vw,6rem)]"
                 : "",
             ].join(" ")}
           >
@@ -105,6 +106,7 @@ export default async function ArticlePage(props: PageProps<"/blogs/[slug]">) {
           </div>
         </div>
       </article>
+      <ArticleMarquee below={post.faqs.length > 0 ? "cream" : "navy"} />
       {post.faqs.length > 0 && (
         <Faq eyebrow="FAQ" items={post.faqs} intro="Quick answers to common questions about this topic, from the Ink Pixel Studios team." />
       )}

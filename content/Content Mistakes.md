@@ -38,7 +38,7 @@ This note lists the mistakes found in the content PDFs, where each one is, and w
 | Cross-Platform App Development | Updated, **obvious mistakes fixed** |
 | UI/UX Design for Apps | Updated, **obvious mistakes fixed** |
 | App Maintenance & Scaling | Updated, **obvious mistakes fixed** |
-| Blog 1: Choose the Best Website Design Agency (19 Dec) | Published on /blogs, **obvious mistakes fixed**; cover image still needed (see the end) |
+| Blog 1: Choose the Best Website Design Agency (19 Dec) | Published on /blogs, **obvious mistakes fixed** (see the end) |
 
 **Status key**
 - **Fixed** – corrected on the website as shown.
@@ -547,4 +547,4 @@ Published at **/blogs/how-to-choose-the-best-website-design-agency**, with the P
 | Final thoughts | "or **contact at** 0370 3440141" | "or **call** 0370 3440141" | Fixed |
 | FAQ 4 | "and if opting for website maintenance service then for that too" | "and for website maintenance if you opt for that service" | Fixed |
 | FAQ 5 | "Sometimes yes, you can. If it uses an easy admin panel such as WordPress." – the second sentence isn't complete | "Sometimes, yes: if it uses an easy admin panel such as WordPress." | Fixed |
-| Missing | No meta title, meta description, focus keyword, summary or **cover image** | Meta details added (see above). **No cover image yet: please send one, at least 1600 px wide.** It can be added in Contentful (Cover image). | Live |
+| Missing | No meta title, meta description, focus keyword, summary or **cover image** | Meta details added (see above). The cover image was sent on 19 December and is on the page. | Fixed |

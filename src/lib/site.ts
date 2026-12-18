@@ -55,25 +55,25 @@ export const features = {
   /** The blog pages ("Insights"): /blogs, the posts, and the categories, and their place in the
    *  sitemap. Off, they show 404 (project head, 23 Oct 2026). On since 18 Dec 2026 (project head). */
   blog: true,
-  /** Links to the blog: the "Insights" menu link and the Insights sections on Home, About, and the
-   *  service pages. Off: the blog is open by its URL only, with no link to it (project head,
-   *  18 Dec 2026). Set to true to show them. */
+  /** The Insights sections (latest posts) on Home, About, and the service pages. Off (project
+   *  head, 18 Dec 2026); set to true to show them. The menu's Blogs link follows `blog`. */
   blogLinks: false,
 };
 
-// "Insights" is the blog and "Our Work" the case studies; the URLs stay descriptive for SEO.
+// The header menu (desktop and phone). "Our Work" is the case studies; the URLs stay descriptive
+// for SEO. Products is off the menu and Blogs takes its place (project head, 19 Dec 2026);
+// Products stays in the footer and the sitemap.
 export const mainNav = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
   { href: "/services", label: "Services" },
   { href: "/industries", label: "Industries" },
   { href: "/technologies", label: "Technologies" },
-  { href: "/blogs", label: "Insights" },
-  { href: "/products", label: "Products" },
+  { href: "/blogs", label: "Blogs" },
   // Events (28 Nov 2026, project head).
   { href: "/events", label: "Events" },
   { href: "/case-studies", label: "Our Work" },
-].filter(({ href }) => (features.blog && features.blogLinks) || href !== "/blogs");
+].filter(({ href }) => features.blog || href !== "/blogs");
 
 export const contactCta = { href: "/contact", label: "Get in touch" } as const;
 
