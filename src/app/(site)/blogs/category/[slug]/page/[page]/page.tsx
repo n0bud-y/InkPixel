@@ -3,10 +3,10 @@ import { notFound } from "next/navigation";
 import { BlogListing, laterPage, laterPages } from "@/components/blog/BlogListing";
 import { PageSchema } from "@/components/seo/PageSchema";
 import { blog } from "@/content/blog";
-import { getCategories, getCategory, getPosts } from "@/contentful/queries/posts";
+import { getCategories, getCategory, getPosts, isInCategory } from "@/contentful/queries/posts";
 import { breadcrumbSchema, pageMetadata } from "@/lib/seo";
 
-const postsIn = async (slug: string) => (await getPosts()).filter((post) => post.categorySlug === slug);
+const postsIn = async (slug: string) => (await getPosts()).filter((post) => isInCategory(post, slug));
 
 // Every later page of each category is built ahead of time; pages that new posts add render on
 // their first visit.

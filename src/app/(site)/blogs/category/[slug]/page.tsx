@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { BlogListing } from "@/components/blog/BlogListing";
 import { PageSchema } from "@/components/seo/PageSchema";
 import { blog } from "@/content/blog";
-import { getCategories, getCategory, getPosts } from "@/contentful/queries/posts";
+import { getCategories, getCategory, getPosts, isInCategory } from "@/contentful/queries/posts";
 import { breadcrumbSchema, pageMetadataFromCms } from "@/lib/seo";
 
 // Every category with posts is built ahead of time; one added later renders on its first visit.
@@ -42,7 +42,7 @@ export default async function CategoryPage(props: PageProps<"/blogs/category/[sl
         ]}
       />
       <BlogListing
-        posts={posts.filter((post) => post.categorySlug === slug)}
+        posts={posts.filter((post) => isInCategory(post, slug))}
         categories={categories}
         category={category}
         page={1}

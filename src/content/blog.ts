@@ -1,5 +1,20 @@
 // The blog's own text ("Insights" in the menu). Static content: edited here, not in Contentful;
-// the posts, categories, and authors are in Contentful.
+// the posts and authors are in Contentful.
+
+/** The blog's categories (project head, 22 Dec 2026; matching the studio's services). A post's
+ *  "Categories" checkboxes in Contentful offer these titles (migration
+ *  contentful/migrations/0028-post-categories.cjs); adding one means adding it here and in a new
+ *  migration. The slug is the category page's address, /blogs/category/<slug>. */
+export const blogCategories = [
+  { title: "Branding", slug: "branding" },
+  { title: "Design", slug: "design" },
+  { title: "Web Development", slug: "web-development" },
+  { title: "Digital Marketing", slug: "digital-marketing" },
+  { title: "SEO", slug: "seo" },
+  { title: "Software", slug: "software" },
+  { title: "Mobile Apps", slug: "mobile-apps" },
+  { title: "AI Automation", slug: "ai-automation" },
+] as const;
 export const blog = {
   title: "Insights",
   eyebrow: "From the studio",

@@ -6,14 +6,13 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { blog } from "@/content/blog";
 import type { PostSummary } from "@/contentful/queries/posts";
 
-// Up to three more posts after an article: from the same category first, then the newest of the
-// rest. Hidden when there are no others. Same cards and layout as the home page's "From the studio.".
-export function RelatedPosts({ current, posts }: { current: { slug: string; categorySlug: string }; posts: PostSummary[] }) {
+// Up to three more posts after an article: those sharing one of its categories first, then the
+// newest of the rest. Hidden when there are no others. Same cards and layout as the home page's
+// "From the studio.".
+export function RelatedPosts({ current, posts }: { current: Pick<PostSummary, "slug" | "categories">; posts: PostSummary[] }) {
   const others = posts.filter((post) => post.slug !== current.slug);
-  const related = [
-    ...others.filter((post) => post.categorySlug === current.categorySlug),
-    ...others.filter((post) => post.categorySlug !== current.categorySlug),
-  ].slice(0, 3);
+  const shares = (post: PostSummary) => post.categories.some(({ slug }) => current.categories.some((category) => category.slug === slug));
+  const related = [...others.filter(shares), ...others.filter((post) => !shares(post))].slice(0, 3);
   if (related.length === 0) return null;
 
   return (
