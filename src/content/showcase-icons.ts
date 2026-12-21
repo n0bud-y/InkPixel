@@ -38,6 +38,12 @@ import webApplications from "@/assets/images/icons/showcase/applications/web-app
 import webDevelopment from "@/assets/images/icons/showcase/development/web-development.svg";
 import websiteBranding from "@/assets/images/icons/showcase/branding/website-digital-branding.png";
 import websiteMaintenance from "@/assets/images/icons/showcase/development/website-maintenance.svg";
+import twoDAnimation from "@/assets/images/icons/showcase/design/2d-animation-services.svg";
+import threeDAnimation from "@/assets/images/icons/showcase/design/3d-animation-services.svg";
+import customLogoDesign from "@/assets/images/icons/showcase/design/custom-logo-design.svg";
+import motionGraphics from "@/assets/images/icons/showcase/design/motion-graphics.svg";
+import socialMediaPostDesign from "@/assets/images/icons/showcase/design/social-media-post-design.svg";
+import videoEditing from "@/assets/images/icons/showcase/design/video-editing-services.svg";
 import type { Service } from "./services";
 
 // By the service's page address.
@@ -48,6 +54,12 @@ const showcaseIcons: Record<string, StaticImageData> = {
   "/services/branding/social-media-branding": socialMediaBranding,
   "/services/branding/digital-branding": websiteBranding,
   "/services/branding/brand-launch": brandLaunch,
+  "/services/design/custom-logo-design": customLogoDesign,
+  "/services/design/motion-graphics": motionGraphics,
+  "/services/design/video-editing-services": videoEditing,
+  "/services/design/3d-animation-services": threeDAnimation,
+  "/services/design/2d-animation-services": twoDAnimation,
+  "/services/design/social-media-post-design": socialMediaPostDesign,
   "/services/development/web-development": webDevelopment,
   "/services/development/ecommerce-development": ecommerceDevelopment,
   "/services/development/cms-development": cmsDevelopment,

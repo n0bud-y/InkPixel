@@ -53,7 +53,7 @@ const maskOf = (src: string): CSSProperties => ({
 // closes it (useHoverMenu). The panel is positioned against the <header>, the nearest positioned
 // ancestor.
 //
-// Inside: the six core services on the left, the chosen one's services as cards on the right
+// Inside: the core services on the left, the chosen one's services as cards on the right
 // (icon, name, one line), and a bar with "View all services" and a free-call button. Hovering a
 // core service (or the arrow keys) shows its services; a click (or Enter) opens its page. On a
 // touch screen the first tap shows its services and the second opens the page. It opens on the

@@ -128,6 +128,8 @@ These service pages had no content PDF, so they still show older text:
 - **Software:** POS & Inventory Software, SaaS Product Development, Software Integration & Migration, QA, Testing & Support
 - **AI & Automation:** Business Process Automation, AI Chatbots, AI Content & Marketing Automation, Document & Data Processing, AI Agents, AI Consulting
 
+**New Design pages (added 19 December):** the Design category page (/services/design) and its six service pages: Custom Logo Design, Motion Graphics, Video Editing, 3D Animation, 2D Animation and Social Media Post Design. Their addresses use the SEO team's keywords (for example /services/design/video-editing-services). No content PDFs exist for them yet, so **we wrote short draft copy** (meta title and description, banner, introduction, "Why Choose" steps, process) so nothing shows placeholder text. **Please have the SEO team send content PDFs for these seven pages**, or review our drafts. Two of them overlap existing Branding pages and may compete for the same searches: Custom Logo Design (with Brand Identity / Logo Design) and Social Media Post Design (with Social Media Branding).
+
 ---
 
 ## 8. For the content writer

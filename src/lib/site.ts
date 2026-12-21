@@ -77,7 +77,7 @@ export const mainNav = [
 
 export const contactCta = { href: "/contact", label: "Get in touch" } as const;
 
-// Footer link columns. Services: the six core service pages (/services/<core>, as in
+// Footer link columns. Services: the seven core service pages (/services/<core>, as in
 // src/content/services.ts).
 export const footerNav = {
   sitemap: [
@@ -90,6 +90,7 @@ export const footerNav = {
   ],
   services: [
     { href: "/services/branding", label: "Branding" },
+    { href: "/services/design", label: "Design" },
     { href: "/services/development", label: "Development" },
     { href: "/services/marketing", label: "Marketing" },
     { href: "/services/software", label: "Software" },

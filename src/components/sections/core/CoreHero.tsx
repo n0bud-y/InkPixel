@@ -4,6 +4,7 @@ import { SceneHero } from "./SceneHero";
 import { AiAutomationScene } from "./scenes/AiAutomationScene";
 import { ApplicationsScene } from "./scenes/ApplicationsScene";
 import { BrandingScene } from "./scenes/BrandingScene";
+import { DesignScene } from "./scenes/DesignScene";
 import { DevelopmentScene } from "./scenes/DevelopmentScene";
 import { MarketingScene } from "./scenes/MarketingScene";
 import { SoftwareScene } from "./scenes/SoftwareScene";
@@ -11,6 +12,7 @@ import { SoftwareScene } from "./scenes/SoftwareScene";
 // Each core service's illustration (drawn in code; see scenes/parts.tsx).
 const scenes: Record<string, ComponentType> = {
   branding: BrandingScene,
+  design: DesignScene,
   development: DevelopmentScene,
   marketing: MarketingScene,
   software: SoftwareScene,

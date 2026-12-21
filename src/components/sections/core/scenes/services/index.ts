@@ -17,6 +17,12 @@ import { BrandLaunchScene } from "./branding/BrandLaunchScene";
 import { DigitalBrandingScene } from "./branding/DigitalBrandingScene";
 import { SocialBrandingScene } from "./branding/SocialBrandingScene";
 import { StationeryScene } from "./branding/StationeryScene";
+import { CustomLogoScene } from "./design/CustomLogoScene";
+import { MotionGraphicsScene } from "./design/MotionGraphicsScene";
+import { SocialPostDesignScene } from "./design/SocialPostDesignScene";
+import { ThreeDAnimationScene } from "./design/ThreeDAnimationScene";
+import { TwoDAnimationScene } from "./design/TwoDAnimationScene";
+import { VideoEditingScene } from "./design/VideoEditingScene";
 import { BackendApiScene } from "./development/BackendApiScene";
 import { CmsScene } from "./development/CmsScene";
 import { EcommerceScene } from "./development/EcommerceScene";
@@ -36,7 +42,7 @@ import { PosInventoryScene } from "./software/PosInventoryScene";
 import { QaTestingScene } from "./software/QaTestingScene";
 import { SaasScene } from "./software/SaasScene";
 
-// Each service page's hero illustration (SceneHero), by the service's slug: all 36. A service
+// Each service page's hero illustration (SceneHero), by the service's slug: all 42. A service
 // without one (e.g. a new service) falls back to the previous hero (ServiceHero).
 export const serviceScenes: Record<string, ComponentType> = {
   // Branding
@@ -46,6 +52,13 @@ export const serviceScenes: Record<string, ComponentType> = {
   "social-media-branding": SocialBrandingScene,
   "digital-branding": DigitalBrandingScene,
   "brand-launch": BrandLaunchScene,
+  // Design
+  "custom-logo-design": CustomLogoScene,
+  "motion-graphics": MotionGraphicsScene,
+  "video-editing-services": VideoEditingScene,
+  "3d-animation-services": ThreeDAnimationScene,
+  "2d-animation-services": TwoDAnimationScene,
+  "social-media-post-design": SocialPostDesignScene,
   // Development
   "web-development": WebDevelopmentScene,
   "ecommerce-development": EcommerceScene,

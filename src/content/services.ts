@@ -34,6 +34,12 @@ import ecommerceDevelopment from "@/assets/images/icons/development/ecommerce-de
 import frontendDevelopment from "@/assets/images/icons/development/frontend-development.svg";
 import webDevelopment from "@/assets/images/icons/development/web-development.svg";
 import websiteMaintenance from "@/assets/images/icons/development/website-maintenance.svg";
+import twoDAnimation from "@/assets/images/icons/design/2d-animation-services.svg";
+import threeDAnimation from "@/assets/images/icons/design/3d-animation-services.svg";
+import customLogoDesign from "@/assets/images/icons/design/custom-logo-design.svg";
+import motionGraphics from "@/assets/images/icons/design/motion-graphics.svg";
+import socialMediaPostDesign from "@/assets/images/icons/design/social-media-post-design.svg";
+import videoEditing from "@/assets/images/icons/design/video-editing-services.svg";
 import analyticsGrowth from "@/assets/images/icons/marketing/analytics-growth-strategy.svg";
 import contentMarketing from "@/assets/images/icons/marketing/content-marketing.svg";
 import emailWhatsappMarketing from "@/assets/images/icons/marketing/email-whatsapp-marketing.svg";
@@ -52,6 +58,8 @@ import categoryMarketing from "@/assets/images/services/categories/marketing.web
 import categorySoftware from "@/assets/images/services/categories/software.webp";
 import categoryApplications from "@/assets/images/services/categories/applications.webp";
 import categoryAiAutomation from "@/assets/images/services/categories/ai-automation.webp";
+// Design's photo: a stand-in (the Branding page's logo mockups) until its own arrives.
+import categoryDesign from "@/assets/images/services/branding/intro-brand-mockups.webp";
 
 export type Service = {
   title: string;
@@ -149,6 +157,71 @@ export const serviceCategories: ServiceCategory[] = [
         short: "Roll out your brand and campaign assets across every platform.",
         icon: brandLaunch,
         href: "/services/branding/brand-launch",
+      },
+    ],
+  },
+  // Design (19 Dec 2026, project head): the page addresses are the SEO team's keywords; the
+  // lines below are developer-written until the content PDFs arrive.
+  {
+    slug: "design",
+    label: "Design",
+    href: "/services/design",
+    description: "Bring your brand to life with custom logos, motion graphics, animation, video, and social media design.",
+    image: categoryDesign,
+    services: [
+      {
+        title: "Custom Logo Design",
+        description: "Custom logo concepts, wordmarks, icons, colour and type choices, files for print and web.",
+        summary:
+          "We design custom logos around your business, your audience, and the way you want to be seen, with every file you need for print, web, and social media.",
+        short: "A custom logo designed around your business.",
+        icon: customLogoDesign,
+        href: "/services/design/custom-logo-design",
+      },
+      {
+        title: "Motion Graphics",
+        description: "Animated logos, explainer graphics, social media motion, title sequences, animated ads.",
+        summary:
+          "Our motion graphics bring your brand to life with animated logos, explainer visuals, and social media motion that catch attention and explain ideas quickly.",
+        short: "Animated graphics that catch attention and explain ideas fast.",
+        icon: motionGraphics,
+        href: "/services/design/motion-graphics",
+      },
+      {
+        title: "Video Editing",
+        description: "Cutting, colour correction, sound, captions and subtitles, reels, and ad edits.",
+        summary:
+          "We edit raw footage into polished videos for your website, ads, and social media, with clean cuts, colour correction, sound, captions, and branded titles.",
+        short: "Polished edits for your website, ads, and social media.",
+        icon: videoEditing,
+        href: "/services/design/video-editing-services",
+      },
+      {
+        title: "3D Animation",
+        description: "3D product animation, modelling, walkthroughs, lighting and rendering, animated explainers.",
+        summary:
+          "Our 3D animation shows products, spaces, and ideas from every angle, with detailed modelling, lighting, and smooth motion for ads, websites, and presentations.",
+        short: "Products and ideas shown in detailed 3D, from every angle.",
+        icon: threeDAnimation,
+        href: "/services/design/3d-animation-services",
+      },
+      {
+        title: "2D Animation",
+        description: "Explainer videos, character animation, animated infographics, storyboards, voice-over sync.",
+        summary:
+          "We create 2D explainer videos and character animations that turn complex ideas into simple, engaging stories your audience remembers.",
+        short: "Explainer and character animation that makes ideas simple.",
+        icon: twoDAnimation,
+        href: "/services/design/2d-animation-services",
+      },
+      {
+        title: "Social Media Post Design",
+        description: "Feed posts, carousels, stories, ad creatives, festive posts, monthly design packs.",
+        summary:
+          "We design scroll-stopping social media posts, carousels, and stories that match your brand and keep your feeds consistent on every platform.",
+        short: "On-brand posts, carousels, and stories for every platform.",
+        icon: socialMediaPostDesign,
+        href: "/services/design/social-media-post-design",
       },
     ],
   },

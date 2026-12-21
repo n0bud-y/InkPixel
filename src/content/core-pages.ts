@@ -24,6 +24,10 @@ const lorem =
 // without one). These pages' heroes are CoreHero (its own illustration per core service), not
 // Branding's; accented words are in *stars*.
 const dummy: Record<string, { title: string; photoAlt: string }> = {
+  design: {
+    title: "Where Brands *Come to Life*",
+    photoAlt: "A logo shown on a mug, stationery, a van, a shirt, a jacket, business cards, and a cap",
+  },
   development: { title: "Where Ideas Become *Products*", photoAlt: "A developer typing code on a desktop computer" },
   marketing: { title: "Where Brands Find Their *People*", photoAlt: "Two people going over charts on a laptop and printed reports" },
   software: { title: "Where Software Meets *Business*", photoAlt: "Code on a monitor and a tablet, with a hand-drawn flowchart beside the keyboard" },

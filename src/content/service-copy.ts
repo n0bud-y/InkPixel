@@ -640,6 +640,507 @@ export const serviceCopy: Record<string, ServiceCopy> = {
       ],
     },
   },
+  // Design (19 Dec 2026): developer-written copy for the six Design pages, as the content PDFs
+  // haven't arrived; the page addresses are the SEO team's keywords. To be reviewed and replaced
+  // by the SEO team's content.
+  "custom-logo-design": {
+    seo: {
+      title: "Custom Logo Design Services in Karachi | Ink Pixel Studios",
+      description:
+        "Custom logo design services by Ink Pixel Studios in Karachi: original logos built around your business, with files ready for print, web, and social media.",
+    },
+    hero: {
+      title: "Custom Logo Design Services That Make Your Brand Memorable",
+      subheading: "Original Logos, Designed Around Your Business",
+      descriptionTitle: "Custom Logo Design, Done Properly",
+      text: "Ink Pixel Studios offers custom logo design services for businesses that want a logo of their own, not a template. We learn about your business, your audience, and your competitors, then design a logo that is simple, memorable, and easy to recognize on a sign, a website, or a phone screen. Every logo is drawn from scratch and delivered with the files and colour versions you need to use it everywhere.",
+      emphasizedText: "custom logo design services",
+    },
+    intro: {
+      title: "A Logo That Is Yours, Not a Template",
+      text: [
+        "A good logo is often the first thing people remember about a business. Our designers start with research and sketches, explore different directions, and refine the one that fits your brand best, from the symbol and the wordmark to the colours and typography. You get a logo that works in full colour and in one colour, large and small, in print and on screen, with simple guidance on how to use it.",
+      ],
+    },
+    whyChooseUs: {
+      title: "Why Choose Ink Pixel Studios for Custom Logo Design?",
+      text: "We design logos with purpose: every shape, colour, and letter is chosen to say something about your business. As a creative studio in Karachi that also builds websites and runs marketing, we design logos that look right everywhere your brand appears, from a business card to an app icon.",
+      steps: [
+        { title: "Brand Discovery", text: "We learn about your business, your audience, your competitors, and the impression you want to make." },
+        { title: "Original Concepts", text: "We sketch and design several original logo directions, never templates or stock icons." },
+        { title: "Careful Refinement", text: "We refine your chosen concept with your feedback, adjusting shapes, colours, and type." },
+        { title: "Tested Everywhere", text: "We check the logo at every size and on light and dark backgrounds, in print and on screen." },
+        { title: "Complete Files", text: "We deliver every format you need, with colour versions and simple usage guidance." },
+      ],
+    },
+    workflow: {
+      title: "Our Simple, Frictionless Logo Design Workflow",
+      text: "A clear, collaborative process from the first conversation to the final files, with you involved at every step.",
+      steps: [
+        {
+          title: "Discovery Call",
+          text: "We talk about your business, your customers, your competitors, and the style you like, so we know exactly what the logo needs to say.",
+        },
+        {
+          title: "Research & Moodboard",
+          text: "We study your industry and collect visual references into a moodboard, so we agree on a direction before any design work starts.",
+        },
+        {
+          title: "Concept Sketches",
+          text: "Our designers sketch a range of ideas for the symbol and the wordmark, then choose the strongest to develop.",
+        },
+        {
+          title: "Digital Design",
+          text: "We turn the best sketches into clean digital logo concepts, with colour and typography, and present them to you.",
+        },
+        {
+          title: "Feedback & Revisions",
+          text: "You choose a concept and share your feedback, and we refine it until it feels right for your brand.",
+        },
+        {
+          title: "Final Files & Handover",
+          text: "We deliver your logo in every format and colour version you need, ready for print, your website, and social media.",
+        },
+      ],
+    },
+    more: {
+      title: "More Design Services to Bring Your Brand to Life",
+      text: "From logos to motion, video, animation, and social media, our design team gives your brand one consistent look everywhere it appears.",
+      items: [
+        {
+          title: "Motion Graphics",
+          text: "Our motion graphics bring your brand to life with animated logos, explainer visuals, and social media motion that catch attention and explain ideas quickly.",
+        },
+        {
+          title: "Video Editing",
+          text: "We edit raw footage into polished videos for your website, ads, and social media, with clean cuts, colour correction, sound, captions, and branded titles.",
+        },
+        {
+          title: "3D Animation",
+          text: "Our 3D animation shows products, spaces, and ideas from every angle, with detailed modelling, lighting, and smooth motion for ads, websites, and presentations.",
+        },
+        {
+          title: "Social Media Post Design",
+          text: "We design scroll-stopping social media posts, carousels, and stories that match your brand and keep your feeds consistent on every platform.",
+        },
+      ],
+    },
+  },
+  "motion-graphics": {
+    seo: {
+      title: "Motion Graphics Design Services | Ink Pixel Studios",
+      description:
+        "Motion graphics design services by Ink Pixel Studios: animated logos, explainer graphics, social media motion, and animated ads that bring your brand to life.",
+    },
+    hero: {
+      title: "Motion Graphics Design Services That Get Your Brand Noticed",
+      subheading: "Animated Visuals That Explain, Engage, and Stand Out",
+      descriptionTitle: "Motion Graphics for Every Screen",
+      text: "Ink Pixel Studios creates motion graphics design services for businesses that want their message to move. From animated logos and explainer graphics to social media motion and animated ads, we turn your ideas into short, polished animations that catch attention in the first few seconds and make your message easy to understand.",
+      emphasizedText: "motion graphics design services",
+    },
+    intro: {
+      title: "Bring Your Message to Life with Motion",
+      text: [
+        "People stop scrolling for movement. Our motion designers combine your brand's colours, typography, and graphics with smooth animation and sound to create visuals that explain products, announce offers, and build recognition. Every animation is made in the right size and length for where it will play, whether that's your website, a presentation, a digital screen, or a social media feed.",
+      ],
+    },
+    whyChooseUs: {
+      title: "Why Choose Ink Pixel Studios for Motion Graphics?",
+      text: "We plan every animation around one clear message, so it informs as well as it impresses. Our designers keep your brand consistent from frame to frame, and we deliver files ready for every platform, so your motion graphics work as hard on Instagram as they do on your website.",
+      steps: [
+        { title: "Message First", text: "We start with what your audience needs to understand, then design the motion around it." },
+        { title: "On-Brand Design", text: "Your colours, fonts, and style carry through every frame for instant recognition." },
+        { title: "Smooth Animation", text: "We animate with care for timing and easing, so every movement feels natural." },
+        { title: "Sound & Music", text: "We add music, sound effects, or voice-over that suit the mood and pace of the piece." },
+        { title: "Ready for Every Platform", text: "We export in the right sizes and formats for your website, ads, and social media." },
+      ],
+    },
+    workflow: {
+      title: "Our Simple, Frictionless Motion Graphics Workflow",
+      text: "From script to final export, every step is planned with you, so the result matches your message and your brand.",
+      steps: [
+        {
+          title: "Brief & Goals",
+          text: "We discuss what the animation is for, who will see it, where it will play, and the message it needs to deliver.",
+        },
+        {
+          title: "Script & Concept",
+          text: "We write a short script and creative concept, so the story and key messages are agreed before design begins.",
+        },
+        {
+          title: "Storyboard & Style Frames",
+          text: "We sketch the scenes as a storyboard and design key frames, showing you the look of the animation before it moves.",
+        },
+        {
+          title: "Animation",
+          text: "Our motion designers animate the approved frames, bringing graphics, text, and transitions to life.",
+        },
+        {
+          title: "Sound & Review",
+          text: "We add music, sound effects, or voice-over, then share the animation with you for feedback and revisions.",
+        },
+        {
+          title: "Final Delivery",
+          text: "We deliver the finished animation in every size and format you need for your website, ads, and social media.",
+        },
+      ],
+    },
+    more: {
+      title: "More Design Services to Bring Your Brand to Life",
+      text: "From logos to motion, video, animation, and social media, our design team gives your brand one consistent look everywhere it appears.",
+      items: [
+        {
+          title: "2D Animation",
+          text: "We create 2D explainer videos and character animations that turn complex ideas into simple, engaging stories your audience remembers.",
+        },
+        {
+          title: "3D Animation",
+          text: "Our 3D animation shows products, spaces, and ideas from every angle, with detailed modelling, lighting, and smooth motion for ads, websites, and presentations.",
+        },
+        {
+          title: "Video Editing",
+          text: "We edit raw footage into polished videos for your website, ads, and social media, with clean cuts, colour correction, sound, captions, and branded titles.",
+        },
+        {
+          title: "Custom Logo Design",
+          text: "We design custom logos around your business, your audience, and the way you want to be seen, with every file you need for print, web, and social media.",
+        },
+      ],
+    },
+  },
+  "video-editing-services": {
+    seo: {
+      title: "Video Editing Services in Karachi | Ink Pixel Studios",
+      description:
+        "Professional video editing services by Ink Pixel Studios: cuts, colour correction, sound, captions, reels, and ad edits for your website and social media.",
+    },
+    hero: {
+      title: "Professional Video Editing Services for Brands and Businesses",
+      subheading: "From Raw Footage to Polished, Share-Ready Videos",
+      descriptionTitle: "Video Editing That Tells Your Story",
+      text: "Ink Pixel Studios provides professional video editing services that turn raw footage into clear, engaging videos. Whether it's a company profile, a product video, a testimonial, a reel, or an ad, we cut it to the right length, correct the colour, clean up the sound, and add captions, music, and branded titles, so your video looks and sounds professional wherever it's shared.",
+      emphasizedText: "video editing services",
+    },
+    intro: {
+      title: "Videos That Keep People Watching",
+      text: [
+        "Good editing is what makes footage worth watching. Our editors find the strongest moments, shape them into a story with a clear beginning and end, and keep the pace right for the platform, short and punchy for reels and ads, fuller for websites and presentations. We match every video to your brand with consistent colours, fonts, and graphics, and deliver versions sized for every screen.",
+      ],
+    },
+    whyChooseUs: {
+      title: "Why Choose Ink Pixel Studios for Video Editing?",
+      text: "We edit with your goal in mind: more views, more enquiries, or a clearer message. Our editors combine storytelling with technical care for colour, sound, and pacing, and we work to clear timelines, so your videos are ready when your campaign is.",
+      steps: [
+        { title: "Story-Led Editing", text: "We shape your footage into a clear story that holds attention from start to finish." },
+        { title: "Colour & Sound", text: "We correct colour and balance audio so every clip looks and sounds consistent." },
+        { title: "Captions & Titles", text: "We add captions, subtitles, and branded titles so your video works even on mute." },
+        { title: "Platform-Ready Formats", text: "We export vertical, square, and widescreen versions for every platform you use." },
+        { title: "Quick Turnarounds", text: "We agree timelines up front and deliver on schedule, with room for your feedback." },
+      ],
+    },
+    workflow: {
+      title: "Our Simple, Frictionless Video Editing Workflow",
+      text: "A clear process from your raw footage to the final export, with you reviewing the edit before anything is delivered.",
+      steps: [
+        {
+          title: "Brief & Footage",
+          text: "You share your footage, references, and goals, and we agree the length, style, and platforms for the video.",
+        },
+        {
+          title: "Rough Cut",
+          text: "We select the best shots and arrange them into a first cut that sets the story, structure, and pace.",
+        },
+        {
+          title: "Fine Cut",
+          text: "We tighten the edit, refine transitions, and add music, graphics, and branded titles.",
+        },
+        {
+          title: "Colour & Audio",
+          text: "We correct and grade the colour, clean up the sound, and balance voice and music levels.",
+        },
+        {
+          title: "Captions & Review",
+          text: "We add captions or subtitles, then share the edit with you for feedback and make the agreed revisions.",
+        },
+        {
+          title: "Export & Delivery",
+          text: "We export the final video in every size and format you need, ready to upload to your website and social media.",
+        },
+      ],
+    },
+    more: {
+      title: "More Design Services to Bring Your Brand to Life",
+      text: "From logos to motion, video, animation, and social media, our design team gives your brand one consistent look everywhere it appears.",
+      items: [
+        {
+          title: "Motion Graphics",
+          text: "Our motion graphics bring your brand to life with animated logos, explainer visuals, and social media motion that catch attention and explain ideas quickly.",
+        },
+        {
+          title: "2D Animation",
+          text: "We create 2D explainer videos and character animations that turn complex ideas into simple, engaging stories your audience remembers.",
+        },
+        {
+          title: "Social Media Post Design",
+          text: "We design scroll-stopping social media posts, carousels, and stories that match your brand and keep your feeds consistent on every platform.",
+        },
+        {
+          title: "3D Animation",
+          text: "Our 3D animation shows products, spaces, and ideas from every angle, with detailed modelling, lighting, and smooth motion for ads, websites, and presentations.",
+        },
+      ],
+    },
+  },
+  "3d-animation-services": {
+    seo: {
+      title: "3D Animation Services in Karachi | Ink Pixel Studios",
+      description:
+        "3D animation services by Ink Pixel Studios: product animation, 3D modelling, walkthroughs, and animated explainers that show your ideas from every angle.",
+    },
+    hero: {
+      title: "3D Animation Services That Show Your Ideas from Every Angle",
+      subheading: "Detailed 3D Models, Realistic Light, Smooth Motion",
+      descriptionTitle: "3D Animation for Products, Spaces, and Ideas",
+      text: "Ink Pixel Studios offers 3D animation services for businesses that need to show what words and photos can't. We model your product, space, or concept in 3D, light it realistically, and animate it into videos that reveal every detail, from product launches and how-it-works animations to architectural walkthroughs and animated explainers.",
+      emphasizedText: "3D animation services",
+    },
+    intro: {
+      title: "Show It, Don't Just Tell It",
+      text: [
+        "3D animation lets your customers see a product before it exists, look inside a machine, or walk through a building that hasn't been built yet. Our 3D artists handle modelling, texturing, lighting, animation, and rendering in one place, and we create each piece for where it will be seen, whether that's a website, an ad, a trade show screen, or a sales presentation.",
+      ],
+    },
+    whyChooseUs: {
+      title: "Why Choose Ink Pixel Studios for 3D Animation?",
+      text: "We combine technical 3D skills with a clear focus on your message, so every animation is accurate, attractive, and easy to understand. You see the model and the key frames before the final render, so there are no surprises at the end.",
+      steps: [
+        { title: "Accurate Modelling", text: "We build detailed 3D models from your drawings, photos, or product files." },
+        { title: "Realistic Materials & Light", text: "We add textures, materials, and lighting that make your product look real." },
+        { title: "Purposeful Camera Work", text: "We plan camera moves that highlight the features your customers care about." },
+        { title: "High-Quality Rendering", text: "We render in high resolution, ready for websites, ads, and large screens." },
+        { title: "Clear Reviews", text: "You approve the model and key frames before final rendering, so nothing is wasted." },
+      ],
+    },
+    workflow: {
+      title: "Our Simple, Frictionless 3D Animation Workflow",
+      text: "From references to the final render, we share progress at each stage, so the animation turns out exactly as planned.",
+      steps: [
+        {
+          title: "Brief & References",
+          text: "We gather your product files, drawings, photos, and goals, and agree how the animation will be used.",
+        },
+        {
+          title: "Script & Storyboard",
+          text: "We plan the scenes, camera moves, and key messages in a storyboard before any 3D work begins.",
+        },
+        {
+          title: "3D Modelling",
+          text: "Our artists build the 3D models and share them with you to check the shapes and details.",
+        },
+        {
+          title: "Texturing & Lighting",
+          text: "We add materials, colours, and lighting, and set up the scenes to match the agreed look.",
+        },
+        {
+          title: "Animation & Review",
+          text: "We animate the models and cameras, then share a preview for your feedback and revisions.",
+        },
+        {
+          title: "Rendering & Delivery",
+          text: "We render the final animation in high quality, add sound and titles, and deliver it in the formats you need.",
+        },
+      ],
+    },
+    more: {
+      title: "More Design Services to Bring Your Brand to Life",
+      text: "From logos to motion, video, animation, and social media, our design team gives your brand one consistent look everywhere it appears.",
+      items: [
+        {
+          title: "2D Animation",
+          text: "We create 2D explainer videos and character animations that turn complex ideas into simple, engaging stories your audience remembers.",
+        },
+        {
+          title: "Motion Graphics",
+          text: "Our motion graphics bring your brand to life with animated logos, explainer visuals, and social media motion that catch attention and explain ideas quickly.",
+        },
+        {
+          title: "Video Editing",
+          text: "We edit raw footage into polished videos for your website, ads, and social media, with clean cuts, colour correction, sound, captions, and branded titles.",
+        },
+        {
+          title: "Custom Logo Design",
+          text: "We design custom logos around your business, your audience, and the way you want to be seen, with every file you need for print, web, and social media.",
+        },
+      ],
+    },
+  },
+  "2d-animation-services": {
+    seo: {
+      title: "2D Animation Services in Karachi | Ink Pixel Studios",
+      description:
+        "2D animation services by Ink Pixel Studios: explainer videos, character animation, and animated infographics that make complex ideas simple to understand.",
+    },
+    hero: {
+      title: "2D Animation Services That Make Complex Ideas Simple",
+      subheading: "Explainer Videos and Characters Your Audience Remembers",
+      descriptionTitle: "2D Animation That Tells Your Story",
+      text: "Ink Pixel Studios provides 2D animation services that turn your ideas into short, engaging animated videos. From explainer videos and character animation to animated infographics and educational content, we write, design, and animate stories that make your product or service easy to understand and hard to forget.",
+      emphasizedText: "2D animation services",
+    },
+    intro: {
+      title: "Stories That Explain and Engage",
+      text: [
+        "A two-minute animation can explain what a page of text can't. Our team handles the whole process, from the script and storyboard to illustrated characters, animation, voice-over, and music, in a style that fits your brand, whether that's playful and colourful or clean and corporate. Every video is made for where your audience will watch it, from your website and presentations to social media.",
+      ],
+    },
+    whyChooseUs: {
+      title: "Why Choose Ink Pixel Studios for 2D Animation?",
+      text: "We start with the story, because a clear message matters more than any effect. Our writers, illustrators, and animators work together on every project, so the script, the characters, and the motion all serve one goal: helping your audience understand and remember you.",
+      steps: [
+        { title: "Script Writing", text: "We write a clear, concise script that explains your idea in your audience's language." },
+        { title: "Custom Illustration", text: "We design characters and scenes in a style made for your brand, not stock art." },
+        { title: "Character Animation", text: "We animate characters with expression and timing that bring your story to life." },
+        { title: "Voice-Over & Music", text: "We add professional voice-over, music, and sound effects that suit your message." },
+        { title: "Ready to Share", text: "We deliver your video in the formats and sizes you need for every platform." },
+      ],
+    },
+    workflow: {
+      title: "Our Simple, Frictionless 2D Animation Workflow",
+      text: "A step-by-step process from the first idea to the finished video, with your approval at each key stage.",
+      steps: [
+        {
+          title: "Brief & Script",
+          text: "We learn about your goal and audience, then write a script that explains your message clearly and briefly.",
+        },
+        {
+          title: "Storyboard",
+          text: "We sketch each scene in a storyboard, so you can see how the story will unfold before design begins.",
+        },
+        {
+          title: "Illustration & Style",
+          text: "We design the characters, backgrounds, and visual style, and share them with you for approval.",
+        },
+        {
+          title: "Voice-Over",
+          text: "We record a professional voice-over that sets the timing of the animation.",
+        },
+        {
+          title: "Animation & Review",
+          text: "We animate the scenes, add music and sound effects, and share the video with you for feedback.",
+        },
+        {
+          title: "Final Delivery",
+          text: "We make the agreed revisions and deliver the finished video in every format you need.",
+        },
+      ],
+    },
+    more: {
+      title: "More Design Services to Bring Your Brand to Life",
+      text: "From logos to motion, video, animation, and social media, our design team gives your brand one consistent look everywhere it appears.",
+      items: [
+        {
+          title: "3D Animation",
+          text: "Our 3D animation shows products, spaces, and ideas from every angle, with detailed modelling, lighting, and smooth motion for ads, websites, and presentations.",
+        },
+        {
+          title: "Motion Graphics",
+          text: "Our motion graphics bring your brand to life with animated logos, explainer visuals, and social media motion that catch attention and explain ideas quickly.",
+        },
+        {
+          title: "Video Editing",
+          text: "We edit raw footage into polished videos for your website, ads, and social media, with clean cuts, colour correction, sound, captions, and branded titles.",
+        },
+        {
+          title: "Social Media Post Design",
+          text: "We design scroll-stopping social media posts, carousels, and stories that match your brand and keep your feeds consistent on every platform.",
+        },
+      ],
+    },
+  },
+  "social-media-post-design": {
+    seo: {
+      title: "Social Media Post Design Services | Ink Pixel Studios",
+      description:
+        "Social media post design by Ink Pixel Studios: on-brand feed posts, carousels, stories, and ad creatives that stop the scroll on every platform.",
+    },
+    hero: {
+      title: "Social Media Post Design That Stops the Scroll",
+      subheading: "On-Brand Posts, Carousels, and Stories for Every Platform",
+      descriptionTitle: "Social Media Design That Builds Your Brand",
+      text: "Ink Pixel Studios offers social media post design for businesses that want their feeds to look professional and consistent. We design feed posts, carousels, stories, ad creatives, and seasonal campaigns that follow your brand, fit each platform's sizes, and give your audience a reason to stop, read, and engage.",
+      emphasizedText: "social media post design",
+    },
+    intro: {
+      title: "Feeds That Look Like Your Brand",
+      text: [
+        "Your social media feed is often the first place people see your brand. We design posts that are clear at a glance, with strong visuals, readable text, and a consistent style that makes your brand recognizable in a busy feed. Whether you need a monthly pack of posts, a product launch campaign, or templates your team can reuse, we create designs that are ready to publish on Instagram, Facebook, LinkedIn, TikTok, and more.",
+      ],
+    },
+    whyChooseUs: {
+      title: "Why Choose Ink Pixel Studios for Social Media Post Design?",
+      text: "We design with both your brand and your audience in mind, so every post looks good and has a clear purpose. Our designers understand how each platform works, and we plan posts in batches, so your feed stays consistent and your content is always ready on time.",
+      steps: [
+        { title: "Brand Consistency", text: "Every post follows your colours, fonts, and tone, so your feed looks like one brand." },
+        { title: "Platform-Perfect Sizes", text: "We design in the right sizes for feeds, stories, reels covers, and ads on each platform." },
+        { title: "Scroll-Stopping Visuals", text: "Bold layouts and clear headlines make your posts stand out in a busy feed." },
+        { title: "Monthly Planning", text: "We plan and design posts in batches around your content calendar and campaigns." },
+        { title: "Reusable Templates", text: "We can create editable templates so your team can make quick posts on brand." },
+      ],
+    },
+    workflow: {
+      title: "Our Simple, Frictionless Social Media Design Workflow",
+      text: "A simple, repeatable process that keeps your feed consistent and your posts ready before they're due.",
+      steps: [
+        {
+          title: "Brand & Goals",
+          text: "We review your brand, your audience, and your goals for each platform, from awareness to sales.",
+        },
+        {
+          title: "Content Plan",
+          text: "We agree the posts for the month, the topics, offers, and dates, in a simple content calendar.",
+        },
+        {
+          title: "Style Direction",
+          text: "We set the look of your feed, with layouts, colours, fonts, and graphic elements that fit your brand.",
+        },
+        {
+          title: "Post Design",
+          text: "Our designers create the posts, carousels, stories, and ad creatives in the right sizes for each platform.",
+        },
+        {
+          title: "Review & Revisions",
+          text: "You review the designs and share feedback, and we make the agreed changes.",
+        },
+        {
+          title: "Delivery & Scheduling",
+          text: "We deliver the final designs, ready to publish, and can schedule them for you on your platforms.",
+        },
+      ],
+    },
+    more: {
+      title: "More Design Services to Bring Your Brand to Life",
+      text: "From logos to motion, video, animation, and social media, our design team gives your brand one consistent look everywhere it appears.",
+      items: [
+        {
+          title: "Motion Graphics",
+          text: "Our motion graphics bring your brand to life with animated logos, explainer visuals, and social media motion that catch attention and explain ideas quickly.",
+        },
+        {
+          title: "Video Editing",
+          text: "We edit raw footage into polished videos for your website, ads, and social media, with clean cuts, colour correction, sound, captions, and branded titles.",
+        },
+        {
+          title: "Custom Logo Design",
+          text: "We design custom logos around your business, your audience, and the way you want to be seen, with every file you need for print, web, and social media.",
+        },
+        {
+          title: "2D Animation",
+          text: "We create 2D explainer videos and character animations that turn complex ideas into simple, engaging stories your audience remembers.",
+        },
+      ],
+    },
+  },
   "web-development": {
     seo: {
       title: "InkPixel Studios Pakistan No.1 Website Development Company",
@@ -3146,6 +3647,11 @@ export const coreIntros: Record<string, { title: string[]; text: string }> = {
   branding: {
     title: ["Avail Our Branding", "Services to *Stand Out!*"],
     text: "Ink Pixel Studios is a company that offers branding solutions to your business to make it stand out and make it last long. From brand identity design to logo design, marketing visuals to brand strategy, we make sure that every aspect is aligned with your vision and resonates with your target audience. Select us for creativity, individual solution and perfectionism. We aren't just about creating beautiful designs, making your business more visible, letting people know what you stand for, and making a mark for your brand, we're about creating memorable, cohesive brands.",
+  },
+  // Developer-written (19 Dec 2026), until the Design content arrives.
+  design: {
+    title: ["Why Choose Our", "*Design Services?*"],
+    text: "Great design makes people stop, look, and remember. Our designers, motion artists, video editors, and animators work as one team, so your logo, your videos, your animations, and your social media posts all look and feel like the same brand. We start with your goals and your audience, not with trends, and we create work that is original, consistent, and made for every screen your customers use.",
   },
   development: {
     title: ["Why choose our", "*Development Services?*"],
