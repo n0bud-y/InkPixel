@@ -18,7 +18,7 @@ export default async function EventLeadPage(props: PageProps<"/admin/event-leads
   await requireAdmin(`/admin/event-leads/${encodeURIComponent(ref)}`);
   const lead = (await listRegistrations()).find((item) => item.ref === ref);
   if (!lead) notFound();
-  const { name, email, phone, people, source, time, inSheet, entered } = lead;
+  const { name, email, phone, people, source, time, inSheet, emailedAt, entered } = lead;
   const details: [string, string][] = [
     ["Registration no.", ref],
     ["Name", name],
@@ -28,6 +28,7 @@ export default async function EventLeadPage(props: PageProps<"/admin/event-leads
     ["Came from", source],
     ["Registered", formatDate(time)],
     ["Google Sheet", inSheet ? "Added" : "Waiting"],
+    ["Confirmation email", emailedAt ? `Sent ${formatDate(emailedAt)}` : email ? "Not sent" : "No email given"],
   ];
 
   return (

@@ -162,6 +162,11 @@ export function RegistrationDialog({
             </h3>
             <p className="mt-2 mb-5 text-[14px] leading-relaxed text-primary/70">This is your family ticket. Download it and show it at the entrance.</p>
             <EventTicket details={sent} />
+            {sent.email && (
+              <p className="mt-4 text-[14px] leading-relaxed text-primary/70">
+                A confirmation email is on its way to <span className="font-semibold break-words text-primary">{sent.email}</span>. If you don&apos;t see it, look in your spam folder.
+              </p>
+            )}
             <dl className="mt-5 grid grid-cols-2 gap-4 rounded-2xl bg-white px-5 py-4 ring-1 ring-primary/10">
               <div>
                 <dt className="text-[12px] text-primary/60">Registration number</dt>
@@ -225,8 +230,8 @@ export function RegistrationDialog({
                   ))}
                 </select>
               </Field>
-              <Field label="Email (optional)" name="email" error={errors.email} className="sm:col-span-2">
-                <input id="reg-email" name="email" type="email" autoComplete="email" placeholder="you@example.com" maxLength={254} className={input} aria-invalid={Boolean(errors.email)} aria-describedby={errors.email && "reg-email-error"} />
+              <Field label="Email (optional)" name="email" hint="We'll send your confirmation here." error={errors.email} className="sm:col-span-2">
+                <input id="reg-email" name="email" type="email" autoComplete="email" placeholder="you@example.com" maxLength={254} className={input} aria-invalid={Boolean(errors.email)} aria-describedby={errors.email ? "reg-email-error" : "reg-email-hint"} />
               </Field>
             </div>
             {/* Hidden from people; only bots fill it in. */}
@@ -272,7 +277,7 @@ export function RegistrationDialog({
   );
 }
 
-function Field({ label, name, required = false, error, className, children }: { label: string; name: string; required?: boolean; error?: string; className?: string; children: ReactNode }) {
+function Field({ label, name, required = false, hint, error, className, children }: { label: string; name: string; required?: boolean; hint?: string; error?: string; className?: string; children: ReactNode }) {
   return (
     <div className={className}>
       <label htmlFor={`reg-${name}`} className="text-[13px] font-semibold text-primary/80">
@@ -280,6 +285,11 @@ function Field({ label, name, required = false, error, className, children }: { 
         {required && <span className="text-crimson"> *</span>}
       </label>
       {children}
+      {hint && !error && (
+        <p id={`reg-${name}-hint`} className="mt-1.5 text-[12px] text-primary/60">
+          {hint}
+        </p>
+      )}
       {error && (
         <p id={`reg-${name}-error`} className="mt-1.5 text-[13px] font-medium text-crimson">
           {error}

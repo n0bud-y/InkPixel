@@ -1,12 +1,13 @@
 import { after } from "next/server";
 import { darENijaat } from "@/content/dar-e-nijaat";
+import { sendConfirmation } from "@/lib/registrations/confirmation-email";
 import { checkRegistration } from "@/lib/registrations/registration";
 import { register, syncSheet } from "@/lib/registrations/store";
 
 // POST /api/registrations: the registration form on /events/dar-e-nijaat-abdullah-mall (28 Dec 2026). Checks
 // the fields again, saves the registration on the server, answers with its number, and then sends
-// it to the Google Sheet (src/lib/registrations/store.ts), so a slow Google never keeps the visitor
-// waiting.
+// it to the Google Sheet (src/lib/registrations/store.ts) and emails the family a confirmation when
+// they gave an email (confirmation-email.ts), so neither ever keeps the visitor waiting.
 // A route, not a server function like the site's other forms: a server function's address changes
 // with a deploy, so a page opened (or cached by Cloudflare) before one could no longer submit,
 // which would lose leads while ads are running. This address never changes.
@@ -56,9 +57,9 @@ export async function POST(request: Request) {
   const source = typeof body.source === "string" ? body.source.trim().slice(0, 200) : "";
 
   try {
-    const ref = await register(darENijaat.refPrefix, { ...checked.data, event: darENijaat.event.slug, source, key });
-    after(syncSheet);
-    return Response.json({ ok: true, ref });
+    const { registration, confirm } = await register(darENijaat.refPrefix, { ...checked.data, event: darENijaat.event.slug, source, key });
+    after(() => Promise.all([syncSheet(), confirm && sendConfirmation(registration)]));
+    return Response.json({ ok: true, ref: registration.ref });
   } catch (error) {
     console.error("Event registration not saved.", error);
     return refuse("unavailable", 500);

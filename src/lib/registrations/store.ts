@@ -35,6 +35,8 @@ type Entered = { time: string; by: string };
 type Line =
   | ({ type: "registration" } & Registration)
   | { type: "sent"; refs: string[]; time: string }
+  /** The confirmation email went out (confirmation-email.ts). */
+  | { type: "emailed"; ref: string; time: string }
   // Made in the dashboard: the family came in (or that was a mistake), or the lead was deleted. A
   // deleted lead is only hidden: its line stays in the file.
   | ({ type: "entered" | "not-entered" | "deleted"; ref: string } & Entered);
@@ -51,6 +53,7 @@ async function load() {
   const sent = new Set<string>();
   const entered = new Map<string, Entered>();
   const deleted = new Set<string>();
+  const emailed = new Map<string, string>();
   let content = "";
   try {
     content = await readFile(file, "utf8");
@@ -64,6 +67,7 @@ async function load() {
       if (line.type === "sent") line.refs.forEach((ref) => sent.add(ref));
       else if (line.type === "registration") registrations.set(line.ref, line);
       else if (line.type === "deleted") deleted.add(line.ref);
+      else if (line.type === "emailed") emailed.set(line.ref, line.time);
       else if (line.type === "not-entered") entered.delete(line.ref);
       // Marked twice: the first time counts.
       else if (!entered.has(line.ref)) entered.set(line.ref, { time: line.time, by: line.by });
@@ -71,31 +75,45 @@ async function load() {
       // A line cut short by a crash: skip it, keep the rest.
     }
   }
-  return { registrations, sent, entered, deleted };
+  return { registrations, sent, entered, deleted, emailed };
 }
 
 // No 0/O, 1/I/L: the number is read out at the door.
 const LETTERS = "ABCDEFGHJKMNPQRSTUVWXYZ23456789";
 const newRef = (prefix: string) => `${prefix}-${Array.from({ length: 5 }, () => LETTERS[randomInt(LETTERS.length)]).join("")}`;
 
-/** Saves a registration and returns its number (the same one when this form was already sent). */
+// Confirmation emails to one address in a day, so the form can't be used to flood someone's inbox.
+const EMAILS_A_DAY = 3;
+const DAY = 24 * 60 * 60 * 1000;
+
+/** Saves a registration and returns it (the saved one when this form was already sent), and whether
+ *  to email a confirmation: once per registration, and at most three a day to one address. */
 export async function register(prefix: string, details: Omit<Registration, "ref" | "time">) {
   const { registrations } = await load();
-  for (const saved of registrations.values()) if (saved.key === details.key) return saved.ref;
+  const saved = [...registrations.values()];
+  const same = saved.find(({ key }) => key === details.key);
+  if (same) return { registration: same, confirm: false };
   let ref = newRef(prefix);
   while (registrations.has(ref)) ref = newRef(prefix);
-  await write({ type: "registration", ...details, ref, time: new Date().toISOString() });
-  return ref;
+  const registration: Registration = { ...details, ref, time: new Date().toISOString() };
+  await write({ type: "registration", ...registration });
+  const address = details.email.toLowerCase();
+  const today = saved.filter(({ email, time }) => email.toLowerCase() === address && Date.now() - Date.parse(time) < DAY).length;
+  return { registration, confirm: Boolean(address) && today < EMAILS_A_DAY };
 }
 
+/** Notes that a registration's confirmation email went out. */
+export const noteEmailed = (ref: string) => write({ type: "emailed", ref, time: new Date().toISOString() });
+
 /** Every registration, newest first, for the dashboard (/admin/event-leads): whether it is in the
- *  Google Sheet yet, and when the family came in. Deleted ones are left out. */
+ *  Google Sheet yet, when its confirmation email went out, and when the family came in. Deleted ones
+ *  are left out. */
 export async function listRegistrations() {
-  const { registrations, sent, entered, deleted } = await load();
+  const { registrations, sent, entered, deleted, emailed } = await load();
   return [...registrations.values()]
     .filter(({ ref }) => !deleted.has(ref))
     .reverse()
-    .map((registration) => ({ ...registration, inSheet: sent.has(registration.ref), entered: entered.get(registration.ref) ?? null }));
+    .map((registration) => ({ ...registration, inSheet: sent.has(registration.ref), emailedAt: emailed.get(registration.ref) ?? null, entered: entered.get(registration.ref) ?? null }));
 }
 
 /** Notes what an admin did with a registration: the family came in, that was a mistake, or it is

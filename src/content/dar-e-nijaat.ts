@@ -3,7 +3,6 @@ import pair from "@/assets/images/events/dar-e-nijaat-abdullah-mall/pair.webp";
 import poster from "@/assets/images/events/dar-e-nijaat-abdullah-mall/poster.jpg";
 import shareImage from "@/assets/images/events/dar-e-nijaat-abdullah-mall/share.jpg";
 import type { SiteEvent } from "@/content/events";
-import { siteConfig } from "@/lib/site";
 
 // Dar-e-Nijaat: The Grand Finale at Abdullah Mall, Hyderabad (28 Dec 2026, project head): a free
 // screening for families, marketed by the studio, at /events/dar-e-nijaat-abdullah-mall (the link
@@ -43,9 +42,9 @@ const event: SiteEvent = {
   tickets: [{ name: "Family entry", price: 0, entry: null, description: "Free entry for families.", includes: "The whole family", exhibitor: false }],
   bookingOpen: true,
   payment: { raastId: null, accountTitle: null, bank: null, qr: null, link: null },
-  // The studio's number, as on the dog show.
-  whatsapp: siteConfig.phone.tel.replace(/\D/g, ""),
-  phones: [siteConfig.phone.display],
+  // This event's own number (project head, 29 Dec 2026): calls, WhatsApp, and the confirmation email.
+  whatsapp: "923092199633",
+  phones: ["0309 2199633"],
   facebookUrl: null,
   faqs: [
     { question: "Is entry really free?", answer: "Yes. There is nothing to pay. You only need your free family ticket, and entry is for families only." },

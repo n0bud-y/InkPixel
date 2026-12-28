@@ -349,6 +349,7 @@ Newest first.
 
 | Date | Update |
 |---|---|
+| 29 Dec 2026 | `src/lib/registrations/confirmation-email.ts` (Nodemailer, sendmail or SMTP as in `send-enquiry.ts`; text and HTML; a name that looks like a link is left out, the rest escaped), sent in the route's `after()`. `register()` returns the registration and whether to email it; new `emailed` line in the log. The event's `whatsapp` and `phones` are its own. Domain records checked: SPF, DKIM, and DMARC are set |
 | 29 Dec 2026 | `PEOPLE_MIN` 2 → 1; `familyMembers()` for "1 family member" / "4 family members" in the form, thank-you screen, admin page, and ticket (those words are now written on `ticket.jpg` instead of being part of it) |
 | 29 Dec 2026 | Dar-e-Nijaat `pair.webp` (the story box) replaced: 1200 × 876, cropped from the project head's 1920 × 1080 photo; its alt text updated. Checked at 390, 768, and 1440 px |
 | 29 Dec 2026 | Dar-e-Nijaat `couple.webp` (the /events card only) replaced: 600 × 648, cropped from the project head's 600 × 900 artwork. Checked on /events at 390, 1024, 1440, and 1809 px |
