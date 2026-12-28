@@ -5,6 +5,7 @@ import { ConfirmButton } from "@/components/admin/client";
 import { Card, PageHeader, formatDate } from "@/components/admin/ui";
 import { EventTicket } from "@/components/events/EventTicket";
 import { requireAdmin } from "@/lib/admin/session";
+import { familyMembers } from "@/lib/registrations/registration";
 import { listRegistrations } from "@/lib/registrations/store";
 import { deleteEventLead, markFamilyEntered, undoFamilyEntered } from "../actions";
 
@@ -39,7 +40,7 @@ export default async function EventLeadPage(props: PageProps<"/admin/event-leads
       <PageHeader
         eyebrow={`${ref} · ${formatDate(time)}`}
         title={name}
-        text={`Family ticket for ${people} people`}
+        text={`Family ticket for ${familyMembers(people)}`}
         action={
           <div className="flex flex-wrap items-center gap-2">
             {phone && (

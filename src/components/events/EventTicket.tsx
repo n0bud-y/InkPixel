@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import template from "@/assets/images/events/dar-e-nijaat-abdullah-mall/ticket.jpg";
+import { familyMembers } from "@/lib/registrations/registration";
 import { sheen } from "./styles";
 
 // The Dar-e-Nijaat family ticket (29 Dec 2026, project head: like the dog show's pass, wide, with
@@ -71,6 +72,7 @@ async function draw(family: string, { ref, name, email, phone, people }: TicketD
   write(context, family, email || "—", { x: 706, y: 527, width: 520, size: 32, color: "#ffffff" });
   write(context, family, phone || "—", { x: 1262, y: 527, width: 332, size: 32, color: "#ffffff" });
   write(context, family, String(people), { x: STUB_MIDDLE, y: 206, width: 320, size: 190, color: "#a3121f", weight: 800, align: "center" });
+  write(context, family, people === 1 ? "family member" : "family members", { x: STUB_MIDDLE, y: 322, width: 330, size: 29, color: maroon, align: "center" });
   write(context, family, ref, { x: STUB_MIDDLE, y: 494, width: 330, size: 58, color: maroon, weight: 800, align: "center" });
   context.fillStyle = "#ffffff";
   for (const y of [0, canvas.height]) {
@@ -115,7 +117,7 @@ export function EventTicket({ details }: { details: TicketDetails }) {
       <div className="aspect-[2080/800] w-full">
         {url ? (
           // eslint-disable-next-line @next/next/no-img-element -- made in the browser; nothing to optimise
-          <img src={url} alt={`Family ticket ${ref} for ${name}: admits ${people} family members`} width={template.width} height={template.height} className="h-auto w-full rounded-[1.45%/3.75%] shadow-[0_18px_30px_-12px_rgb(21_25_54_/_0.5)]" />
+          <img src={url} alt={`Family ticket ${ref} for ${name}: admits ${familyMembers(people)}`} width={template.width} height={template.height} className="h-auto w-full rounded-[1.45%/3.75%] shadow-[0_18px_30px_-12px_rgb(21_25_54_/_0.5)]" />
         ) : (
           <p className="grid size-full place-items-center rounded-2xl bg-primary/[0.06] px-4 text-center text-[13px] text-primary/65">
             {failed ? "The ticket couldn't be drawn. Your registration is saved: keep your registration number." : "Preparing your ticket…"}

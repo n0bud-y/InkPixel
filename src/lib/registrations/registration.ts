@@ -14,9 +14,12 @@ export type RegistrationFields = {
 
 export type RegistrationErrors = Partial<Record<keyof RegistrationFields, string>>;
 
-/** It's a family show: no tickets for one person. */
-export const PEOPLE_MIN = 2;
+/** The form's list starts at 1 (project head, 29 Dec 2026), though the page says at least two. */
+export const PEOPLE_MIN = 1;
 export const PEOPLE_MAX = 20;
+
+/** "1 family member", "4 family members". */
+export const familyMembers = (people: number) => `${people} family member${people === 1 ? "" : "s"}`;
 
 /** A phone number in one form (so the sheet is easy to search and call from); null if it isn't one. */
 export function normalizePhone(input: string) {

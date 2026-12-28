@@ -349,6 +349,7 @@ Newest first.
 
 | Date | Update |
 |---|---|
+| 29 Dec 2026 | `PEOPLE_MIN` 2 → 1; `familyMembers()` for "1 family member" / "4 family members" in the form, thank-you screen, admin page, and ticket (those words are now written on `ticket.jpg` instead of being part of it) |
 | 29 Dec 2026 | Dar-e-Nijaat `pair.webp` (the story box) replaced: 1200 × 876, cropped from the project head's 1920 × 1080 photo; its alt text updated. Checked at 390, 768, and 1440 px |
 | 29 Dec 2026 | Dar-e-Nijaat `couple.webp` (the /events card only) replaced: 600 × 648, cropped from the project head's 600 × 900 artwork. Checked on /events at 390, 1024, 1440, and 1809 px |
 | 29 Dec 2026 | `checkRegistration`: phone required, email optional (form, API, page texts, sheet template's How to use). `cursor-pointer` on the event buttons (`sheen` in `components/events/styles.ts`, and the popups' and contact box's own buttons). `EventTicket`: JPEG at 0.92 on a `willReadFrequently` canvas, white corners and notches; `loadTicketDesign()` runs when the form opens |

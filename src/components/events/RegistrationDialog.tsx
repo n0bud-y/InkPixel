@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { ScrollSmoother } from "@/lib/gsap";
-import { PEOPLE_MAX, PEOPLE_MIN, checkRegistration, type RegistrationErrors, type RegistrationFields } from "@/lib/registrations/registration";
+import { PEOPLE_MAX, PEOPLE_MIN, checkRegistration, familyMembers, type RegistrationErrors, type RegistrationFields } from "@/lib/registrations/registration";
 import type { BookingEvent } from "./BookingDialog";
 import { EventTicket, loadTicketDesign } from "./EventTicket";
 import { sheen } from "./styles";
@@ -32,8 +32,8 @@ function visitSource() {
 }
 
 // The registration popup on a free event's page (28 Dec 2026): the booking popup's frame
-// (BookingDialog) with a short form: name, mobile, how many family members are coming (at least
-// two), and email (optional). It is sent to /api/registrations, which saves it and adds it to the Google
+// (BookingDialog) with a short form: name, mobile, how many family members are coming, and email
+// (optional). It is sent to /api/registrations, which saves it and adds it to the Google
 // Sheet; the family's ticket (EventTicket), to download, then takes the form's place.
 export function RegistrationDialog({
   event,
@@ -169,7 +169,7 @@ export function RegistrationDialog({
               </div>
               <div>
                 <dt className="text-[12px] text-primary/60">Admits</dt>
-                <dd className="mt-0.5 font-display text-[1.35rem] leading-tight font-semibold">{sent.people} family members</dd>
+                <dd className="mt-0.5 font-display text-[1.35rem] leading-tight font-semibold">{familyMembers(sent.people)}</dd>
               </div>
             </dl>
             <div className="mt-5 grid gap-3 sm:grid-cols-2">
@@ -220,7 +220,7 @@ export function RegistrationDialog({
                   </option>
                   {Array.from({ length: PEOPLE_MAX - PEOPLE_MIN + 1 }, (_, index) => index + PEOPLE_MIN).map((count) => (
                     <option key={count} value={count}>
-                      {count} family members
+                      {familyMembers(count)}
                     </option>
                   ))}
                 </select>

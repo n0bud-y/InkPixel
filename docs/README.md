@@ -401,6 +401,7 @@ Newest first. Every new fact, decision, or change to the project is recorded her
 
 | Date | Update | Source |
 |---|---|---|
+| 29 Dec 2026 | **Dar-e-Nijaat form: "1 family member" can be chosen** (project head): the list now runs from 1 to 20. The page, FAQ, and ticket texts stay as they were (at least two people, not for one person alone), as the project head chose, so they are stricter than the form | Project head |
 | 29 Dec 2026 | **Dar-e-Nijaat event page: new picture in the story box** (project head, who sent it): a full-HD photo of the lead couple instead of the two characters cut from the poster. The hand cursor stays on the event pages' buttons only, not the whole site (project head) | Project head |
 | 29 Dec 2026 | **/events: new picture on the Dar-e-Nijaat card** (project head, who sent it): the drama's own artwork, much sharper than the couple cut from the poster, framed to show both couples without its title (the card would cut through it). The event page, poster, and ticket are unchanged | Project head |
 | 29 Dec 2026 | **Dar-e-Nijaat form: mobile number required, email optional** (project head, after going live; it was the other way round for a day). The form's order is now name, mobile, family members, email. The buttons on the event pages (this one and the dog show's) show the hand cursor on hover. The family ticket appears much sooner on slow phones and is a smaller file: a JPEG (about 0.2 MB) instead of a PNG (1.4 MB), with its design loaded as soon as the form opens | Project head |
