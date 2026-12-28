@@ -18,7 +18,7 @@ const maroon = "#3a0508";
 const TEAR = 1660; // the dashed line before the stub
 const STUB_MIDDLE = 1870;
 
-export type TicketDetails = { ref: string; name: string; email: string; phone: string; people: number };
+export type TicketDetails = { ref: string; name: string; email: string; phone: string; city: string; people: number };
 
 type Text = { x: number; y: number; width: number; size: number; color: string; weight?: number; align?: CanvasTextAlign };
 
@@ -40,20 +40,29 @@ let design: Promise<HTMLImageElement> | undefined;
 /** Loads the ticket's design, once. The form calls it when it opens, so the ticket is ready to be
  *  written the moment the family has registered. */
 export function loadTicketDesign() {
-  design ??= (async () => {
+  // The load event, not image.decode(): some phones' browsers refuse decode() for pictures they show.
+  design ??= new Promise<HTMLImageElement>((resolve, reject) => {
     const image = new Image();
+    image.onload = () => resolve(image);
+    image.onerror = () => {
+      design = undefined; // try again next time
+      reject(new Error("The ticket's design didn't load"));
+    };
     image.src = template.src;
-    await image.decode();
-    return image;
-  })().catch((error) => {
-    design = undefined; // try again next time
-    throw error;
   });
   return design;
 }
 
-async function draw(family: string, { ref, name, email, phone, people }: TicketDetails) {
-  const [image] = await Promise.all([loadTicketDesign(), document.fonts.load(`700 40px ${family}`), document.fonts.load(`800 40px ${family}`)]);
+/** Waits for the site's font, but never fails or waits long: the ticket is fine in another font.
+ *  Android has no Arial, which the site's fallback font is made from, and its browsers report that
+ *  as a failed load; it stopped every ticket on Android phones (29 Dec 2026). */
+function fontReady(family: string) {
+  const loads = [700, 800].map((weight) => document.fonts.load(`${weight} 40px ${family}`).catch(() => []));
+  return Promise.race([Promise.all(loads), new Promise((resolve) => setTimeout(resolve, 3000))]);
+}
+
+async function draw(family: string, { ref, name, email, phone, city, people }: TicketDetails) {
+  const [image] = await Promise.all([loadTicketDesign(), fontReady(family)]);
   const canvas = document.createElement("canvas");
   canvas.width = template.width;
   canvas.height = template.height;
@@ -65,10 +74,13 @@ async function draw(family: string, { ref, name, email, phone, people }: TicketD
   context.fillStyle = "#ffffff";
   context.fillRect(0, 0, canvas.width, canvas.height);
   context.beginPath();
-  context.roundRect(0, 0, canvas.width, canvas.height, 30);
+  // Browsers before 2022 have no roundRect: square corners there.
+  if ("roundRect" in context) context.roundRect(0, 0, canvas.width, canvas.height, 30);
+  else (context as CanvasRenderingContext2D).rect(0, 0, canvas.width, canvas.height);
   context.clip();
   context.drawImage(image, 0, 0);
-  write(context, family, name, { x: 706, y: 424, width: 888, size: 46, color: "#ffffff" });
+  write(context, family, name, { x: 706, y: 424, width: 520, size: 46, color: "#ffffff" });
+  write(context, family, city || "—", { x: 1262, y: 426, width: 332, size: 32, color: "#ffffff" });
   write(context, family, email || "—", { x: 706, y: 527, width: 520, size: 32, color: "#ffffff" });
   write(context, family, phone || "—", { x: 1262, y: 527, width: 332, size: 32, color: "#ffffff" });
   write(context, family, String(people), { x: STUB_MIDDLE, y: 206, width: 320, size: 190, color: "#a3121f", weight: 800, align: "center" });
@@ -88,24 +100,28 @@ export function EventTicket({ details }: { details: TicketDetails }) {
   const probe = useRef<HTMLSpanElement>(null);
   const [url, setUrl] = useState("");
   const [failed, setFailed] = useState(false);
-  const { ref, name, email, phone, people } = details;
+  const [attempt, setAttempt] = useState(0);
+  const { ref, name, email, phone, city, people } = details;
 
   useEffect(() => {
     if (!probe.current) return;
     let current = true;
     let made = "";
-    draw(getComputedStyle(probe.current).fontFamily, { ref, name, email, phone, people })
+    draw(getComputedStyle(probe.current).fontFamily, { ref, name, email, phone, city, people })
       .then((blob) => {
         if (!current) return;
         made = URL.createObjectURL(blob);
         setUrl(made);
       })
-      .catch(() => current && setFailed(true));
+      .catch((error) => {
+        console.error("The ticket could not be drawn.", error);
+        if (current) setFailed(true);
+      });
     return () => {
       current = false;
       if (made) URL.revokeObjectURL(made);
     };
-  }, [ref, name, email, phone, people]);
+  }, [ref, name, email, phone, city, people, attempt]);
 
   return (
     <div>
@@ -119,9 +135,25 @@ export function EventTicket({ details }: { details: TicketDetails }) {
           // eslint-disable-next-line @next/next/no-img-element -- made in the browser; nothing to optimise
           <img src={url} alt={`Family ticket ${ref} for ${name}: admits ${familyMembers(people)}`} width={template.width} height={template.height} className="h-auto w-full rounded-[1.45%/3.75%] shadow-[0_18px_30px_-12px_rgb(21_25_54_/_0.5)]" />
         ) : (
-          <p className="grid size-full place-items-center rounded-2xl bg-primary/[0.06] px-4 text-center text-[13px] text-primary/65">
-            {failed ? "The ticket couldn't be drawn. Your registration is saved: keep your registration number." : "Preparing your ticket…"}
-          </p>
+          <div className="flex size-full flex-col items-center justify-center gap-2 rounded-2xl bg-primary/[0.06] px-4 text-center text-[13px] text-primary/70">
+            {failed ? (
+              <>
+                <p>Your ticket didn&apos;t load. Your registration is saved.</p>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setFailed(false);
+                    setAttempt((count) => count + 1);
+                  }}
+                  className="cursor-pointer rounded-full bg-white px-5 py-2 font-semibold text-crimson ring-1 ring-primary/10 transition hover:ring-crimson/40"
+                >
+                  Try again
+                </button>
+              </>
+            ) : (
+              <p>Preparing your ticket…</p>
+            )}
+          </div>
         )}
       </div>
       {url && (

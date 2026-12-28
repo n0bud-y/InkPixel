@@ -30,19 +30,21 @@ function mailer() {
 
 const escape = (text: string) => text.replace(/[&<>"']/g, (sign) => `&#${sign.charCodeAt(0)};`);
 
-/** The name as given, or "" when it looks like a link: anyone can type anyone's address in the
- *  form, so the email must not carry a stranger's advert. */
-const safeName = (name: string) => (/[:/\\@]|www\.|\.[a-z]{2,}(\s|$)/i.test(name) ? "" : name);
+/** The name or city as given, or "" when it looks like a link: anyone can type anyone's address
+ *  in the form, so the email must not carry a stranger's advert. */
+const noLinks = (text: string) => (/[:/\\@]|www\.|\.[a-z]{2,}(\s|$)/i.test(text) ? "" : text);
 
 /** The email's subject, plain text, and HTML (tables and inline styles, as email apps need). */
-export function confirmationEmail({ ref, name: given, phone, people }: Pick<Registration, "ref" | "name" | "phone" | "people">) {
+export function confirmationEmail({ ref, name: given, phone, people, city: from }: Pick<Registration, "ref" | "name" | "phone" | "people" | "city">) {
   const when = eventWhen(event);
-  const name = safeName(given);
+  const name = noLinks(given);
+  const city = noLinks(from);
   const venue = `${event.venue.name}, ${event.venue.address}`;
   const contact = event.phones[0];
   const rows: [string, string][] = [
     ...(name ? [["Name", name] as [string, string]] : []),
     ["Phone", phone],
+    ...(city ? [["City", city] as [string, string]] : []),
     ["Date", when.date],
     ["Time", when.time],
     ["Venue", venue],

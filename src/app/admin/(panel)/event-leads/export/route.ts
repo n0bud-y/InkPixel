@@ -14,6 +14,7 @@ const columns: [string, (row: Row) => string][] = [
   ["Date & time", (row) => when(row.time)],
   ["Name", (row) => row.name],
   ["Phone", (row) => row.phone],
+  ["City", (row) => row.city],
   ["Email", (row) => row.email],
   ["Family members", (row) => String(row.people)],
   ["Came from", (row) => row.source],

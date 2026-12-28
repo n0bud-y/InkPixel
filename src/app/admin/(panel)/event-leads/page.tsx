@@ -18,7 +18,7 @@ export default async function EventLeadsPage(props: PageProps<"/admin/event-lead
   const { q } = await props.searchParams;
   const query = (typeof q === "string" ? q : "").trim().toLowerCase();
   const all = await listRegistrations();
-  const shown = query ? all.filter(({ ref, name, phone, email, source }) => [ref, name, phone, email, source].join(" ").toLowerCase().includes(query)) : all;
+  const shown = query ? all.filter(({ ref, name, phone, city, email, source }) => [ref, name, phone, city, email, source].join(" ").toLowerCase().includes(query)) : all;
   const waiting = all.filter(({ inSheet }) => !inSheet).length;
   const stats = [
     { label: "Families registered", value: all.length },
@@ -68,7 +68,7 @@ export default async function EventLeadsPage(props: PageProps<"/admin/event-lead
             name="q"
             defaultValue={query}
             aria-label="Search event leads"
-            placeholder="Search number, name, mobile, email…"
+            placeholder="Search number, name, mobile, city…"
             className="h-11 w-full max-w-md rounded-full border border-primary/15 bg-white px-5 text-[14px] outline-none focus:border-crimson/60 focus:ring-4 focus:ring-crimson/10"
           />
           <button type="submit" className="h-11 rounded-full bg-primary px-5 text-[14px] font-medium text-light">
@@ -80,12 +80,13 @@ export default async function EventLeadsPage(props: PageProps<"/admin/event-lead
           <Empty>{query ? "No leads match your search." : "No registrations yet."}</Empty>
         ) : (
           <div className="overflow-x-auto">
-            <table className={`${tableClass} min-w-[62rem]`}>
+            <table className={`${tableClass} min-w-[70rem]`}>
               <thead>
                 <tr>
                   <th>Reg. no.</th>
                   <th>Name</th>
                   <th>Family members</th>
+                  <th>City</th>
                   <th>Email</th>
                   <th>Came from</th>
                   <th>Google Sheet</th>
@@ -94,7 +95,7 @@ export default async function EventLeadsPage(props: PageProps<"/admin/event-lead
                 </tr>
               </thead>
               <tbody>
-                {shown.map(({ ref, name, phone, email, people, source, time, inSheet, entered }) => (
+                {shown.map(({ ref, name, phone, city, email, people, source, time, inSheet, entered }) => (
                   <tr key={ref}>
                     <td>
                       <Link href={`/admin/event-leads/${ref}`} className="font-mono text-[13px] font-semibold whitespace-nowrap text-crimson hover:underline">
@@ -112,6 +113,7 @@ export default async function EventLeadsPage(props: PageProps<"/admin/event-lead
                       )}
                     </td>
                     <td>{people}</td>
+                    <td className="max-w-[12rem] truncate text-primary/70">{city || "—"}</td>
                     <td className="max-w-[14rem] truncate text-primary/70">{email || "—"}</td>
                     <td className="max-w-[12rem] truncate text-primary/70">{source || "—"}</td>
                     <td>

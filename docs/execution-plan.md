@@ -349,6 +349,8 @@ Newest first.
 
 | Date | Update |
 |---|---|
+| 29 Dec 2026 | Registrations get `city` (required in the form; the API also takes a registration without it, from a page opened before the deploy). `event-registrations.gs`: `cityColumn()` finds the City column by its title or adds it after the last titled one, with that column's look; A to G are written as before. Template: City as column J. `ticket.jpg` redrawn with City beside the name |
+| 29 Dec 2026 | `EventTicket`: `document.fonts.load()` rejected on Android (next/font's fallback face is `local("Arial")`), now caught and capped at 3 s; `Image` load event instead of `decode()`; `rect` when there is no `roundRect`; Try again. Reproduced by swapping that face's source in Chrome, and by removing `roundRect` and `decode` |
 | 29 Dec 2026 | `src/lib/registrations/confirmation-email.ts` (Nodemailer, sendmail or SMTP as in `send-enquiry.ts`; text and HTML; a name that looks like a link is left out, the rest escaped), sent in the route's `after()`. `register()` returns the registration and whether to email it; new `emailed` line in the log. The event's `whatsapp` and `phones` are its own. Domain records checked: SPF, DKIM, and DMARC are set |
 | 29 Dec 2026 | `PEOPLE_MIN` 2 → 1; `familyMembers()` for "1 family member" / "4 family members" in the form, thank-you screen, admin page, and ticket (those words are now written on `ticket.jpg` instead of being part of it) |
 | 29 Dec 2026 | Dar-e-Nijaat `pair.webp` (the story box) replaced: 1200 × 876, cropped from the project head's 1920 × 1080 photo; its alt text updated. Checked at 390, 768, and 1440 px |

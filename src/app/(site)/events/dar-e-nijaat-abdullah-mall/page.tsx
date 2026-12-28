@@ -195,7 +195,7 @@ export default function DarENijaatPage() {
               <ol className="mt-6 grid gap-4 sm:grid-cols-3">
                 {[
                   ["Press Register free", "One person fills in the form for the whole family."],
-                  ["Tell us who's coming", "Your name, mobile number, and how many family members are coming, at least two."],
+                  ["Tell us who's coming", "Your name, mobile number, city, and how many family members are coming, at least two."],
                   ["Get your ticket", "Your family ticket shows on the screen. Download it and show it at the entrance."],
                 ].map(([title, text], index) => (
                   <li

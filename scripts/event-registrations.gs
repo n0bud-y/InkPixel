@@ -17,10 +17,15 @@
 // "Anyone" only means the website can reach the script without signing in: without the secret it
 // refuses, and it can only add rows, never show them. The sheet itself stays private to you.
 // Keep columns A to G in this order and the header row in place. You can sort, filter, and colour,
-// use Status and Notes, and add your own columns after them: the script only writes A to G of new rows.
+// use Status and Notes, and add your own columns after them: the script only writes A to G of new rows,
+// and the "City" column, wherever it is (it adds that column by itself when it's missing).
+//
+// Changed this script? Deploy → Manage deployments → pencil → Version: New version → Deploy. The URL
+// and the secret stay the same. (A "New deployment" would get a new URL.)
 
 var TAB = "Registrations";
 var HEADERS = ["Reg. no.", "Date & time", "Name", "Phone", "Email", "Family members", "Came from"];
+var CITY = "City";
 
 function setup() {
   var properties = PropertiesService.getScriptProperties();
@@ -30,7 +35,8 @@ function setup() {
     properties.setProperty("SECRET", secret);
   }
   SpreadsheetApp.getActiveSpreadsheet().setSpreadsheetTimeZone("Asia/Karachi");
-  getTab();
+  var tab = getTab();
+  cityColumn(tab, headerRow(tab));
   Logger.log("EVENT_SHEET_SECRET=" + secret);
 }
 
@@ -54,18 +60,21 @@ function doPost(e) {
       known[row[0]] = true;
       next = first + index + 1;
     });
-    var rows = body.rows
-      .filter(function (row) {
-        return !known[row.ref];
-      })
-      .map(function (row) {
-        return [asText(row.ref), new Date(row.time), asText(row.name), asText(row.phone), asText(row.email), row.people, asText(row.source)];
-      });
+    var added = body.rows.filter(function (row) {
+      return !known[row.ref];
+    });
+    var rows = added.map(function (row) {
+      return [asText(row.ref), new Date(row.time), asText(row.name), asText(row.phone), asText(row.email), row.people, asText(row.source)];
+    });
     if (rows.length) {
       var missing = next + rows.length - 1 - tab.getMaxRows();
       if (missing > 0) tab.insertRowsAfter(tab.getMaxRows(), missing + 100);
       tab.getRange(next, 1, rows.length, HEADERS.length).setValues(rows);
       tab.getRange(next, 2, rows.length, 1).setNumberFormat("d mmm yyyy, h:mm am/pm");
+      var cities = added.map(function (row) {
+        return [asText(row.city)];
+      });
+      tab.getRange(next, cityColumn(tab, first - 1), rows.length, 1).setValues(cities);
       SpreadsheetApp.flush();
     }
     return reply({ ok: true, added: rows.length });
@@ -87,6 +96,23 @@ function headerRow(tab) {
   var top = tab.getRange(1, 1, Math.min(20, tab.getMaxRows()), 1).getValues();
   for (var i = 0; i < top.length; i++) if (top[i][0] === HEADERS[0]) return i + 1;
   throw new Error('The "' + HEADERS[0] + '" column title is missing from the ' + TAB + " tab");
+}
+
+// The City column's number. When there is none yet, it is added after the last titled column, with
+// that column's look.
+function cityColumn(tab, header) {
+  var titles = tab.getRange(header, 1, 1, tab.getMaxColumns()).getValues()[0];
+  var last = 0;
+  for (var i = 0; i < titles.length; i++) {
+    if (titles[i] === CITY) return i + 1;
+    if (titles[i]) last = i + 1;
+  }
+  var column = last + 1;
+  if (column > tab.getMaxColumns()) tab.insertColumnAfter(tab.getMaxColumns());
+  tab.getRange(1, last, tab.getMaxRows(), 1).copyTo(tab.getRange(1, column, tab.getMaxRows(), 1), { formatOnly: true });
+  tab.getRange(header, column, 1, 1).setValues([[CITY]]);
+  tab.setColumnWidth(column, 220);
+  return column;
 }
 
 function getTab() {

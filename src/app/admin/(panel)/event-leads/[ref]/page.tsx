@@ -18,12 +18,13 @@ export default async function EventLeadPage(props: PageProps<"/admin/event-leads
   await requireAdmin(`/admin/event-leads/${encodeURIComponent(ref)}`);
   const lead = (await listRegistrations()).find((item) => item.ref === ref);
   if (!lead) notFound();
-  const { name, email, phone, people, source, time, inSheet, emailedAt, entered } = lead;
+  const { name, email, phone, city, people, source, time, inSheet, emailedAt, entered } = lead;
   const details: [string, string][] = [
     ["Registration no.", ref],
     ["Name", name],
     ["Email", email],
     ["Phone", phone],
+    ["City", city],
     ["Family members", String(people)],
     ["Came from", source],
     ["Registered", formatDate(time)],
@@ -106,7 +107,7 @@ export default async function EventLeadPage(props: PageProps<"/admin/event-leads
 
       <Card title="Family ticket">
         <div className="max-w-[60rem]">
-          <EventTicket details={{ ref, name, email, phone, people }} />
+          <EventTicket details={{ ref, name, email, phone, city, people }} />
         </div>
       </Card>
 

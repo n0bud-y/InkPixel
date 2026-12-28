@@ -30,7 +30,7 @@ const event: SiteEvent = {
   galleryCredit: null,
   about: [
     "The story that kept you waiting every week comes to its end. Watch the last episode of Dar-e-Nijaat with the whole family, on the big screen at Abdullah Mall, Qasimabad.",
-    "Entry is free and for families only. This is a family show, so there are no tickets for one person. Register with your name, mobile number, and how many family members are coming, and your family ticket is ready to download.",
+    "Entry is free and for families only. This is a family show, so there are no tickets for one person. Register with your name, mobile number, city, and how many family members are coming, and your family ticket is ready to download.",
   ],
   highlights: ["Free entry", "Families only", "Last episode", "On the big screen", "Qasimabad, Hyderabad"],
   audience: [],
@@ -53,7 +53,7 @@ const event: SiteEvent = {
     {
       question: "How do I get my family ticket?",
       answer:
-        "Press Register free and fill in your name, mobile number, and how many family members are coming. Your family ticket then shows on the screen: download it and show it at the entrance.",
+        "Press Register free and fill in your name, mobile number, city, and how many family members are coming. Your family ticket then shows on the screen: download it and show it at the entrance.",
     },
     { question: "Can I come alone?", answer: "No. This is a family show, so a ticket is for at least two family members." },
     { question: "Do we all need to register?", answer: "No. One person registers, and one ticket covers the whole family." },

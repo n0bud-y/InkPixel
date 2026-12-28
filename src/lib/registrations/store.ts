@@ -65,7 +65,7 @@ async function load() {
     try {
       const line = JSON.parse(row) as Line;
       if (line.type === "sent") line.refs.forEach((ref) => sent.add(ref));
-      else if (line.type === "registration") registrations.set(line.ref, line);
+      else if (line.type === "registration") registrations.set(line.ref, { ...line, city: line.city ?? "" });
       else if (line.type === "deleted") deleted.add(line.ref);
       else if (line.type === "emailed") emailed.set(line.ref, line.time);
       else if (line.type === "not-entered") entered.delete(line.ref);
@@ -138,7 +138,7 @@ async function sendRows(url: string, secret: string, rows: Registration[]) {
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({
       secret,
-      rows: rows.map(({ ref, time, name, phone, email, people, source }) => ({ ref, time, name, phone, email, people, source })),
+      rows: rows.map(({ ref, time, name, phone, email, people, source, city }) => ({ ref, time, name, phone, email, people, source, city })),
     }),
     cache: "no-store",
     signal: AbortSignal.timeout(25_000),

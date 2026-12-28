@@ -32,8 +32,8 @@ function visitSource() {
 }
 
 // The registration popup on a free event's page (28 Dec 2026): the booking popup's frame
-// (BookingDialog) with a short form: name, mobile, how many family members are coming, and email
-// (optional). It is sent to /api/registrations, which saves it and adds it to the Google
+// (BookingDialog) with a short form: name, mobile, how many family members are coming, city,
+// and email (optional). It is sent to /api/registrations, which saves it and adds it to the Google
 // Sheet; the family's ticket (EventTicket), to download, then takes the form's place.
 export function RegistrationDialog({
   event,
@@ -88,7 +88,7 @@ export function RegistrationDialog({
     const checked = checkRegistration(values);
     if (!checked.ok) {
       setErrors(checked.errors);
-      const first = ["name", "phone", "people", "email"].find((name) => name in checked.errors);
+      const first = ["name", "phone", "people", "city", "email"].find((name) => name in checked.errors);
       form.querySelector<HTMLElement>(`[name="${first}"]`)?.focus();
       return;
     }
@@ -230,7 +230,10 @@ export function RegistrationDialog({
                   ))}
                 </select>
               </Field>
-              <Field label="Email (optional)" name="email" hint="We'll send your confirmation here." error={errors.email} className="sm:col-span-2">
+              <Field label="Your city" name="city" required error={errors.city}>
+                <input id="reg-city" name="city" autoComplete="address-level2" placeholder="e.g. Hyderabad" maxLength={80} required className={input} aria-invalid={Boolean(errors.city)} aria-describedby={errors.city && "reg-city-error"} />
+              </Field>
+              <Field label="Email (optional)" name="email" hint="We'll send your confirmation here." error={errors.email}>
                 <input id="reg-email" name="email" type="email" autoComplete="email" placeholder="you@example.com" maxLength={254} className={input} aria-invalid={Boolean(errors.email)} aria-describedby={errors.email ? "reg-email-error" : "reg-email-hint"} />
               </Field>
             </div>
