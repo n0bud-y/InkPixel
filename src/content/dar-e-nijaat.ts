@@ -31,7 +31,7 @@ const event: SiteEvent = {
   galleryCredit: null,
   about: [
     "The story that kept you waiting every week comes to its end. Watch the last episode of Dar-e-Nijaat with the whole family, on the big screen at Abdullah Mall, Qasimabad.",
-    "Entry is free and for families only. Register with your name, mobile number, and how many of you are coming, and we'll see you on Friday night.",
+    "Entry is free and for families only. This is a family show, so there are no tickets for one person. Register with your name, email, and how many family members are coming, and your family ticket is ready to download.",
   ],
   highlights: ["Free entry", "Families only", "Last episode", "On the big screen", "Qasimabad, Hyderabad"],
   audience: [],
@@ -48,15 +48,16 @@ const event: SiteEvent = {
   phones: [siteConfig.phone.display],
   facebookUrl: null,
   faqs: [
-    { question: "Is entry really free?", answer: "Yes. There is no ticket and nothing to pay. Entry is for families only." },
+    { question: "Is entry really free?", answer: "Yes. There is nothing to pay. You only need your free family ticket, and entry is for families only." },
     { question: "When and where is it?", answer: "Friday 1 January 2027 at 8:00 PM, at Abdullah Mall, Qasimabad, Hyderabad." },
     { question: "What will be shown?", answer: "The grand finale of Dar-e-Nijaat: the last episode, on the big screen." },
     {
-      question: "How do I register my family?",
+      question: "How do I get my family ticket?",
       answer:
-        "Press Register free and fill in your name, mobile number, and how many of you are coming. You get a registration number on the screen: take a screenshot of it.",
+        "Press Register free and fill in your name, email, and how many family members are coming. Your family ticket then shows on the screen: download it and show it at the entrance.",
     },
-    { question: "Do we all need to register?", answer: "No. One person registers for the whole family." },
+    { question: "Can I come alone?", answer: "No. This is a family show, so a ticket is for at least two family members." },
+    { question: "Do we all need to register?", answer: "No. One person registers, and one ticket covers the whole family." },
   ],
 };
 

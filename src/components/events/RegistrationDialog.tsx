@@ -4,6 +4,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { ScrollSmoother } from "@/lib/gsap";
 import { PEOPLE_MAX, PEOPLE_MIN, checkRegistration, type RegistrationErrors, type RegistrationFields } from "@/lib/registrations/registration";
 import type { BookingEvent } from "./BookingDialog";
+import { EventTicket } from "./EventTicket";
 import { sheen } from "./styles";
 
 type Sent = RegistrationFields & { ref: string };
@@ -31,9 +32,9 @@ function visitSource() {
 }
 
 // The registration popup on a free event's page (28 Dec 2026): the booking popup's frame
-// (BookingDialog) with a short form: name, mobile, how many are coming, and email (optional). It is
-// sent to /api/registrations, which saves it and adds it to the Google Sheet; the family's
-// registration number then takes the form's place.
+// (BookingDialog) with a short form: name, email, how many family members are coming (at least two),
+// and mobile (optional). It is sent to /api/registrations, which saves it and adds it to the Google
+// Sheet; the family's ticket (EventTicket), to download, then takes the form's place.
 export function RegistrationDialog({
   event,
   mapUrl,
@@ -85,7 +86,7 @@ export function RegistrationDialog({
     const checked = checkRegistration(values);
     if (!checked.ok) {
       setErrors(checked.errors);
-      const first = ["name", "phone", "people", "email"].find((name) => name in checked.errors);
+      const first = ["name", "email", "people", "phone"].find((name) => name in checked.errors);
       form.querySelector<HTMLElement>(`[name="${first}"]`)?.focus();
       return;
     }
@@ -157,21 +158,24 @@ export function RegistrationDialog({
             <h3 ref={done} tabIndex={-1} className="font-display text-[clamp(1.4rem,3vw,1.8rem)] leading-tight font-semibold outline-none">
               See you there, {sent.name.split(" ")[0]}!
             </h3>
-            <div className="relative isolate mt-5 overflow-hidden rounded-[1.5rem] bg-primary p-6 text-center text-white">
-              <div aria-hidden="true" className="absolute -top-20 -right-16 -z-10 size-56 rounded-full bg-[radial-gradient(closest-side,rgb(250_97_67_/_0.45),transparent)]" />
-              <p className="text-[13px] text-light/75">Your registration number</p>
-              <p className="mt-1 font-display text-[2.25rem] leading-none font-semibold tracking-[0.04em] select-all">{sent.ref}</p>
-              <p className="mt-5 border-t border-dashed border-white/20 pt-4 text-[14px] leading-relaxed text-light/85">
-                {sent.people} family members · Free entry
-              </p>
-            </div>
-            <p className="mt-4 text-[14px] leading-relaxed text-primary/70">Take a screenshot to keep your registration number.</p>
+            <p className="mt-2 mb-5 text-[14px] leading-relaxed text-primary/70">This is your family ticket. Download it and show it at the entrance.</p>
+            <EventTicket details={sent} />
+            <dl className="mt-5 grid grid-cols-2 gap-4 rounded-2xl bg-white px-5 py-4 ring-1 ring-primary/10">
+              <div>
+                <dt className="text-[12px] text-primary/60">Registration number</dt>
+                <dd className="mt-0.5 font-display text-[1.35rem] leading-tight font-semibold text-crimson select-all">{sent.ref}</dd>
+              </div>
+              <div>
+                <dt className="text-[12px] text-primary/60">Admits</dt>
+                <dd className="mt-0.5 font-display text-[1.35rem] leading-tight font-semibold">{sent.people} family members</dd>
+              </div>
+            </dl>
             <div className="mt-5 grid gap-3 sm:grid-cols-2">
               <a
                 href={mapUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className={`flex h-12 items-center justify-center rounded-full bg-brand-gradient px-5 text-[15px] font-semibold text-white shadow-[0_14px_30px_-12px_rgb(201_29_76_/_0.8)] ${sheen}`}
+                className="flex h-12 items-center justify-center rounded-full border border-primary/15 px-5 text-[15px] font-medium text-primary/80 transition hover:border-primary/35 hover:text-primary"
               >
                 Get directions<span className="sr-only"> (opens in a new tab)</span>
               </a>
@@ -199,13 +203,13 @@ export function RegistrationDialog({
               if (name in errors) setErrors((current) => ({ ...current, [name]: undefined }));
             }}
           >
-            <p className="text-[14px] text-primary/70">Free entry, for families only. One form for the whole family.</p>
+            <p className="text-[14px] text-primary/70">Free entry. This is a family show: one form and one ticket for the whole family, at least two people.</p>
             <div className="mt-5 grid gap-4 sm:grid-cols-2 sm:gap-5">
               <Field label="Full name" name="name" required error={errors.name} className="sm:col-span-2">
                 <input id="reg-name" name="name" autoComplete="name" maxLength={120} required className={input} aria-invalid={Boolean(errors.name)} aria-describedby={errors.name && "reg-name-error"} />
               </Field>
-              <Field label="Mobile number" name="phone" required error={errors.phone}>
-                <input id="reg-phone" name="phone" type="tel" inputMode="tel" autoComplete="tel" placeholder="0300 1234567" maxLength={24} required className={input} aria-invalid={Boolean(errors.phone)} aria-describedby={errors.phone && "reg-phone-error"} />
+              <Field label="Email" name="email" required error={errors.email} className="sm:col-span-2">
+                <input id="reg-email" name="email" type="email" autoComplete="email" placeholder="you@example.com" maxLength={254} required className={input} aria-invalid={Boolean(errors.email)} aria-describedby={errors.email && "reg-email-error"} />
               </Field>
               <Field label="Family members coming" name="people" required error={errors.people}>
                 <select id="reg-people" name="people" defaultValue="" required className={`${input} h-[3.125rem] cursor-pointer`} aria-invalid={Boolean(errors.people)} aria-describedby={errors.people && "reg-people-error"}>
@@ -214,13 +218,13 @@ export function RegistrationDialog({
                   </option>
                   {Array.from({ length: PEOPLE_MAX - PEOPLE_MIN + 1 }, (_, index) => index + PEOPLE_MIN).map((count) => (
                     <option key={count} value={count}>
-                      {count} people
+                      {count} family members
                     </option>
                   ))}
                 </select>
               </Field>
-              <Field label="Email (optional)" name="email" error={errors.email} className="sm:col-span-2">
-                <input id="reg-email" name="email" type="email" autoComplete="email" placeholder="you@example.com" maxLength={254} className={input} aria-invalid={Boolean(errors.email)} aria-describedby={errors.email && "reg-email-error"} />
+              <Field label="Mobile number (optional)" name="phone" error={errors.phone}>
+                <input id="reg-phone" name="phone" type="tel" inputMode="tel" autoComplete="tel" placeholder="0300 1234567" maxLength={24} className={input} aria-invalid={Boolean(errors.phone)} aria-describedby={errors.phone && "reg-phone-error"} />
               </Field>
             </div>
             {/* Hidden from people; only bots fill it in. */}
@@ -250,7 +254,7 @@ export function RegistrationDialog({
               disabled={sending}
               className={`mt-6 flex h-14 w-full items-center justify-center rounded-full bg-brand-gradient text-[16px] font-semibold text-white shadow-[0_14px_34px_-12px_rgb(201_29_76_/_0.8)] disabled:opacity-60 ${sheen}`}
             >
-              {sending ? "Registering…" : "Register my family"}
+              {sending ? "Registering…" : "Get my family ticket"}
             </button>
             <p className="mt-4 text-center text-[12px] leading-relaxed text-primary/60">
               We use your details to contact you about this event. See our{" "}

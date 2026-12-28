@@ -30,7 +30,14 @@ export type Registration = RegistrationFields & {
   key: string;
 };
 
-type Line = ({ type: "registration" } & Registration) | { type: "sent"; refs: string[]; time: string };
+type Entered = { time: string; by: string };
+
+type Line =
+  | ({ type: "registration" } & Registration)
+  | { type: "sent"; refs: string[]; time: string }
+  // Made in the dashboard: the family came in (or that was a mistake), or the lead was deleted. A
+  // deleted lead is only hidden: its line stays in the file.
+  | ({ type: "entered" | "not-entered" | "deleted"; ref: string } & Entered);
 
 const file = path.join(env.DATA_DIR ?? path.join(process.cwd(), "data"), "event-registrations.log");
 
@@ -42,6 +49,8 @@ async function write(line: Line) {
 async function load() {
   const registrations = new Map<string, Registration>();
   const sent = new Set<string>();
+  const entered = new Map<string, Entered>();
+  const deleted = new Set<string>();
   let content = "";
   try {
     content = await readFile(file, "utf8");
@@ -53,12 +62,16 @@ async function load() {
     try {
       const line = JSON.parse(row) as Line;
       if (line.type === "sent") line.refs.forEach((ref) => sent.add(ref));
-      else registrations.set(line.ref, line);
+      else if (line.type === "registration") registrations.set(line.ref, line);
+      else if (line.type === "deleted") deleted.add(line.ref);
+      else if (line.type === "not-entered") entered.delete(line.ref);
+      // Marked twice: the first time counts.
+      else if (!entered.has(line.ref)) entered.set(line.ref, { time: line.time, by: line.by });
     } catch {
       // A line cut short by a crash: skip it, keep the rest.
     }
   }
-  return { registrations, sent };
+  return { registrations, sent, entered, deleted };
 }
 
 // No 0/O, 1/I/L: the number is read out at the door.
@@ -75,10 +88,21 @@ export async function register(prefix: string, details: Omit<Registration, "ref"
   return ref;
 }
 
-/** Every registration, newest first, and whether it is in the Google Sheet yet (/admin/event-leads). */
+/** Every registration, newest first, for the dashboard (/admin/event-leads): whether it is in the
+ *  Google Sheet yet, and when the family came in. Deleted ones are left out. */
 export async function listRegistrations() {
-  const { registrations, sent } = await load();
-  return [...registrations.values()].reverse().map((registration) => ({ ...registration, inSheet: sent.has(registration.ref) }));
+  const { registrations, sent, entered, deleted } = await load();
+  return [...registrations.values()]
+    .filter(({ ref }) => !deleted.has(ref))
+    .reverse()
+    .map((registration) => ({ ...registration, inSheet: sent.has(registration.ref), entered: entered.get(registration.ref) ?? null }));
+}
+
+/** Notes what an admin did with a registration: the family came in, that was a mistake, or it is
+ *  deleted. An unknown number changes nothing. */
+export async function noteRegistration(type: "entered" | "not-entered" | "deleted", ref: string, by: string) {
+  const { registrations } = await load();
+  if (registrations.has(ref)) await write({ type, ref, by, time: new Date().toISOString() });
 }
 
 // --- The Google Sheet --------------------------------------------------------------------------
@@ -113,8 +137,8 @@ async function sendRows(url: string, secret: string, rows: Registration[]) {
 }
 
 async function sendWaiting(url: string, secret: string) {
-  const { registrations, sent } = await load();
-  const waiting = [...registrations.values()].filter(({ ref }) => !sent.has(ref));
+  const { registrations, sent, deleted } = await load();
+  const waiting = [...registrations.values()].filter(({ ref }) => !sent.has(ref) && !deleted.has(ref));
   for (let i = 0; i < waiting.length; i += BATCH) {
     const rows = waiting.slice(i, i + BATCH);
     await sendRows(url, secret, rows);

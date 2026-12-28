@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Card, Empty, PageHeader, formatDate, tableClass } from "@/components/admin/ui";
 import { requireAdmin } from "@/lib/admin/session";
 import { listRegistrations, sheetConnected } from "@/lib/registrations/store";
@@ -23,6 +24,7 @@ export default async function EventLeadsPage(props: PageProps<"/admin/event-lead
     { label: "Families registered", value: all.length },
     { label: "People coming", value: all.reduce((sum, { people }) => sum + people, 0) },
     { label: "Registered today", value: all.filter(({ time }) => isToday(time)).length },
+    { label: "Families entered", value: all.filter(({ entered }) => entered).length },
     { label: "Waiting for the Google Sheet", value: waiting },
   ];
 
@@ -31,7 +33,7 @@ export default async function EventLeadsPage(props: PageProps<"/admin/event-lead
       <PageHeader
         eyebrow="Event leads"
         title="Dar-e-Nijaat registrations"
-        text="Every family that registers on the event page. Saved on the server, and sent to the Google Sheet."
+        text="Every family that registers on the event page. Open a lead to see its ticket or mark the family as entered."
         action={
           all.length > 0 && (
             <a href="event-leads/export" download className="inline-flex h-10 items-center rounded-full border border-primary/15 bg-white px-5 text-[14px] font-medium text-primary/80 transition hover:border-primary/35">
@@ -47,7 +49,7 @@ export default async function EventLeadsPage(props: PageProps<"/admin/event-lead
         </p>
       )}
 
-      <div className="grid grid-cols-2 gap-3 sm:gap-4 xl:grid-cols-4">
+      <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-3 2xl:grid-cols-5">
         {stats.map((stat, index) => (
           <div
             key={stat.label}
@@ -78,7 +80,7 @@ export default async function EventLeadsPage(props: PageProps<"/admin/event-lead
           <Empty>{query ? "No leads match your search." : "No registrations yet."}</Empty>
         ) : (
           <div className="overflow-x-auto">
-            <table className={`${tableClass} min-w-[56rem]`}>
+            <table className={`${tableClass} min-w-[62rem]`}>
               <thead>
                 <tr>
                   <th>Reg. no.</th>
@@ -87,20 +89,27 @@ export default async function EventLeadsPage(props: PageProps<"/admin/event-lead
                   <th>Email</th>
                   <th>Came from</th>
                   <th>Google Sheet</th>
+                  <th>Status</th>
                   <th>Registered</th>
                 </tr>
               </thead>
               <tbody>
-                {shown.map(({ ref, name, phone, email, people, source, time, inSheet }) => (
+                {shown.map(({ ref, name, phone, email, people, source, time, inSheet, entered }) => (
                   <tr key={ref}>
                     <td>
-                      <span className="font-mono text-[13px] font-semibold whitespace-nowrap text-crimson">{ref}</span>
+                      <Link href={`/admin/event-leads/${ref}`} className="font-mono text-[13px] font-semibold whitespace-nowrap text-crimson hover:underline">
+                        {ref}
+                      </Link>
                     </td>
                     <td>
-                      <span className="font-semibold">{name}</span>
-                      <a href={`tel:${phone}`} className="block text-[12px] text-primary/60 hover:text-crimson">
-                        {phone}
-                      </a>
+                      <Link href={`/admin/event-leads/${ref}`} className="font-semibold hover:text-crimson">
+                        {name}
+                      </Link>
+                      {phone && (
+                        <a href={`tel:${phone}`} className="block text-[12px] text-primary/60 hover:text-crimson">
+                          {phone}
+                        </a>
+                      )}
                     </td>
                     <td>{people}</td>
                     <td className="max-w-[14rem] truncate text-primary/70">{email || "—"}</td>
@@ -112,6 +121,15 @@ export default async function EventLeadsPage(props: PageProps<"/admin/event-lead
                         }`}
                       >
                         {inSheet ? "✓ Added" : "Waiting"}
+                      </span>
+                    </td>
+                    <td>
+                      <span
+                        className={`inline-flex rounded-full px-2.5 py-1 text-[12px] font-semibold whitespace-nowrap ring-1 ${
+                          entered ? "bg-emerald-50 text-emerald-700 ring-emerald-500/25" : "bg-primary/[0.05] text-primary/60 ring-primary/15"
+                        }`}
+                      >
+                        {entered ? "✓ Entered" : "Not yet"}
                       </span>
                     </td>
                     <td className="whitespace-nowrap text-primary/60">{formatDate(time)}</td>

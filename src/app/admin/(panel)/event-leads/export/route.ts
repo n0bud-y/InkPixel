@@ -6,9 +6,12 @@ import { listRegistrations } from "@/lib/registrations/store";
 
 type Row = Awaited<ReturnType<typeof listRegistrations>>[number];
 
+/** "2026-12-29 21:51:00", in Pakistan time. */
+const when = (iso: string) => new Date(iso).toLocaleString("sv-SE", { timeZone: "Asia/Karachi" });
+
 const columns: [string, (row: Row) => string][] = [
   ["Reg. no.", (row) => row.ref],
-  ["Date & time", (row) => new Date(row.time).toLocaleString("sv-SE", { timeZone: "Asia/Karachi" })],
+  ["Date & time", (row) => when(row.time)],
   ["Name", (row) => row.name],
   ["Phone", (row) => row.phone],
   ["Email", (row) => row.email],
@@ -16,6 +19,8 @@ const columns: [string, (row: Row) => string][] = [
   ["Came from", (row) => row.source],
   ["Event", (row) => row.event],
   ["In Google Sheet", (row) => (row.inSheet ? "Yes" : "No")],
+  ["Entered at", (row) => (row.entered ? when(row.entered.time) : "")],
+  ["Entered by", (row) => row.entered?.by ?? ""],
 ];
 
 // Quoted, and a leading = + - @ neutralised so a spreadsheet doesn't run it as a formula.
