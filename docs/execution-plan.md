@@ -349,6 +349,7 @@ Newest first.
 
 | Date | Update |
 |---|---|
+| 29 Dec 2026 | Dar-e-Nijaat `pair.webp` (the story box) replaced: 1200 × 876, cropped from the project head's 1920 × 1080 photo; its alt text updated. Checked at 390, 768, and 1440 px |
 | 29 Dec 2026 | Dar-e-Nijaat `couple.webp` (the /events card only) replaced: 600 × 648, cropped from the project head's 600 × 900 artwork. Checked on /events at 390, 1024, 1440, and 1809 px |
 | 29 Dec 2026 | `checkRegistration`: phone required, email optional (form, API, page texts, sheet template's How to use). `cursor-pointer` on the event buttons (`sheen` in `components/events/styles.ts`, and the popups' and contact box's own buttons). `EventTicket`: JPEG at 0.92 on a `willReadFrequently` canvas, white corners and notches; `loadTicketDesign()` runs when the form opens |
 | 29 Dec 2026 | Dar-e-Nijaat ticket: `components/events/EventTicket.tsx` writes the details on `ticket.jpg` (2080 × 800, in the event's images) on a canvas and shows it as a PNG picture (a long press saves it where in-app browsers block downloads); used by `RegistrationDialog` and `/admin/event-leads/[ref]`. `store.ts`: new line types `entered`, `not-entered`, `deleted` in the add-only log (`noteRegistration`; a deleted lead is only hidden), actions in `event-leads/actions.ts`; the list and CSV show who came in. `checkRegistration`: email required, phone optional |

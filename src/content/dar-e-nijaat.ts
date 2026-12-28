@@ -75,9 +75,9 @@ export const darENijaat = {
     src: poster,
     alt: "Poster: Dar-e-Nijaat, The Grand Finale. The finale hits the big screen at Abdullah Mall, Qasimabad, Hyderabad, Friday 1 January 2027 at 8:00 PM. Free entry, for families only.",
   },
-  /** The story box: two more of the drama's characters, and a line from the mall's own post. */
+  /** The story box: the lead couple, and a line from the mall's own post. */
   story: {
-    image: { src: pair, alt: "Two of the drama's characters sitting side by side in front of Abdullah Mall" },
+    image: { src: pair, alt: "The lead couple of Dar-e-Nijaat holding each other close in a dimly lit room" },
     tagline: "Jis kahani ne har hafte aap ko intezaar karwaya, us ka aakhri episode ab poori family ke saath dekhein.",
   },
   event,
