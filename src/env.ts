@@ -34,6 +34,12 @@ export const env = createEnv({
     /** Where the dashboard keeps its data (admins, form links, leads); data/ in the app's folder
      *  when unset. */
     DATA_DIR: z.string().min(1).optional(),
+    // Event registrations' live Google Sheet (src/lib/registrations/store.ts), both needed: the web
+    // app address of the script inside the sheet (scripts/event-registrations.gs) and the secret it
+    // shows in setup. Without them registrations are still saved on the server, and are sent once
+    // both are set.
+    EVENT_SHEET_URL: z.url().optional(),
+    EVENT_SHEET_SECRET: z.string().min(32).optional(),
   },
   client: {},
   experimental__runtimeEnv: {},

@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { corePages } from "@/content/core-pages";
+import { darENijaat } from "@/content/dar-e-nijaat";
 import { events } from "@/content/events";
 import { servicePages, servicePlace } from "@/content/service-pages";
 import { getCaseStudies, type CaseStudySummary } from "@/contentful/queries/case-studies";
@@ -52,6 +53,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...caseStudies.map(({ href, updatedAt }) => ({ url: absoluteUrl(href), lastModified: updatedAt })),
     ...products.map(({ href, updatedAt }) => ({ url: absoluteUrl(href), lastModified: updatedAt })),
     ...events.map(({ slug }) => ({ url: absoluteUrl(`/events/${slug}`) })),
+    { url: absoluteUrl(darENijaat.path) },
     ...posts.map(({ href, publishedDate, updatedDate }) => ({ url: absoluteUrl(href), lastModified: updatedDate ?? publishedDate })),
     ...categories.map(({ href }) => ({ url: absoluteUrl(href) })),
   ];

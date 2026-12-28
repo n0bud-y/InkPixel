@@ -4,9 +4,10 @@ import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { createPortal } from "react-dom";
 import { formatPrice, ticketTotal } from "@/content/events";
 import { ScrollTrigger, gsap, useGSAP } from "@/lib/gsap";
-import { OPEN_BOOKING } from "./BookNowButton";
+import { OPEN_BOOKING, takeEarlyPress } from "./BookNowButton";
 import { BookingDialog, type BookingEvent } from "./BookingDialog";
 import { Countdown, useCountdown } from "./Countdown";
+import { RegistrationDialog } from "./RegistrationDialog";
 import { sheen } from "./styles";
 
 // Short laptop screens (up to 820 px tall) get a tighter box (the lg:[@media(max-height:820px)]
@@ -23,6 +24,8 @@ const noSubscribe = () => () => {};
 // "Book now" (the booking popup); questions and sharing are in the page (EventContact). Phones and
 // tablets: the box sits in the page, and a bar fixed to the bottom of the screen keeps the price
 // and "Book now" in reach (outside the smooth scroller, so it stays fixed).
+// A free event (`registration`, 28 Dec 2026) has the same box and bar, but its buttons say "Register
+// free" and open the registration form (RegistrationDialog) instead of the booking popup.
 export function EventSidebar({
   event,
   date,
@@ -33,6 +36,7 @@ export function EventSidebar({
   mapUrl,
   bookingOpen,
   past,
+  registration,
 }: {
   event: BookingEvent;
   date: string;
@@ -43,6 +47,8 @@ export function EventSidebar({
   mapUrl: string;
   bookingOpen: boolean;
   past: boolean;
+  /** Set for free events: families register in a form; there is nothing to pay. */
+  registration?: { shareUrl: string };
 }) {
   const column = useRef<HTMLDivElement>(null);
   const box = useRef<HTMLDivElement>(null);
@@ -50,7 +56,9 @@ export function EventSidebar({
   const [ticket, setTicket] = useState<string | null>(null);
   const countdown = useCountdown(start);
   const mounted = useSyncExternalStore(noSubscribe, () => true, () => false);
-  const canBook = bookingOpen && !past;
+  // Registration closes when a free event starts (the server refuses later ones too).
+  const canBook = bookingOpen && !past && !(registration && countdown === null);
+  const action = registration ? "Register free" : "Book now";
 
   useGSAP(
     () => {
@@ -83,16 +91,20 @@ export function EventSidebar({
     setOpen(true);
   };
 
-  // "Book now" in the banner (BookNowButton) opens the same popup.
+  // "Book now" in the banner (BookNowButton) opens the same popup. The registration popup also opens
+  // once registration has closed, to say so.
+  const opens = canBook || Boolean(registration);
   useEffect(() => {
-    if (!canBook) return;
-    const open = () => {
+    if (!opens) return;
+    const open = (event?: Event) => {
+      event?.preventDefault(); // answered: see BookNowButton
       setTicket(null);
       setOpen(true);
     };
     window.addEventListener(OPEN_BOOKING, open);
+    if (takeEarlyPress()) queueMicrotask(open);
     return () => window.removeEventListener(OPEN_BOOKING, open);
-  }, [canBook]);
+  }, [opens]);
 
   const prices = event.tickets.flatMap((option) => ticketTotal(option, 1) ?? []);
   const from = prices.length ? formatPrice(Math.min(...prices), event.currency) : null;
@@ -142,7 +154,7 @@ export function EventSidebar({
 
           {/* Tickets. */}
           <div>
-            <p className="font-mono text-[11px] tracking-[0.16em] text-primary/50 uppercase">Tickets</p>
+            <p className="font-mono text-[11px] tracking-[0.16em] text-primary/50 uppercase">{registration ? "Entry" : "Tickets"}</p>
             <ul className="mt-2 divide-y divide-primary/10 rounded-2xl ring-1 ring-primary/10">
               {event.tickets.map((option) => (
                 <li key={option.name} className="group/ticket relative flex items-center justify-between gap-3 px-4 py-3 lg:[@media(max-height:820px)]:py-2 transition-colors duration-300 first:rounded-t-2xl last:rounded-b-2xl hover:bg-light">
@@ -154,8 +166,8 @@ export function EventSidebar({
                     </span>
                   </span>
                   <span className="shrink-0 text-right whitespace-nowrap">
-                    <span className="block font-semibold text-crimson">{formatPrice(ticketTotal(option, 1), event.currency) ?? "Price TBA"}</span>
-                    {canBook && (
+                    <span className="block font-semibold text-crimson">{registration ? "Free" : (formatPrice(ticketTotal(option, 1), event.currency) ?? "Price TBA")}</span>
+                    {canBook && !registration && (
                       <button type="button" onClick={() => book(option.name)} className="text-[13px] font-medium text-primary/70 underline-offset-4 hover:text-primary hover:underline">
                         Book {option.name.toLowerCase()}
                       </button>
@@ -172,13 +184,13 @@ export function EventSidebar({
               onClick={() => book(null)}
               className={`group/book flex h-14 w-full lg:[@media(max-height:820px)]:h-12 items-center justify-center gap-2 rounded-full bg-brand-gradient text-[16px] font-semibold text-white shadow-[0_14px_34px_-12px_rgb(201_29_76_/_0.8)] hover:shadow-[0_20px_40px_-12px_rgb(250_97_67_/_0.8)] ${sheen}`}
             >
-              Book now
+              {action}
               <span aria-hidden="true" className="transition-transform duration-300 group-hover/book:translate-x-1">
                 →
               </span>
             </button>
           ) : (
-            <p className="rounded-full bg-primary/5 py-4 text-center font-medium text-primary/70">{past ? "This event has ended" : "Booking opens soon"}</p>
+            <p className="rounded-full bg-primary/5 py-4 text-center font-medium text-primary/70">{past ? "This event has ended" : registration ? "Registration is closed" : "Booking opens soon"}</p>
           )}
         </div>
       </div>
@@ -193,14 +205,14 @@ export function EventSidebar({
                 <span className="block text-[12px] text-primary/60">
                   {day} {month} · {time}
                 </span>
-                <span className="font-semibold">{from ? `From ${from}` : "Tickets"}</span>
+                <span className="font-semibold">{registration ? "Free family entry" : from ? `From ${from}` : "Tickets"}</span>
               </p>
               <button
                 type="button"
                 onClick={() => book(null)}
                 className={`h-12 rounded-full bg-brand-gradient px-7 text-[15px] font-semibold text-white shadow-[0_12px_28px_-10px_rgb(201_29_76_/_0.8)] ${sheen}`}
               >
-                Book now
+                {action}
               </button>
             </div>
           </div>,
@@ -208,7 +220,11 @@ export function EventSidebar({
         )}
 
       {/* Keyed by the ticket chosen, so the form starts on that ticket. */}
-      <BookingDialog key={ticket ?? "any"} event={event} open={open} initialTicket={ticket} onClose={() => setOpen(false)} />
+      {registration ? (
+        <RegistrationDialog event={event} mapUrl={mapUrl} shareUrl={registration.shareUrl} closed={!canBook} open={open} onClose={() => setOpen(false)} />
+      ) : (
+        <BookingDialog key={ticket ?? "any"} event={event} open={open} initialTicket={ticket} onClose={() => setOpen(false)} />
+      )}
     </div>
   );
 }

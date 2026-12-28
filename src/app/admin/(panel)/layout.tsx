@@ -5,11 +5,12 @@ import { logout } from "@/app/admin/actions";
 import { AdminNav } from "@/components/admin/client";
 import { requireAdmin } from "@/lib/admin/session";
 import { read } from "@/lib/admin/store";
+import { listRegistrations } from "@/lib/registrations/store";
 
 // The signed-in dashboard: a navy sidebar (a top bar on phones) and the page on cream.
 export default async function PanelLayout({ children }: { children: ReactNode }) {
   const admin = await requireAdmin();
-  const { links, leads } = await read();
+  const [{ links, leads }, registrations] = await Promise.all([read(), listRegistrations()]);
   const pending = links.filter((link) => link.status === "pending").length;
 
   return (
@@ -24,6 +25,7 @@ export default async function PanelLayout({ children }: { children: ReactNode })
             { href: "/admin", label: "Overview" },
             { href: "/admin/links", label: "Form links", count: pending },
             { href: "/admin/leads", label: "Leads", count: leads.length },
+            { href: "/admin/event-leads", label: "Event leads", count: registrations.length },
             { href: "/admin/qr", label: "QR codes" },
             { href: "/admin/admins", label: "Admins" },
           ]}

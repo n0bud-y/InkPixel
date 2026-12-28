@@ -6,6 +6,7 @@ import { PageSchema } from "@/components/seo/PageSchema";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { withAccent } from "@/components/ui/accent";
 import { Countdown } from "@/components/events/Countdown";
+import { darENijaat } from "@/content/dar-e-nijaat";
 import { eventWhen, events, eventsPage, isPast, type SiteEvent } from "@/content/events";
 import { breadcrumbSchema, itemListSchema, pageMetadataFromCms } from "@/lib/seo";
 
@@ -16,11 +17,20 @@ export function generateMetadata(): Promise<Metadata> {
   return pageMetadataFromCms({ title: eventsPage.name, description: eventsPage.description, path: "/events" });
 }
 
+// Every event with its address and its card's button: the ticketed ones, and the free screening,
+// which has its own page file (28 Dec 2026).
+const listed: ListedEvent[] = [
+  { event: darENijaat.event, path: darENijaat.path, action: "Register free" },
+  ...events.map((event) => ({ event, path: `/events/${event.slug}`, action: "Book now" })),
+];
+
+type ListedEvent = { event: SiteEvent; path: string; /** The card's button while the event is upcoming. */ action: string };
+
 // "Events": upcoming events first (soonest first), then past ones (latest first), each a card
 // linking to its page.
 export default function EventsPage() {
-  const upcoming = events.filter((event) => !isPast(event)).sort((a, b) => Date.parse(a.start) - Date.parse(b.start));
-  const past = events.filter((event) => isPast(event)).sort((a, b) => Date.parse(b.start) - Date.parse(a.start));
+  const upcoming = listed.filter(({ event }) => !isPast(event)).sort((a, b) => Date.parse(a.event.start) - Date.parse(b.event.start));
+  const past = listed.filter(({ event }) => isPast(event)).sort((a, b) => Date.parse(b.event.start) - Date.parse(a.event.start));
 
   return (
     <>
@@ -30,7 +40,7 @@ export default function EventsPage() {
         items={[
           itemListSchema(
             eventsPage.name,
-            events.map(({ title, slug }) => ({ name: title, path: `/events/${slug}` })),
+            listed.map(({ event, path }) => ({ name: event.title, path })),
           ),
           breadcrumbSchema([{ name: eventsPage.name, path: "/events" }]),
         ]}
@@ -55,9 +65,9 @@ export default function EventsPage() {
               <h2 className="font-mono text-[12px] tracking-[0.18em] text-light/60 uppercase">{eventsPage.upcoming}</h2>
               {upcoming.length ? (
                 <ul className="mt-5 grid gap-6">
-                  {upcoming.map((event) => (
-                    <li key={event.slug}>
-                      <EventCard event={event} />
+                  {upcoming.map((item) => (
+                    <li key={item.path}>
+                      <EventCard {...item} />
                     </li>
                   ))}
                 </ul>
@@ -69,9 +79,9 @@ export default function EventsPage() {
               <div>
                 <h2 className="font-mono text-[12px] tracking-[0.18em] text-light/60 uppercase">{eventsPage.past}</h2>
                 <ul className="mt-5 grid gap-6 md:grid-cols-2">
-                  {past.map((event) => (
-                    <li key={event.slug}>
-                      <EventCard event={event} compact />
+                  {past.map((item) => (
+                    <li key={item.path}>
+                      <EventCard {...item} compact />
                     </li>
                   ))}
                 </ul>
@@ -86,14 +96,14 @@ export default function EventsPage() {
 }
 
 // An event as one link: the poster, a date badge, the title, the venue, a countdown to the start, and
-// "Book now" (or "View event" once it's over). Wide (poster beside the text) unless `compact`.
-function EventCard({ event, compact = false }: { event: SiteEvent; compact?: boolean }) {
+// its button (`action`; "View event" once it's over). Wide (poster beside the text) unless `compact`.
+function EventCard({ event, path, action, compact = false }: ListedEvent & { compact?: boolean }) {
   const when = eventWhen(event);
   const past = isPast(event);
 
   return (
     <Link
-      href={`/events/${event.slug}`}
+      href={path}
       className={`group grid overflow-hidden rounded-[1.75rem] bg-white text-primary ring-1 ring-white/10 transition duration-500 hover:-translate-y-1 hover:shadow-[0_40px_90px_-40px_rgb(250_97_67_/_0.6)] ${
         compact ? "" : "lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)]"
       }`}
@@ -131,7 +141,7 @@ function EventCard({ event, compact = false }: { event: SiteEvent; compact?: boo
         )}
         <div className="mt-6 flex flex-wrap items-center gap-4">
           <span className="relative isolate inline-flex h-12 items-center gap-2 overflow-hidden rounded-full bg-brand-gradient px-6 text-[15px] font-semibold text-white shadow-[0_12px_30px_-10px_rgb(201_29_76_/_0.75)] transition duration-300 group-hover:brightness-110">
-            {past ? "View event" : "Book now"}
+            {past ? "View event" : action}
             <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1">
               →
             </span>
