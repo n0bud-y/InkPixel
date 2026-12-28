@@ -63,7 +63,7 @@ export function EventContact({ title, whatsapp, phones }: { title: string; whats
         <button
           type="button"
           onClick={share}
-          className="inline-flex h-12 items-center gap-2 rounded-full px-6 text-[15px] font-medium text-white ring-1 ring-white/20 transition duration-300 hover:-translate-y-0.5 hover:bg-white hover:text-primary"
+          className="inline-flex h-12 cursor-pointer items-center gap-2 rounded-full px-6 text-[15px] font-medium text-white ring-1 ring-white/20 transition duration-300 hover:-translate-y-0.5 hover:bg-white hover:text-primary"
         >
           <svg viewBox="0 0 24 24" className="size-5 fill-none stroke-current stroke-[1.8]" aria-hidden="true">
             <circle cx="18" cy="5.5" r="2.5" />

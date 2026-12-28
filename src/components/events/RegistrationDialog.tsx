@@ -4,7 +4,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { ScrollSmoother } from "@/lib/gsap";
 import { PEOPLE_MAX, PEOPLE_MIN, checkRegistration, type RegistrationErrors, type RegistrationFields } from "@/lib/registrations/registration";
 import type { BookingEvent } from "./BookingDialog";
-import { EventTicket } from "./EventTicket";
+import { EventTicket, loadTicketDesign } from "./EventTicket";
 import { sheen } from "./styles";
 
 type Sent = RegistrationFields & { ref: string };
@@ -32,8 +32,8 @@ function visitSource() {
 }
 
 // The registration popup on a free event's page (28 Dec 2026): the booking popup's frame
-// (BookingDialog) with a short form: name, email, how many family members are coming (at least two),
-// and mobile (optional). It is sent to /api/registrations, which saves it and adds it to the Google
+// (BookingDialog) with a short form: name, mobile, how many family members are coming (at least
+// two), and email (optional). It is sent to /api/registrations, which saves it and adds it to the Google
 // Sheet; the family's ticket (EventTicket), to download, then takes the form's place.
 export function RegistrationDialog({
   event,
@@ -66,6 +66,8 @@ export function RegistrationDialog({
     if (open && !element.open) {
       element.showModal();
       ScrollSmoother.get()?.paused(true);
+      // Ahead of time, so the ticket shows soon after registering; it's tried again then if this fails.
+      loadTicketDesign().catch(() => undefined);
     } else if (!open && element.open) {
       element.close();
     }
@@ -86,7 +88,7 @@ export function RegistrationDialog({
     const checked = checkRegistration(values);
     if (!checked.ok) {
       setErrors(checked.errors);
-      const first = ["name", "email", "people", "phone"].find((name) => name in checked.errors);
+      const first = ["name", "phone", "people", "email"].find((name) => name in checked.errors);
       form.querySelector<HTMLElement>(`[name="${first}"]`)?.focus();
       return;
     }
@@ -144,7 +146,7 @@ export function RegistrationDialog({
           type="button"
           onClick={close}
           aria-label="Close"
-          className="grid size-10 shrink-0 place-items-center rounded-full border border-primary/15 text-primary/70 transition hover:rotate-90 hover:border-primary/30 hover:text-primary"
+          className="grid cursor-pointer size-10 shrink-0 place-items-center rounded-full border border-primary/15 text-primary/70 transition hover:rotate-90 hover:border-primary/30 hover:text-primary"
         >
           <svg viewBox="0 0 24 24" className="size-5 fill-none stroke-current stroke-2" aria-hidden="true">
             <path d="M6 6l12 12M18 6 6 18" strokeLinecap="round" />
@@ -208,8 +210,8 @@ export function RegistrationDialog({
               <Field label="Full name" name="name" required error={errors.name} className="sm:col-span-2">
                 <input id="reg-name" name="name" autoComplete="name" maxLength={120} required className={input} aria-invalid={Boolean(errors.name)} aria-describedby={errors.name && "reg-name-error"} />
               </Field>
-              <Field label="Email" name="email" required error={errors.email} className="sm:col-span-2">
-                <input id="reg-email" name="email" type="email" autoComplete="email" placeholder="you@example.com" maxLength={254} required className={input} aria-invalid={Boolean(errors.email)} aria-describedby={errors.email && "reg-email-error"} />
+              <Field label="Mobile number" name="phone" required error={errors.phone}>
+                <input id="reg-phone" name="phone" type="tel" inputMode="tel" autoComplete="tel" placeholder="0300 1234567" maxLength={24} required className={input} aria-invalid={Boolean(errors.phone)} aria-describedby={errors.phone && "reg-phone-error"} />
               </Field>
               <Field label="Family members coming" name="people" required error={errors.people}>
                 <select id="reg-people" name="people" defaultValue="" required className={`${input} h-[3.125rem] cursor-pointer`} aria-invalid={Boolean(errors.people)} aria-describedby={errors.people && "reg-people-error"}>
@@ -223,8 +225,8 @@ export function RegistrationDialog({
                   ))}
                 </select>
               </Field>
-              <Field label="Mobile number (optional)" name="phone" error={errors.phone}>
-                <input id="reg-phone" name="phone" type="tel" inputMode="tel" autoComplete="tel" placeholder="0300 1234567" maxLength={24} className={input} aria-invalid={Boolean(errors.phone)} aria-describedby={errors.phone && "reg-phone-error"} />
+              <Field label="Email (optional)" name="email" error={errors.email} className="sm:col-span-2">
+                <input id="reg-email" name="email" type="email" autoComplete="email" placeholder="you@example.com" maxLength={254} className={input} aria-invalid={Boolean(errors.email)} aria-describedby={errors.email && "reg-email-error"} />
               </Field>
             </div>
             {/* Hidden from people; only bots fill it in. */}

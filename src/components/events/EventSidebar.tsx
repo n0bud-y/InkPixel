@@ -168,7 +168,7 @@ export function EventSidebar({
                   <span className="shrink-0 text-right whitespace-nowrap">
                     <span className="block font-semibold text-crimson">{registration ? "Free" : (formatPrice(ticketTotal(option, 1), event.currency) ?? "Price TBA")}</span>
                     {canBook && !registration && (
-                      <button type="button" onClick={() => book(option.name)} className="text-[13px] font-medium text-primary/70 underline-offset-4 hover:text-primary hover:underline">
+                      <button type="button" onClick={() => book(option.name)} className="cursor-pointer text-[13px] font-medium text-primary/70 underline-offset-4 hover:text-primary hover:underline">
                         Book {option.name.toLowerCase()}
                       </button>
                     )}

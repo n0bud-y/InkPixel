@@ -100,7 +100,7 @@ export function BookingDialog({
           type="button"
           onClick={() => dialog.current?.close()}
           aria-label="Close"
-          className="grid size-10 shrink-0 place-items-center rounded-full border border-primary/15 text-primary/70 transition hover:rotate-90 hover:border-primary/30 hover:text-primary"
+          className="grid cursor-pointer size-10 shrink-0 place-items-center rounded-full border border-primary/15 text-primary/70 transition hover:rotate-90 hover:border-primary/30 hover:text-primary"
         >
           <svg viewBox="0 0 24 24" className="size-5 fill-none stroke-current stroke-2" aria-hidden="true">
             <path d="M6 6l12 12M18 6 6 18" strokeLinecap="round" />
@@ -176,7 +176,7 @@ export function BookingDialog({
                         onClick={() => {
                           void navigator.clipboard?.writeText(payment.raastId ?? "").then(() => setCopied(true));
                         }}
-                        className="rounded-full border border-primary/15 px-2.5 py-0.5 text-[12px] font-medium text-primary/70 hover:border-primary/30"
+                        className="cursor-pointer rounded-full border border-primary/15 px-2.5 py-0.5 text-[12px] font-medium text-primary/70 hover:border-primary/30"
                       >
                         {copied ? "Copied" : "Copy"}
                       </button>

@@ -4,10 +4,10 @@
 
 export type RegistrationFields = {
   name: string;
-  email: string;
-  /** Optional: empty when not given. Pakistani mobiles as 03001234567, others as +<country
-   *  code><number>. */
+  /** Pakistani mobiles as 03001234567, others as +<country code><number>. */
   phone: string;
+  /** Optional: empty when not given. */
+  email: string;
   /** How many family members are coming, the person registering included. */
   people: number;
 };
@@ -33,16 +33,15 @@ export function checkRegistration(
 ): { ok: true; data: RegistrationFields } | { ok: false; errors: RegistrationErrors } {
   const errors: RegistrationErrors = {};
   const name = text(input.name);
-  const givenPhone = text(input.phone);
-  const phone = givenPhone ? normalizePhone(givenPhone) : "";
+  const phone = normalizePhone(text(input.phone));
   const email = text(input.email);
   const people = Number(input.people);
 
   if (name.length < 2 || name.length > 120) errors.name = "Enter your full name";
-  if (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) errors.email = "Enter a valid email";
-  if (phone === null) errors.phone = "Enter a valid mobile number, or leave it empty";
+  if (!phone) errors.phone = "Enter a valid mobile number, e.g. 0300 1234567";
+  if (email && (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email))) errors.email = "Enter a valid email, or leave it empty";
   if (!Number.isInteger(people) || people < PEOPLE_MIN || people > PEOPLE_MAX) errors.people = "Choose how many family members are coming";
 
-  if (phone === null || Object.keys(errors).length > 0) return { ok: false, errors };
-  return { ok: true, data: { name, email, phone, people } };
+  if (!phone || Object.keys(errors).length > 0) return { ok: false, errors };
+  return { ok: true, data: { name, phone, email, people } };
 }
