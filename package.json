@@ -10,7 +10,8 @@
     "contentful:migrate": "node --env-file=.env.local scripts/contentful-migrate.mjs",
     "contentful:seed-posts": "node --env-file=.env.local scripts/contentful-seed-posts.mjs",
     "contentful:seed-case-studies": "node --env-file=.env.local scripts/contentful-seed-case-studies.mjs",
-    "contentful:seed-page-seo": "node --env-file=.env.local scripts/contentful-seed-page-seo.mjs"
+    "contentful:seed-page-seo": "node --env-file=.env.local scripts/contentful-seed-page-seo.mjs",
+    "contentful:seed-llms-txt": "node --env-file=.env.local scripts/contentful-seed-llms-txt.mjs"
   },
   "dependencies": {
     "@gsap/react": "^2.1.2",

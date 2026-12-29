@@ -22,6 +22,8 @@ export type PostSummary = {
   publishedDate: string;
   updatedDate: string | null;
   readingMinutes: number;
+  /** The post's own meta title and description, when it has them (migration 0022). */
+  meta: { title: string | null; description: string | null };
 };
 
 export type Category = { title: string; slug: string; href: string };
@@ -36,6 +38,8 @@ type PostsData = {
       updatedDate: string | null;
       categories: (string | null)[] | null;
       coverImage: AssetData;
+      metaTitle: string | null;
+      metaDescription: string | null;
       body: { json: RichTextNode } | null;
     } | null)[];
   };
@@ -56,6 +60,8 @@ const POSTS = /* GraphQL */ `
         coverImage {
           ...ImageFields
         }
+        metaTitle
+        metaDescription
         body {
           json
         }
@@ -119,6 +125,7 @@ export const getPosts = cache(async (limit = 100): Promise<PostSummary[]> => {
         publishedDate: item.publishedDate,
         updatedDate: item.updatedDate,
         readingMinutes: readingMinutes(item.body?.json),
+        meta: { title: item.metaTitle?.trim() || null, description: item.metaDescription?.trim() || null },
       },
     ];
   });
